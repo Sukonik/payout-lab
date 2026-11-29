@@ -209,6 +209,10 @@
    "n": "Ally Financial",
    "type": "EQUITY_STANDARD"
   },
+  "ALRM": {
+   "n": "Alarm.com Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "ALTO": {
    "n": "Alto Ingredients",
    "type": "EQUITY_STANDARD"
@@ -609,6 +613,10 @@
    "n": "Amplify Lithium & Battery Technology ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "BBAI": {
+   "n": "BigBear.ai Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "BBC": {
    "n": "Virtus LifeSci Biotech Clinical Trials ETF",
    "type": "ETF_PASS_THROUGH"
@@ -777,6 +785,10 @@
    "n": "Builders FirstSource",
    "type": "EQUITY_STANDARD"
   },
+  "BLKB": {
+   "n": "Blackbaud",
+   "type": "EQUITY_STANDARD"
+  },
   "BLMN": {
    "n": "Bloomin' Brands",
    "type": "EQUITY_STANDARD"
@@ -908,6 +920,10 @@
   "BTCO": {
    "n": "Invesco Galaxy Bitcoin",
    "type": "ETF_PASS_THROUGH"
+  },
+  "BTDR": {
+   "n": "Bitdeer Technologies Group",
+   "type": "ADR_VARIABLE"
   },
   "BTE": {
    "n": "Baytex Energy",
@@ -1097,6 +1113,10 @@
    "n": "Century Aluminum",
    "type": "EQUITY_STANDARD"
   },
+  "CERT": {
+   "n": "Certara",
+   "type": "EQUITY_STANDARD"
+  },
   "CEVA": {
    "n": "CEVA Inc.",
    "type": "EQUITY_STANDARD"
@@ -1169,6 +1189,10 @@
    "n": "Ciena",
    "type": "EQUITY_STANDARD"
   },
+  "CIFR": {
+   "n": "Cipher Mining",
+   "type": "EQUITY_STANDARD"
+  },
   "CIM": {
    "n": "Chimera Investment",
    "type": "EQUITY_STANDARD"
@@ -1180,6 +1204,10 @@
   "CLB": {
    "n": "Core Laboratories",
    "type": "EQUITY_STANDARD"
+  },
+  "CLBT": {
+   "n": "Cellebrite DI",
+   "type": "ADR_VARIABLE"
   },
   "CLDT": {
    "n": "Chatham Lodging Trust",
@@ -2043,6 +2071,10 @@
   },
   "EVC": {
    "n": "Entravision Communications",
+   "type": "EQUITY_STANDARD"
+  },
+  "EVCM": {
+   "n": "EverCommerce",
    "type": "EQUITY_STANDARD"
   },
   "EVR": {
@@ -2945,6 +2977,10 @@
    "n": "iShares Intermediate Government/Credit Bond ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "GWRE": {
+   "n": "Guidewire Software",
+   "type": "EQUITY_STANDARD"
+  },
   "GXC": {
    "n": "SPDR S&P China",
    "type": "ETF_PASS_THROUGH"
@@ -3101,6 +3137,10 @@
    "n": "HubSpot",
    "type": "EQUITY_STANDARD"
   },
+  "HUT": {
+   "n": "Hut 8 Corp.",
+   "type": "EQUITY_STANDARD"
+  },
   "HVT": {
    "n": "Haverty Furniture Companies",
    "type": "EQUITY_STANDARD"
@@ -3212,6 +3252,10 @@
   "IBND": {
    "n": "SPDR Bloomberg International Corporate Bond ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "IBTA": {
+   "n": "Ibotta",
+   "type": "EQUITY_STANDARD"
   },
   "IBUY": {
    "n": "Amplify Online Retail ETF",
@@ -3451,6 +3495,10 @@
   },
   "INSW": {
    "n": "International Seaways",
+   "type": "EQUITY_STANDARD"
+  },
+  "INTA": {
+   "n": "Intapp",
    "type": "EQUITY_STANDARD"
   },
   "IONQ": {
@@ -3941,6 +3989,10 @@
    "n": "Kratos Defense & Security Solutions",
    "type": "EQUITY_STANDARD"
   },
+  "KVYO": {
+   "n": "Klaviyo",
+   "type": "EQUITY_STANDARD"
+  },
   "KWEB": {
    "n": "KraneShares CSI China Internet",
    "type": "ETF_PASS_THROUGH"
@@ -4116,6 +4168,10 @@
   "LSCC": {
    "n": "Lattice Semiconductor",
    "type": "EQUITY_STANDARD"
+  },
+  "LSPD": {
+   "n": "Lightspeed Commerce",
+   "type": "ADR_VARIABLE"
   },
   "LSTR": {
    "n": "Landstar System",
@@ -4459,6 +4515,10 @@
   },
   "NBR": {
    "n": "Nabors Industries",
+   "type": "EQUITY_STANDARD"
+  },
+  "NCNO": {
+   "n": "nCino",
    "type": "EQUITY_STANDARD"
   },
   "NDLS": {
@@ -4817,6 +4877,10 @@
    "n": "Oshkosh",
    "type": "EQUITY_STANDARD"
   },
+  "OTEX": {
+   "n": "Open Text Corporation",
+   "type": "ADR_VARIABLE"
+  },
   "OTLY": {
    "n": "Oatly Group",
    "type": "ADR_VARIABLE"
@@ -4928,6 +4992,10 @@
   "PCY": {
    "n": "Invesco Emerging Markets Sovereign Debt",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PD": {
+   "n": "PagerDuty",
+   "type": "EQUITY_STANDARD"
   },
   "PDBC": {
    "n": "Invesco Optimum Yield Diversified Commodity Strategy No K-1",
@@ -5123,6 +5191,10 @@
   },
   "PRGO": {
    "n": "Perrigo",
+   "type": "EQUITY_STANDARD"
+  },
+  "PRGS": {
+   "n": "Progress Software",
    "type": "EQUITY_STANDARD"
   },
   "PRI": {
@@ -5352,6 +5424,10 @@
   "QUAL": {
    "n": "iShares MSCI USA Quality Factor",
    "type": "ETF_PASS_THROUGH"
+  },
+  "QUBT": {
+   "n": "Quantum Computing Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "R": {
    "n": "Ryder System",
@@ -6213,6 +6289,10 @@
    "n": "SPDR Portfolio Short Term Corporate Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "SPSC": {
+   "n": "SPS Commerce",
+   "type": "EQUITY_STANDARD"
+  },
   "SPSM": {
    "n": "SPDR Portfolio S&P 600 Small Cap",
    "type": "ETF_PASS_THROUGH"
@@ -6881,6 +6961,10 @@
    "n": "iShares MSCI Agriculture Producers ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "VERX": {
+   "n": "Vertex Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "VET": {
    "n": "Vermilion Energy",
    "type": "EQUITY_STANDARD"
@@ -7201,6 +7285,10 @@
    "n": "Wix.com",
    "type": "EQUITY_STANDARD"
   },
+  "WK": {
+   "n": "Workiva",
+   "type": "EQUITY_STANDARD"
+  },
   "WLK": {
    "n": "Westlake Corporation",
    "type": "EQUITY_STANDARD"
@@ -7271,6 +7359,10 @@
   },
   "WTS": {
    "n": "Watts Water Technologies",
+   "type": "EQUITY_STANDARD"
+  },
+  "WULF": {
+   "n": "TeraWulf",
    "type": "EQUITY_STANDARD"
   },
   "WWW": {
