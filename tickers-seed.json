@@ -209,6 +209,10 @@
    "n": "Ally Financial",
    "type": "EQUITY_STANDARD"
   },
+  "ALNY": {
+   "n": "Alnylam Pharmaceuticals",
+   "type": "EQUITY_STANDARD"
+  },
   "ALRM": {
    "n": "Alarm.com Holdings",
    "type": "EQUITY_STANDARD"
@@ -263,6 +267,10 @@
   },
   "AMR": {
    "n": "Alpha Metallurgical Resources",
+   "type": "EQUITY_STANDARD"
+  },
+  "AMRX": {
+   "n": "Amneal Pharmaceuticals",
    "type": "EQUITY_STANDARD"
   },
   "AMSF": {
@@ -405,6 +413,10 @@
    "n": "Archrock",
    "type": "EQUITY_STANDARD"
   },
+  "ARQT": {
+   "n": "Arcutis Biotherapeutics",
+   "type": "EQUITY_STANDARD"
+  },
   "ARR": {
    "n": "ARMOUR Residential REIT",
    "type": "EQUITY_STANDARD"
@@ -419,6 +431,10 @@
   },
   "ARW": {
    "n": "Arrow Electronics",
+   "type": "EQUITY_STANDARD"
+  },
+  "ARWR": {
+   "n": "Arrowhead Pharmaceuticals",
    "type": "EQUITY_STANDARD"
   },
   "ASAN": {
@@ -463,6 +479,10 @@
   },
   "ATOM": {
    "n": "Atomera",
+   "type": "EQUITY_STANDARD"
+  },
+  "ATRC": {
+   "n": "AtriCure",
    "type": "EQUITY_STANDARD"
   },
   "ATRO": {
@@ -555,6 +575,10 @@
   },
   "AXS": {
    "n": "Axis Capital Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "AXSM": {
+   "n": "Axsome Therapeutics",
    "type": "EQUITY_STANDARD"
   },
   "AXTA": {
@@ -677,6 +701,10 @@
    "n": "Brandywine Realty Trust",
    "type": "EQUITY_STANDARD"
   },
+  "BEAM": {
+   "n": "Beam Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
   "BEPC": {
    "n": "Brookfield Renewable Corporation",
    "type": "ADR_VARIABLE"
@@ -723,6 +751,10 @@
   },
   "BILL": {
    "n": "BILL Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "BIO": {
+   "n": "Bio-Rad Laboratories",
    "type": "EQUITY_STANDARD"
   },
   "BIRK": {
@@ -1257,6 +1289,10 @@
    "n": "Cinemark Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "CNMD": {
+   "n": "CONMED Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "CNO": {
    "n": "CNO Financial Group",
    "type": "EQUITY_STANDARD"
@@ -1404,6 +1440,10 @@
   "CRS": {
    "n": "Carpenter Technology",
    "type": "EQUITY_STANDARD"
+  },
+  "CRSP": {
+   "n": "CRISPR Therapeutics",
+   "type": "ADR_VARIABLE"
   },
   "CRSR": {
    "n": "Corsair Gaming",
@@ -1971,6 +2011,10 @@
   },
   "ENVX": {
    "n": "Enovix Corporation",
+   "type": "EQUITY_STANDARD"
+  },
+  "EOLS": {
+   "n": "Evolus",
    "type": "EQUITY_STANDARD"
   },
   "EOSE": {
@@ -2801,6 +2845,10 @@
    "n": "Gerdau S.A.",
    "type": "ADR_VARIABLE"
   },
+  "GH": {
+   "n": "Guardant Health",
+   "type": "EQUITY_STANDARD"
+  },
   "GHYG": {
    "n": "iShares US & Intl High Yield Corp Bond ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2811,6 +2859,10 @@
   },
   "GIII": {
    "n": "G-III Apparel Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "GKOS": {
+   "n": "Glaukos",
    "type": "EQUITY_STANDARD"
   },
   "GLD": {
@@ -3115,6 +3167,10 @@
   },
   "HRI": {
    "n": "Herc Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "HRMY": {
+   "n": "Harmony Biosciences",
    "type": "EQUITY_STANDARD"
   },
   "HRTG": {
@@ -3505,6 +3561,10 @@
    "n": "IonQ",
    "type": "EQUITY_STANDARD"
   },
+  "IONS": {
+   "n": "Ionis Pharmaceuticals",
+   "type": "EQUITY_STANDARD"
+  },
   "IOSP": {
    "n": "Innospec",
    "type": "EQUITY_STANDARD"
@@ -3543,6 +3603,10 @@
   },
   "IRT": {
    "n": "Independence Realty Trust",
+   "type": "EQUITY_STANDARD"
+  },
+  "IRTC": {
+   "n": "iRhythm Technologies",
    "type": "EQUITY_STANDARD"
   },
   "ISCF": {
@@ -3977,6 +4041,10 @@
    "n": "Kura Sushi USA",
    "type": "EQUITY_STANDARD"
   },
+  "KRYS": {
+   "n": "Krystal Biotech",
+   "type": "EQUITY_STANDARD"
+  },
   "KSS": {
    "n": "Kohls",
    "type": "EQUITY_STANDARD"
@@ -4287,6 +4355,10 @@
   },
   "MDB": {
    "n": "MongoDB",
+   "type": "EQUITY_STANDARD"
+  },
+  "MDGL": {
+   "n": "Madrigal Pharmaceuticals",
    "type": "EQUITY_STANDARD"
   },
   "MDY": {
@@ -4641,6 +4713,10 @@
    "n": "NETGEAR",
    "type": "EQUITY_STANDARD"
   },
+  "NTLA": {
+   "n": "Intellia Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
   "NTNX": {
    "n": "Nutanix",
    "type": "EQUITY_STANDARD"
@@ -4740,6 +4816,10 @@
   "OEF": {
    "n": "iShares S&P 100",
    "type": "ETF_PASS_THROUGH"
+  },
+  "OFIX": {
+   "n": "Orthofix Medical",
+   "type": "EQUITY_STANDARD"
   },
   "OGC": {
    "n": "OceanaGold Corporation",
@@ -4920,6 +5000,10 @@
   "PAGS": {
    "n": "PagSeguro Digital",
    "type": "ADR_VARIABLE"
+  },
+  "PAHC": {
+   "n": "Phibro Animal Health",
+   "type": "EQUITY_STANDARD"
   },
   "PALL": {
    "n": "abrdn Physical Palladium Shares",
@@ -5353,6 +5437,10 @@
    "n": "First Trust NASDAQ Clean Edge Green Energy",
    "type": "ETF_PASS_THROUGH"
   },
+  "QDEL": {
+   "n": "QuidelOrtho",
+   "type": "EQUITY_STANDARD"
+  },
   "QDTE": {
    "n": "Roundhill Innovation-100 0DTE Covered Call Strategy",
    "type": "ETF_PASS_THROUGH"
@@ -5431,6 +5519,10 @@
   },
   "R": {
    "n": "Ryder System",
+   "type": "EQUITY_STANDARD"
+  },
+  "RARE": {
+   "n": "Ultragenyx Pharmaceutical",
    "type": "EQUITY_STANDARD"
   },
   "RBC": {
@@ -5597,6 +5689,10 @@
    "n": "Rogers Corporation",
    "type": "EQUITY_STANDARD"
   },
+  "ROIV": {
+   "n": "Roivant Sciences",
+   "type": "EQUITY_STANDARD"
+  },
   "ROKT": {
    "n": "SPDR S&P Kensho Final Frontiers ETF",
    "type": "ETF_PASS_THROUGH"
@@ -5727,6 +5823,10 @@
   },
   "RYN": {
    "n": "Rayonier",
+   "type": "EQUITY_STANDARD"
+  },
+  "RYTM": {
+   "n": "Rhythm Pharmaceuticals",
    "type": "EQUITY_STANDARD"
   },
   "RZG": {
@@ -6429,6 +6529,10 @@
    "n": "Sun Communities",
    "type": "EQUITY_STANDARD"
   },
+  "SUPN": {
+   "n": "Supernus Pharmaceuticals",
+   "type": "EQUITY_STANDARD"
+  },
   "SUSA": {
    "n": "iShares MSCI USA ESG Select",
    "type": "ETF_PASS_THROUGH"
@@ -6704,6 +6808,10 @@
   "TX": {
    "n": "Ternium",
    "type": "ADR_VARIABLE"
+  },
+  "TXG": {
+   "n": "10x Genomics",
+   "type": "EQUITY_STANDARD"
   },
   "TXRH": {
    "n": "Texas Roadhouse",
@@ -7044,6 +7152,10 @@
   "VIXY": {
    "n": "ProShares VIX Short-Term Futures",
    "type": "ETF_PASS_THROUGH"
+  },
+  "VKTX": {
+   "n": "Viking Therapeutics",
+   "type": "EQUITY_STANDARD"
   },
   "VLGEA": {
    "n": "Village Super Market",
