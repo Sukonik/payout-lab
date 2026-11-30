@@ -121,6 +121,14 @@
    "n": "AerCap Holdings",
    "type": "ADR_VARIABLE"
   },
+  "AEVA": {
+   "n": "Aeva Technologies",
+   "type": "EQUITY_STANDARD"
+  },
+  "AEYE": {
+   "n": "AudioEye",
+   "type": "EQUITY_STANDARD"
+  },
   "AFG": {
    "n": "American Financial Group",
    "type": "EQUITY_STANDARD"
@@ -215,6 +223,10 @@
   },
   "ALRM": {
    "n": "Alarm.com Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "ALSN": {
+   "n": "Allison Transmission Holdings",
    "type": "EQUITY_STANDARD"
   },
   "ALTO": {
@@ -813,6 +825,10 @@
    "n": "BlackLine",
    "type": "EQUITY_STANDARD"
   },
+  "BLDP": {
+   "n": "Ballard Power Systems",
+   "type": "ADR_VARIABLE"
+  },
   "BLDR": {
    "n": "Builders FirstSource",
    "type": "EQUITY_STANDARD"
@@ -1301,6 +1317,10 @@
    "n": "Amplify Seymour Cannabis ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "CNH": {
+   "n": "CNH Industrial",
+   "type": "ADR_VARIABLE"
+  },
   "CNK": {
    "n": "Cinemark Holdings",
    "type": "EQUITY_STANDARD"
@@ -1415,6 +1435,10 @@
   },
   "CPRI": {
    "n": "Capri Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "CPS": {
+   "n": "Cooper-Standard Holdings",
    "type": "EQUITY_STANDARD"
   },
   "CQQQ": {
@@ -1821,6 +1845,10 @@
    "n": "Dominos Pizza",
    "type": "EQUITY_STANDARD"
   },
+  "DQ": {
+   "n": "Daqo New Energy",
+   "type": "ADR_VARIABLE"
+  },
   "DRAM": {
    "n": "Roundhill Memory ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2157,6 +2185,10 @@
    "n": "EverCommerce",
    "type": "EQUITY_STANDARD"
   },
+  "EVGO": {
+   "n": "EVgo",
+   "type": "EQUITY_STANDARD"
+  },
   "EVR": {
    "n": "Evercore",
    "type": "EQUITY_STANDARD"
@@ -2328,6 +2360,10 @@
   "FBY": {
    "n": "YieldMax META Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
+  },
+  "FCEL": {
+   "n": "FuelCell Energy",
+   "type": "EQUITY_STANDARD"
   },
   "FCF": {
    "n": "First Commonwealth Financial",
@@ -2611,6 +2647,10 @@
   },
   "FOUR": {
    "n": "Shift4 Payments",
+   "type": "EQUITY_STANDARD"
+  },
+  "FOXF": {
+   "n": "Fox Factory Holding",
    "type": "EQUITY_STANDARD"
   },
   "FPE": {
@@ -3161,6 +3201,10 @@
    "n": "Houlihan Lokey",
    "type": "EQUITY_STANDARD"
   },
+  "HLLY": {
+   "n": "Holley",
+   "type": "EQUITY_STANDARD"
+  },
   "HLNE": {
    "n": "Hamilton Lane",
    "type": "EQUITY_STANDARD"
@@ -3572,6 +3616,10 @@
   "INDA": {
    "n": "iShares MSCI India",
    "type": "ETF_PASS_THROUGH"
+  },
+  "INDI": {
+   "n": "indie Semiconductor",
+   "type": "EQUITY_STANDARD"
   },
   "INDS": {
    "n": "Pacer Industrial Real Estate ETF",
@@ -4245,6 +4293,10 @@
    "n": "Cheniere Energy",
    "type": "EQUITY_STANDARD"
   },
+  "LNN": {
+   "n": "Lindsay Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "LNTH": {
    "n": "Lantheus Holdings",
    "type": "EQUITY_STANDARD"
@@ -4388,6 +4440,10 @@
   "MBB": {
    "n": "iShares MBS",
    "type": "ETF_PASS_THROUGH"
+  },
+  "MBLY": {
+   "n": "Mobileye Global",
+   "type": "EQUITY_STANDARD"
   },
   "MBUU": {
    "n": "Malibu Boats",
@@ -4737,6 +4793,10 @@
    "n": "NMI Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "NNE": {
+   "n": "NANO Nuclear Energy",
+   "type": "EQUITY_STANDARD"
+  },
   "NNN": {
    "n": "NNN REIT",
    "type": "EQUITY_STANDARD"
@@ -5045,6 +5105,10 @@
    "n": "VanEck Merk Gold Trust",
    "type": "ETF_PASS_THROUGH"
   },
+  "OUST": {
+   "n": "Ouster",
+   "type": "EQUITY_STANDARD"
+  },
   "OUT": {
    "n": "Outfront Media",
    "type": "EQUITY_STANDARD"
@@ -5289,6 +5353,10 @@
    "n": "Playtika Holding",
    "type": "EQUITY_STANDARD"
   },
+  "PLUG": {
+   "n": "Plug Power",
+   "type": "EQUITY_STANDARD"
+  },
   "PLXS": {
    "n": "Plexus",
    "type": "EQUITY_STANDARD"
@@ -5428,6 +5496,10 @@
   "PSN": {
    "n": "Parsons Corporation",
    "type": "EQUITY_STANDARD"
+  },
+  "PSNY": {
+   "n": "Polestar Automotive Holding",
+   "type": "ADR_VARIABLE"
   },
   "PSP": {
    "n": "Invesco Global Listed Private Equity ETF",
@@ -5592,6 +5664,10 @@
   "R": {
    "n": "Ryder System",
    "type": "EQUITY_STANDARD"
+  },
+  "RACE": {
+   "n": "Ferrari",
+   "type": "ADR_VARIABLE"
   },
   "RARE": {
    "n": "Ultragenyx Pharmaceutical",
@@ -6545,6 +6621,10 @@
    "n": "Global X SuperDividend REIT ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SRI": {
+   "n": "Stoneridge",
+   "type": "EQUITY_STANDARD"
+  },
   "SRLN": {
    "n": "SPDR Blackstone Senior Loan",
    "type": "ETF_PASS_THROUGH"
@@ -6580,6 +6660,10 @@
   "STIP": {
    "n": "iShares 0-5 Year TIPS Bond",
    "type": "ETF_PASS_THROUGH"
+  },
+  "STLA": {
+   "n": "Stellantis",
+   "type": "ADR_VARIABLE"
   },
   "STM": {
    "n": "STMicroelectronics",
@@ -6647,6 +6731,10 @@
   },
   "SYNA": {
    "n": "Synaptics",
+   "type": "EQUITY_STANDARD"
+  },
+  "SYPR": {
+   "n": "Sypris Solutions",
    "type": "EQUITY_STANDARD"
   },
   "TAL": {
@@ -6717,6 +6805,10 @@
    "n": "Teva Pharmaceutical Industries",
    "type": "ADR_VARIABLE"
   },
+  "TEX": {
+   "n": "Terex",
+   "type": "EQUITY_STANDARD"
+  },
   "TFI": {
    "n": "SPDR Nuveen Bloomberg Municipal Bond",
    "type": "ETF_PASS_THROUGH"
@@ -6747,6 +6839,10 @@
   },
   "THO": {
    "n": "Thor Industries",
+   "type": "EQUITY_STANDARD"
+  },
+  "THRM": {
+   "n": "Gentherm",
    "type": "EQUITY_STANDARD"
   },
   "TILE": {
