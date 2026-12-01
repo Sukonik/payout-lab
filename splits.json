@@ -1,7 +1,7 @@
 {
  "note": "Stock split history. Dates are the first day trading at the new share count. Entries with ver 1 were cross-checked against company filings or reputable coverage; ver 0 entries come from the public record and are replaced by Tiingo-derived values when the refresh Action reaches that ticker. `upcoming` is hand-kept: add only splits an issuer has announced, with a source link. Nothing here predicts a split.",
- "updated": "2026-12-01T09:09:02.419Z",
- "upcomingAsOf": "2026-11-30",
+ "updated": "2026-12-01T21:55:44.567Z",
+ "upcomingAsOf": "2026-12-01",
  "tickers": {
   "A": {
    "n": "Agilent Technologies",
@@ -30990,105 +30990,6 @@
  },
  "upcoming": [
   {
-   "t": "BFRG",
-   "n": "Bullfrog AI Holdings, Inc.",
-   "a": 1,
-   "b": 10,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "CHAI",
-   "n": "Core AI Holdings, Inc.",
-   "a": 1,
-   "b": 20,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "GDHG",
-   "n": "Golden Heaven Group Holdings Ltd.",
-   "a": 1,
-   "b": 80,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "LAB",
-   "n": "Standard BioTools Inc.",
-   "a": 1,
-   "b": 35,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "MTEN",
-   "n": "Mingteng International Corporation Inc.",
-   "a": 1,
-   "b": 5,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "NIVF",
-   "n": "NewGenIvf Group Limited",
-   "a": 1,
-   "b": 100,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "PBK",
-   "n": "PowerBank Corporation",
-   "a": 1,
-   "b": 20,
-   "exDate": "2026-11-30",
-   "status": "unverified",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-27"
-  },
-  {
-   "t": "VBIO",
-   "n": "Valion Bio, Inc.",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
-   "t": "WHLR",
-   "n": "Wheeler Real Estate Investment Trust, Inc.",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-11-30",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
-  },
-  {
    "t": "CRIS",
    "n": "Curis, Inc.",
    "a": 1,
@@ -31097,7 +30998,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "HXHX",
@@ -31108,7 +31009,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "TRUG",
@@ -31119,7 +31020,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "VIVK",
@@ -31130,7 +31031,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "APLX",
@@ -31141,7 +31042,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "ASTX",
@@ -31152,7 +31053,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "CLSX",
@@ -31163,7 +31064,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "FLYT",
@@ -31174,7 +31075,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "IREX",
@@ -31185,7 +31086,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "OPEX",
@@ -31196,7 +31097,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "QNTU",
@@ -31207,7 +31108,29 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "SXTP",
+   "n": "60 Degrees Pharmaceuticals, Inc.",
+   "a": 1,
+   "b": 7,
+   "exDate": "2026-12-02",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "TGHL",
+   "n": "The GrowHub Limited",
+   "a": 1,
+   "b": 10,
+   "exDate": "2026-12-02",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
   },
   {
    "t": "TOVX",
@@ -31218,7 +31141,18 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "XNDX",
+   "n": "Investment Managers Series Trust II Tradr 2X Long XNDU Daily E",
+   "a": 1,
+   "b": 40,
+   "exDate": "2026-12-02",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
   },
   {
    "t": "ACP",
@@ -31229,7 +31163,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "MYND",
@@ -31240,7 +31174,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "SITM",
@@ -31251,7 +31185,18 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "LEUX",
+   "n": "Investment Managers Series Trust II Tradr 2X Long LEU Daily ET",
+   "a": 1,
+   "b": 10,
+   "exDate": "2026-12-08",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
   },
   {
    "t": "AAOG",
@@ -31262,7 +31207,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "AEHG",
@@ -31273,7 +31218,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "ASTG",
@@ -31284,7 +31229,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "AXTL",
@@ -31295,7 +31240,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "CBRG",
@@ -31306,7 +31251,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "CIEG",
@@ -31317,7 +31262,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "COHH",
@@ -31328,7 +31273,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "FOMG",
@@ -31339,7 +31284,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "FPSX",
@@ -31350,7 +31295,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "t": "SNDG",
@@ -31361,7 +31306,139 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "ARCX",
+   "n": "Tradr 2X Long ACHR Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "COHX",
+   "n": "Investment Managers Series Trust II Tradr 2X Long COHR Daily E",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "LWLX",
+   "n": "Tradr 2X Long CIEN Daily ETF Tradr 2X Long LWLG Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "NEBX",
+   "n": "Tradr 2X Long NBIS Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "NVTX",
+   "n": "Tradr 2X Long NVTS Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "ONDU",
+   "n": "Investment Managers Series Trust II Tradr 2X Long ONDS Daily E",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "PATX",
+   "n": "Investment Managers Series Trust II Tradr 2X Long PATH Daily E",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "QBTX",
+   "n": "Tradr 2X Long QBTS Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "RMBX",
+   "n": "Tradr 2X Long CIEN Daily ETF Tradr 2X Long RMBS Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "UPSX",
+   "n": "Tradr 2X Long UPST Daily ETF",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "WDCX",
+   "n": "Investment Managers Series Trust II Tradr 2X Long WDC Daily ET",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
+  },
+  {
+   "t": "WULX",
+   "n": "Investment Managers Series Trust II Tradr 2X Long WULF Daily E",
+   "a": 1,
+   "b": 4,
+   "exDate": "2026-12-15",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-01"
   }
  ]
 }
