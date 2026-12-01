@@ -277,6 +277,10 @@
    "n": "Amplitude",
    "type": "EQUITY_STANDARD"
   },
+  "AMPY": {
+   "n": "Amplify Energy",
+   "type": "EQUITY_STANDARD"
+  },
   "AMR": {
    "n": "Alpha Metallurgical Resources",
    "type": "EQUITY_STANDARD"
@@ -480,6 +484,10 @@
   "ASX": {
    "n": "ASE Technology Holding",
    "type": "ADR_VARIABLE"
+  },
+  "ASYS": {
+   "n": "Amtech Systems",
+   "type": "EQUITY_STANDARD"
   },
   "ATEN": {
    "n": "A10 Networks",
@@ -3157,6 +3165,10 @@
    "n": "Hudbay Minerals",
    "type": "ADR_VARIABLE"
   },
+  "HCC": {
+   "n": "Warrior Met Coal",
+   "type": "EQUITY_STANDARD"
+  },
   "HCI": {
    "n": "HCI Group",
    "type": "EQUITY_STANDARD"
@@ -3201,6 +3213,10 @@
    "n": "Houlihan Lokey",
    "type": "EQUITY_STANDARD"
   },
+  "HLIT": {
+   "n": "Harmonic",
+   "type": "EQUITY_STANDARD"
+  },
   "HLLY": {
    "n": "Holley",
    "type": "EQUITY_STANDARD"
@@ -3239,6 +3255,10 @@
   },
   "HP": {
    "n": "Helmerich & Payne",
+   "type": "EQUITY_STANDARD"
+  },
+  "HPK": {
+   "n": "HighPeak Energy",
    "type": "EQUITY_STANDARD"
   },
   "HPP": {
@@ -4653,6 +4673,10 @@
    "n": "Vail Resorts",
    "type": "EQUITY_STANDARD"
   },
+  "MTRN": {
+   "n": "Materion",
+   "type": "EQUITY_STANDARD"
+  },
   "MTSI": {
    "n": "MACOM Technology Solutions",
    "type": "EQUITY_STANDARD"
@@ -5937,6 +5961,10 @@
    "n": "Sunrun",
    "type": "EQUITY_STANDARD"
   },
+  "RUSHA": {
+   "n": "Rush Enterprises",
+   "type": "EQUITY_STANDARD"
+  },
   "RVLV": {
    "n": "Revolve Group",
    "type": "EQUITY_STANDARD"
@@ -6132,6 +6160,10 @@
   "SCZ": {
    "n": "iShares MSCI EAFE Small-Cap",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SD": {
+   "n": "SandRidge Energy",
+   "type": "EQUITY_STANDARD"
   },
   "SDIV": {
    "n": "Global X SuperDividend",
