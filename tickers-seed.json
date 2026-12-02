@@ -1465,6 +1465,10 @@
    "n": "California Resources",
    "type": "EQUITY_STANDARD"
   },
+  "CRCT": {
+   "n": "Cricut",
+   "type": "EQUITY_STANDARD"
+  },
   "CRDO": {
    "n": "Credo Technology",
    "type": "EQUITY_STANDARD"
@@ -1719,6 +1723,10 @@
   },
   "DFEV": {
    "n": "Dimensional Emerging Markets Value",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFGR": {
+   "n": "Dimensional Global Real Estate ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DFH": {
@@ -6709,6 +6717,10 @@
    "n": "SSR Mining",
    "type": "EQUITY_STANDARD"
   },
+  "SSTK": {
+   "n": "Shutterstock",
+   "type": "EQUITY_STANDARD"
+  },
   "STIP": {
    "n": "iShares 0-5 Year TIPS Bond",
    "type": "ETF_PASS_THROUGH"
@@ -7939,6 +7951,10 @@
   },
   "ZION": {
    "n": "Zions Bancorporation",
+   "type": "EQUITY_STANDARD"
+  },
+  "ZIP": {
+   "n": "ZipRecruiter",
    "type": "EQUITY_STANDARD"
   },
   "ZM": {
