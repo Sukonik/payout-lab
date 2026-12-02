@@ -153,6 +153,10 @@
    "n": "Alamos Gold",
    "type": "EQUITY_STANDARD"
   },
+  "AGM": {
+   "n": "Federal Agricultural Mortgage",
+   "type": "EQUITY_STANDARD"
+  },
   "AGNC": {
    "n": "AGNC Investment",
    "type": "EQUITY_STANDARD"
@@ -455,6 +459,10 @@
   },
   "ASAN": {
    "n": "Asana",
+   "type": "EQUITY_STANDARD"
+  },
+  "ASB": {
+   "n": "Associated Banc-Corp",
    "type": "EQUITY_STANDARD"
   },
   "ASHR": {
@@ -3321,6 +3329,10 @@
    "n": "Haverty Furniture Companies",
    "type": "EQUITY_STANDARD"
   },
+  "HWC": {
+   "n": "Hancock Whitney",
+   "type": "EQUITY_STANDARD"
+  },
   "HXL": {
    "n": "Hexcel",
    "type": "EQUITY_STANDARD"
@@ -3428,6 +3440,10 @@
   "IBND": {
    "n": "SPDR Bloomberg International Corporate Bond ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "IBOC": {
+   "n": "International Bancshares",
+   "type": "EQUITY_STANDARD"
   },
   "IBTA": {
    "n": "Ibotta",
@@ -3644,6 +3660,10 @@
   "INDA": {
    "n": "iShares MSCI India",
    "type": "ETF_PASS_THROUGH"
+  },
+  "INDB": {
+   "n": "Independent Bank Corp",
+   "type": "EQUITY_STANDARD"
   },
   "INDI": {
    "n": "indie Semiconductor",
@@ -5217,6 +5237,10 @@
    "n": "Payoneer",
    "type": "EQUITY_STANDARD"
   },
+  "PB": {
+   "n": "Prosperity Bancshares",
+   "type": "EQUITY_STANDARD"
+  },
   "PBD": {
    "n": "Invesco Global Clean Energy ETF",
    "type": "ETF_PASS_THROUGH"
@@ -5407,6 +5431,10 @@
   },
   "PLXS": {
    "n": "Plexus",
+   "type": "EQUITY_STANDARD"
+  },
+  "PNFP": {
+   "n": "Pinnacle Financial Partners",
    "type": "EQUITY_STANDARD"
   },
   "PNQI": {
@@ -6229,6 +6257,10 @@
    "n": "Sprouts Farmers Market",
    "type": "EQUITY_STANDARD"
   },
+  "SFNC": {
+   "n": "Simmons First National",
+   "type": "EQUITY_STANDARD"
+  },
   "SG": {
    "n": "Sweetgreen",
    "type": "EQUITY_STANDARD"
@@ -6697,6 +6729,10 @@
    "n": "Pacer Benchmark Data and Infrastructure Real Estate",
    "type": "ETF_PASS_THROUGH"
   },
+  "SSB": {
+   "n": "South State",
+   "type": "EQUITY_STANDARD"
+  },
   "SSD": {
    "n": "Simpson Manufacturing",
    "type": "EQUITY_STANDARD"
@@ -6981,6 +7017,10 @@
    "n": "SPDR DoubleLine Total Return Tactical",
    "type": "ETF_PASS_THROUGH"
   },
+  "TOWN": {
+   "n": "TowneBank",
+   "type": "EQUITY_STANDARD"
+  },
   "TPB": {
    "n": "Turning Point Brands",
    "type": "EQUITY_STANDARD"
@@ -7089,6 +7129,10 @@
    "n": "United Bankshares",
    "type": "EQUITY_STANDARD"
   },
+  "UCB": {
+   "n": "United Community Banks",
+   "type": "EQUITY_STANDARD"
+  },
   "UCTT": {
    "n": "Ultra Clean Holdings",
    "type": "EQUITY_STANDARD"
@@ -7144,6 +7188,10 @@
   "ULTY": {
    "n": "YieldMax Ultra Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
+  },
+  "UMBF": {
+   "n": "UMB Financial",
+   "type": "EQUITY_STANDARD"
   },
   "UMC": {
    "n": "United Microelectronics",
@@ -7593,6 +7641,10 @@
    "n": "Wayfair",
    "type": "EQUITY_STANDARD"
   },
+  "WAFD": {
+   "n": "WaFd",
+   "type": "EQUITY_STANDARD"
+  },
   "WAL": {
    "n": "Western Alliance Bancorporation",
    "type": "EQUITY_STANDARD"
@@ -7725,8 +7777,16 @@
    "n": "Western Copper and Gold Corporation",
    "type": "ADR_VARIABLE"
   },
+  "WSBC": {
+   "n": "WesBanco",
+   "type": "EQUITY_STANDARD"
+  },
   "WSC": {
    "n": "WillScot Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "WSFS": {
+   "n": "WSFS Financial",
    "type": "EQUITY_STANDARD"
   },
   "WSO": {
