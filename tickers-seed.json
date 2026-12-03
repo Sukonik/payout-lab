@@ -865,6 +865,10 @@
    "n": "Vanguard Long-Term Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "BLZE": {
+   "n": "Backblaze",
+   "type": "EQUITY_STANDARD"
+  },
   "BMBL": {
    "n": "Bumble",
    "type": "EQUITY_STANDARD"
@@ -959,6 +963,10 @@
   },
   "BRSP": {
    "n": "BrightSpire Capital",
+   "type": "EQUITY_STANDARD"
+  },
+  "BRT": {
+   "n": "BRT Apartments",
    "type": "EQUITY_STANDARD"
   },
   "BRX": {
@@ -1293,6 +1301,10 @@
    "n": "Cleveland-Cliffs",
    "type": "EQUITY_STANDARD"
   },
+  "CLFD": {
+   "n": "Clearfield",
+   "type": "EQUITY_STANDARD"
+  },
   "CLIP": {
    "n": "Global X 1-3 Month T-Bill ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1487,6 +1499,10 @@
   },
   "CRI": {
    "n": "Carter's",
+   "type": "EQUITY_STANDARD"
+  },
+  "CRNC": {
+   "n": "Cerence",
    "type": "EQUITY_STANDARD"
   },
   "CROX": {
@@ -2681,6 +2697,10 @@
    "n": "First Trust Preferred Securities and Income ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FPI": {
+   "n": "Farmland Partners",
+   "type": "EQUITY_STANDARD"
+  },
   "FPX": {
    "n": "First Trust US Equity Opportunities",
    "type": "ETF_PASS_THROUGH"
@@ -3147,6 +3167,10 @@
   },
   "GXO": {
    "n": "GXO Logistics",
+   "type": "EQUITY_STANDARD"
+  },
+  "GYRO": {
+   "n": "Gyrodyne",
    "type": "EQUITY_STANDARD"
   },
   "H": {
@@ -4845,6 +4869,10 @@
    "n": "New Jersey Resources",
    "type": "EQUITY_STANDARD"
   },
+  "NLOP": {
+   "n": "Net Lease Office Properties",
+   "type": "EQUITY_STANDARD"
+  },
   "NLR": {
    "n": "VanEck Uranium and Nuclear",
    "type": "ETF_PASS_THROUGH"
@@ -4903,6 +4931,10 @@
   },
   "NTAP": {
    "n": "NetApp",
+   "type": "EQUITY_STANDARD"
+  },
+  "NTCT": {
+   "n": "NetScout Systems",
    "type": "EQUITY_STANDARD"
   },
   "NTES": {
@@ -4975,6 +5007,10 @@
   },
   "NWN": {
    "n": "Northwest Natural Holding",
+   "type": "EQUITY_STANDARD"
+  },
+  "NXDT": {
+   "n": "NexPoint Diversified Real Estate Trust",
    "type": "EQUITY_STANDARD"
   },
   "NXE": {
@@ -5297,6 +5333,10 @@
    "n": "PDD Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "PDFS": {
+   "n": "PDF Solutions",
+   "type": "EQUITY_STANDARD"
+  },
   "PDM": {
    "n": "Piedmont Realty Trust",
    "type": "EQUITY_STANDARD"
@@ -5375,6 +5415,10 @@
   },
   "PII": {
    "n": "Polaris Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "PINE": {
+   "n": "Alpine Income Property Trust",
    "type": "EQUITY_STANDARD"
   },
   "PINS": {
@@ -5589,6 +5633,10 @@
    "n": "Pure Storage",
    "type": "EQUITY_STANDARD"
   },
+  "PSTL": {
+   "n": "Postal Realty Trust",
+   "type": "EQUITY_STANDARD"
+  },
   "PTCT": {
    "n": "PTC Therapeutics",
    "type": "EQUITY_STANDARD"
@@ -5735,6 +5783,10 @@
   },
   "QUBT": {
    "n": "Quantum Computing Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "QUIK": {
+   "n": "QuickLogic",
    "type": "EQUITY_STANDARD"
   },
   "R": {
@@ -6531,6 +6583,10 @@
   },
   "SONY": {
    "n": "Sony Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "SOTK": {
+   "n": "Sono-Tek",
    "type": "EQUITY_STANDARD"
   },
   "SOUN": {
