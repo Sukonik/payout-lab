@@ -1,6 +1,6 @@
 {
  "note": "Stock split history. Dates are the first day trading at the new share count. Entries with ver 1 were cross-checked against company filings or reputable coverage; ver 0 entries come from the public record and are replaced by Tiingo-derived values when the refresh Action reaches that ticker. `upcoming` is hand-kept: add only splits an issuer has announced, with a source link. Nothing here predicts a split.",
- "updated": "2026-12-03T03:05:21.792Z",
+ "updated": "2026-12-03T13:55:46.654Z",
  "upcomingAsOf": "2026-12-03",
  "tickers": {
   "A": {
@@ -325,7 +325,7 @@
      "post": 26.36
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ACHC": {
    "n": "Acadia Healthcare",
@@ -486,7 +486,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ADM": {
    "n": "Archer Daniels Midland",
@@ -667,7 +667,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ADP": {
    "n": "Automatic Data Processing",
@@ -708,7 +708,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ADSK": {
    "n": "Autodesk",
@@ -742,7 +742,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ADTN": {
    "n": "ADTRAN Holdings",
@@ -767,7 +767,7 @@
   "AEE": {
    "n": "Ameren",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AEO": {
    "n": "American Eagle Outfitters",
@@ -828,7 +828,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AES": {
    "n": "AES Corporation",
@@ -1001,6 +1001,19 @@
    ],
    "u": "2026-11-29"
   },
+  "AGM": {
+   "n": "Federal Agricultural Mortgage",
+   "s": [
+    {
+     "d": "1999-08-02",
+     "a": 3,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "AGX": {
    "n": "Argan",
    "s": [
@@ -1136,7 +1149,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AIR": {
    "n": "AAR Corp.",
@@ -1224,12 +1237,12 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AIZ": {
    "n": "Assurant",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AJG": {
    "n": "Arthur J. Gallagher & Co.",
@@ -1256,7 +1269,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AKAM": {
    "n": "Akamai Technologies",
@@ -1332,12 +1345,12 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ALLE": {
    "n": "Allegion",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ALLY": {
    "n": "Ally Financial",
@@ -1432,7 +1445,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AMC": {
    "n": "AMC Entertainment Holdings",
@@ -1460,7 +1473,7 @@
      "post": 44.16
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AMD": {
    "n": "Advanced Micro Devices",
@@ -1532,7 +1545,7 @@
      "post": 33.51
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AMG": {
    "n": "Affiliated Managers Group",
@@ -1586,7 +1599,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AMLP": {
    "n": "Alerian MLP",
@@ -1604,7 +1617,7 @@
   "AMP": {
    "n": "Ameriprise Financial",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AMPY": {
    "n": "Amplify Energy",
@@ -1622,7 +1635,7 @@
   "AMT": {
    "n": "American Tower",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AMZN": {
    "n": "Amazon",
@@ -1658,7 +1671,7 @@
      "post": 124.79
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AN": {
    "n": "AutoNation",
@@ -1695,7 +1708,7 @@
      "post": 105.43
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ANF": {
    "n": "Abercrombie and Fitch",
@@ -1748,7 +1761,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AON": {
    "n": "Aon plc",
@@ -1782,7 +1795,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AOS": {
    "n": "A. O. Smith",
@@ -1870,7 +1883,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "APD": {
    "n": "Air Products",
@@ -1973,12 +1986,12 @@
      "post": 82.07
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "APO": {
    "n": "Apollo Global Management",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "APOG": {
    "n": "Apogee Enterprises",
@@ -2065,12 +2078,12 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "APTV": {
    "n": "Aptiv",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ARE": {
    "n": "Alexandria Real Estate Equities",
@@ -2080,7 +2093,7 @@
   "ARES": {
    "n": "Ares Management",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ARGT": {
    "n": "Global X MSCI Argentina",
@@ -2126,7 +2139,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ARTNA": {
    "n": "Artesian Resources",
@@ -2187,6 +2200,82 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "ASB": {
+   "n": "Associated Banc-Corp",
+   "s": [
+    {
+     "d": "1985-09-18",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1987-05-12",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1990-05-10",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1993-08-16",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1995-06-16",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1997-03-03",
+     "a": 6,
+     "b": 5,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1998-06-15",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2000-05-30",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2002-04-25",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-05-13",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "ASML": {
    "n": "ASML Holding",
@@ -2314,7 +2403,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ATRO": {
    "n": "Astronics Corporation",
@@ -2517,7 +2606,7 @@
   "AWK": {
    "n": "American Water Works",
    "s": [],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AWR": {
    "n": "American States Water",
@@ -2611,7 +2700,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "AZO": {
    "n": "AutoZone",
@@ -3509,7 +3598,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "BHE": {
    "n": "Benchmark Electronics",
@@ -3536,7 +3625,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "BHP": {
    "n": "BHP Group",
@@ -4056,6 +4145,19 @@
    ],
    "u": "2026-11-29"
   },
+  "BORR": {
+   "n": "Borr Drilling",
+   "s": [
+    {
+     "d": "2021-12-14",
+     "a": 1,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "BPOP": {
    "n": "Popular",
    "s": [
@@ -4120,7 +4222,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "BRID": {
    "n": "Bridgford Foods",
@@ -4175,7 +4277,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "BRK-B": {
    "n": "Berkshire Hathaway",
@@ -4255,6 +4357,19 @@
     }
    ],
    "u": "2026-11-28"
+  },
+  "BRT": {
+   "n": "BRT Apartments",
+   "s": [
+    {
+     "d": "1986-08-25",
+     "a": 1,
+     "b": 3,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "BSET": {
    "n": "Bassett Furniture Industries",
@@ -4426,7 +4541,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "BXP": {
    "n": "BXP, Inc.",
@@ -5487,7 +5602,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "CHCO": {
    "n": "City Holding Company",
@@ -5634,7 +5749,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "CHH": {
    "n": "Choice Hotels International",
@@ -5772,7 +5887,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "CINF": {
    "n": "Cincinnati Financial",
@@ -5925,6 +6040,19 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "CLFD": {
+   "n": "Clearfield",
+   "s": [
+    {
+     "d": "1989-04-03",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "CLIP": {
    "n": "Global X 1-3 Month T-Bill ETF",
@@ -6370,7 +6498,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "COF": {
    "n": "Capital One",
@@ -6915,7 +7043,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "CRWD": {
    "n": "CrowdStrike",
@@ -7190,7 +7318,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "CTSH": {
    "n": "Cognizant",
@@ -7648,7 +7776,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "DAL": {
    "n": "Delta Air Lines",
@@ -8428,6 +8556,19 @@
    ],
    "u": "2026-11-30"
   },
+  "DRD": {
+   "n": "DRDGOLD",
+   "s": [
+    {
+     "d": "2007-07-23",
+     "a": 1,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "DRI": {
    "n": "Darden Restaurants",
    "s": [
@@ -8597,7 +8738,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "DXCM": {
    "n": "Dexcom",
@@ -11949,7 +12090,7 @@
      "post": 109.91
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "GOOGL": {
    "n": "Alphabet Inc. (Class A)",
@@ -12085,7 +12226,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "GS": {
    "n": "Goldman Sachs",
@@ -12305,6 +12446,26 @@
     }
    ],
    "u": "2026-11-30"
+  },
+  "GYRO": {
+   "n": "Gyrodyne",
+   "s": [
+    {
+     "d": "2002-04-29",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2015-09-01",
+     "a": 9,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "HAL": {
    "n": "Halliburton",
@@ -13450,6 +13611,40 @@
    ],
    "u": "2026-11-28"
   },
+  "HWC": {
+   "n": "Hancock Whitney",
+   "s": [
+    {
+     "d": "1991-11-05",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1996-12-03",
+     "a": 23,
+     "b": 20,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2002-08-06",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-03-19",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "HWM": {
    "n": "Howmet Aerospace",
    "s": [],
@@ -13551,7 +13746,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IAU": {
    "n": "iShares Gold Trust",
@@ -13670,6 +13865,89 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "IBOC": {
+   "n": "International Bancshares",
+   "s": [
+    {
+     "d": "1996-06-10",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1997-06-10",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1998-06-15",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1999-06-14",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2000-06-13",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2001-06-18",
+     "a": 125,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2002-06-17",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2003-06-17",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-06-01",
+     "a": 5,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2005-06-01",
+     "a": 125,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2007-05-17",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "ICE": {
    "n": "Intercontinental Exchange",
@@ -13825,7 +14103,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IEX": {
    "n": "IDEX Corporation",
@@ -13912,7 +14190,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IGM": {
    "n": "iShares Expanded Tech Sector",
@@ -13925,7 +14203,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IGOV": {
    "n": "iShares International Treasury Bond ETF",
@@ -13964,7 +14242,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IGV": {
    "n": "iShares Expanded Tech-Software Sector",
@@ -13977,7 +14255,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IHE": {
    "n": "iShares U.S. Pharmaceuticals ETF",
@@ -14003,7 +14281,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IHG": {
    "n": "InterContinental Hotels Group",
@@ -14071,7 +14349,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IJH": {
    "n": "iShares Core S&P Mid-Cap",
@@ -14091,7 +14369,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IJJ": {
    "n": "iShares S&P Mid-Cap 400 Value",
@@ -14111,7 +14389,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IJK": {
    "n": "iShares S&P Mid-Cap 400 Growth",
@@ -14131,7 +14409,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IJR": {
    "n": "iShares Core S&P Small-Cap",
@@ -14151,7 +14429,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IJS": {
    "n": "iShares S&P Small-Cap 600 Value",
@@ -14171,7 +14449,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IJT": {
    "n": "iShares S&P Small-Cap 600 Growth",
@@ -14191,7 +14469,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ILF": {
    "n": "iShares Latin America 40",
@@ -14204,7 +14482,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ILMN": {
    "n": "Illumina, Inc.",
@@ -14251,6 +14529,19 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "INDB": {
+   "n": "Independent Bank Corp",
+   "s": [
+    {
+     "d": "1987-10-01",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "INGR": {
    "n": "Ingredion",
@@ -14412,6 +14703,19 @@
    ],
    "u": "2026-11-29"
   },
+  "IPI": {
+   "n": "Intrepid Potash",
+   "s": [
+    {
+     "d": "2020-08-14",
+     "a": 1,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "IQV": {
    "n": "IQVIA",
    "s": [],
@@ -14571,7 +14875,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ITM": {
    "n": "VanEck Intermediate Muni ETF",
@@ -14611,7 +14915,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ITUB": {
    "n": "Itau Unibanco Holding",
@@ -14734,7 +15038,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IUSG": {
    "n": "iShares Core S&P US Growth",
@@ -14747,7 +15051,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IUSV": {
    "n": "iShares Core S&P US Value",
@@ -14760,7 +15064,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IVOG": {
    "n": "Vanguard S&P Mid-Cap 400 Growth ETF",
@@ -14786,7 +15090,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IVOV": {
    "n": "Vanguard S&P Mid-Cap 400 Value ETF",
@@ -14812,7 +15116,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IVV": {
    "n": "iShares Core S&P 500 ETF",
@@ -14863,7 +15167,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IWM": {
    "n": "iShares Russell 2000 ETF",
@@ -14889,7 +15193,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IWP": {
    "n": "iShares Russell Mid-Cap Growth",
@@ -14909,7 +15213,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IWR": {
    "n": "iShares Russell Mid-Cap",
@@ -14922,7 +15226,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IWS": {
    "n": "iShares Russell Mid-Cap Value",
@@ -14935,7 +15239,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IXC": {
    "n": "iShares Global Energy ETF",
@@ -14987,7 +15291,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IYE": {
    "n": "iShares US Energy",
@@ -15000,7 +15304,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IYF": {
    "n": "iShares US Financials",
@@ -15013,7 +15317,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "IYG": {
    "n": "iShares US Financial Services",
@@ -15026,7 +15330,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "IYH": {
    "n": "iShares US Healthcare",
@@ -15039,7 +15343,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "IYJ": {
    "n": "iShares US Industrials",
@@ -15052,7 +15356,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "IYK": {
    "n": "iShares US Consumer Staples",
@@ -15065,7 +15369,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "IYR": {
    "n": "iShares US Real Estate",
@@ -15078,7 +15382,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "IYT": {
    "n": "iShares Transportation Average",
@@ -16119,6 +16423,19 @@
    ],
    "u": "2026-12-02"
   },
+  "KRO": {
+   "n": "Kronos Worldwide",
+   "s": [
+    {
+     "d": "2011-05-23",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "KROP": {
    "n": "Global X AgTech & Food Innovation ETF",
    "s": [
@@ -16404,7 +16721,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "LEN": {
    "n": "Lennar",
@@ -16471,7 +16788,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "LH": {
    "n": "Labcorp",
@@ -16752,7 +17069,7 @@
      "post": 35.91
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "LODE": {
    "n": "Comstock Inc.",
@@ -17019,7 +17336,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "LUV": {
    "n": "Southwest Airlines",
@@ -17120,7 +17437,20 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
+  },
+  "LXU": {
+   "n": "LSB Industries",
+   "s": [
+    {
+     "d": "2021-10-12",
+     "a": 13,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "LYB": {
    "n": "LyondellBasell",
@@ -17642,7 +17972,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "MGEE": {
    "n": "MGE Energy",
@@ -18000,7 +18330,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "MNRO": {
    "n": "Monro",
@@ -19069,7 +19399,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "NEU": {
    "n": "NewMarket Corporation",
@@ -19282,6 +19612,26 @@
    ],
    "u": "2026-11-30"
   },
+  "NL": {
+   "n": "NL Industries",
+   "s": [
+    {
+     "d": "1986-07-28",
+     "a": 5,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1988-12-23",
+     "a": 4,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "NLR": {
    "n": "VanEck Uranium and Nuclear",
    "s": [
@@ -19306,7 +19656,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "NOBL": {
    "n": "ProShares S&P 500 Dividend Aristocrats ETF",
@@ -19385,7 +19735,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "NOW": {
    "n": "ServiceNow",
@@ -19836,6 +20186,19 @@
    "s": [],
    "u": "2026-11-30"
   },
+  "NXDT": {
+   "n": "NexPoint Diversified Real Estate Trust",
+   "s": [
+    {
+     "d": "2015-10-06",
+     "a": 1,
+     "b": 4,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "NXPI": {
    "n": "NXP Semiconductors",
    "s": [],
@@ -19906,6 +20269,19 @@
     }
    ],
    "u": "2026-11-28"
+  },
+  "OBE": {
+   "n": "Obsidian Energy",
+   "s": [
+    {
+     "d": "2019-06-10",
+     "a": 1,
+     "b": 7,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "ODFL": {
    "n": "Old Dominion",
@@ -20244,7 +20620,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ORBT": {
    "n": "Tema Space and Satellite",
@@ -20291,7 +20667,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "ORCL": {
    "n": "Oracle Corporation",
@@ -20891,6 +21267,19 @@
     }
    ],
    "u": "2026-11-30"
+  },
+  "PB": {
+   "n": "Prosperity Bancshares",
+   "s": [
+    {
+     "d": "2002-06-03",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "PBI": {
    "n": "Pitney Bowes",
@@ -21534,6 +21923,19 @@
     }
    ],
    "u": "2026-11-30"
+  },
+  "PNFP": {
+   "n": "Pinnacle Financial Partners",
+   "s": [
+    {
+     "d": "2004-05-11",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "PNQI": {
    "n": "Invesco NASDAQ Internet ETF",
@@ -22191,7 +22593,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "QLD": {
    "n": "ProShares Ultra QQQ",
@@ -22300,6 +22702,19 @@
    ],
    "u": "2026-11-29"
   },
+  "QUIK": {
+   "n": "QuickLogic",
+   "s": [
+    {
+     "d": "2019-12-24",
+     "a": 1,
+     "b": 14,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "R": {
    "n": "Ryder System",
    "s": [
@@ -22389,7 +22804,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "REED": {
    "n": "Reed's Inc.",
@@ -22409,7 +22824,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "REG": {
    "n": "Regency Centers",
@@ -22453,6 +22868,33 @@
     }
    ],
    "u": "2026-11-28"
+  },
+  "REPX": {
+   "n": "Riley Exploration Permian",
+   "s": [
+    {
+     "d": "2001-08-30",
+     "a": 105,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2016-03-24",
+     "a": 1,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2021-03-01",
+     "a": 1,
+     "b": 12,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "RES": {
    "n": "RPC Inc.",
@@ -22941,7 +23383,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "ROK": {
    "n": "Rockwell Automation",
@@ -23522,7 +23964,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "RZG": {
    "n": "Invesco S&P SmallCap 600 Pure Growth ETF",
@@ -23947,7 +24389,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SCHM": {
    "n": "Schwab US Mid-Cap",
@@ -24188,7 +24630,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "SDIV": {
    "n": "Global X SuperDividend",
@@ -24353,6 +24795,40 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "SFNC": {
+   "n": "Simmons First National",
+   "s": [
+    {
+     "d": "1992-06-08",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1996-12-09",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2003-05-02",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2018-02-09",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "SGOL": {
    "n": "abrdn Physical Gold Shares",
@@ -24622,7 +25098,7 @@
      "post": 45.15
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SKYW": {
    "n": "SkyWest",
@@ -24744,7 +25220,7 @@
      "post": 73.75
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SM": {
    "n": "SM Energy",
@@ -24805,7 +25281,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SMH": {
    "n": "VanEck Semiconductor",
@@ -24831,7 +25307,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SMP": {
    "n": "Standard Motor Products",
@@ -24871,7 +25347,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "SNA": {
    "n": "Snap-on",
@@ -24944,7 +25420,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SO": {
    "n": "Southern Company",
@@ -25563,7 +26039,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "SQQQ": {
    "n": "ProShares UltraPro Short QQQ",
@@ -25645,7 +26121,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "SRE": {
    "n": "Sempra",
@@ -25688,6 +26164,47 @@
    ],
    "u": "2026-11-28"
   },
+  "SSB": {
+   "n": "South State",
+   "s": [
+    {
+     "d": "1997-06-02",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1998-10-29",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2002-11-20",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-12-20",
+     "a": 105,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2007-03-07",
+     "a": 105,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "SSD": {
    "n": "Simpson Manufacturing",
    "s": [
@@ -25719,7 +26236,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "SSO": {
    "n": "ProShares Ultra S&P500",
@@ -25780,7 +26297,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "STAG": {
    "n": "STAG Industrial",
@@ -26143,7 +26660,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "SYPR": {
    "n": "Sypris Solutions",
@@ -26311,7 +26828,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "TDG": {
    "n": "TransDigm Group",
@@ -26336,7 +26853,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "TDY": {
    "n": "Teledyne Technologies",
@@ -26383,7 +26900,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "TECL": {
    "n": "Direxion Daily Technology Bull 3X Shares",
@@ -26476,7 +26993,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "TEX": {
    "n": "Terex",
@@ -26584,7 +27101,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "TGT": {
    "n": "Target Corporation",
@@ -26961,7 +27478,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-27"
+   "u": "2026-12-03"
   },
   "TNK": {
    "n": "Teekay Tankers",
@@ -27009,6 +27526,40 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "TOWN": {
+   "n": "TowneBank",
+   "s": [
+    {
+     "d": "2002-02-26",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-06-18",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2005-08-24",
+     "a": 103,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2012-05-23",
+     "a": 103,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "TPL": {
    "n": "Texas Pacific Land Corporation",
@@ -27482,6 +28033,19 @@
    ],
    "u": "2026-11-30"
   },
+  "TROX": {
+   "n": "Tronox Holdings",
+   "s": [
+    {
+     "d": "2012-07-26",
+     "a": 5,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "TRV": {
    "n": "Travelers Companies (The)",
    "s": [
@@ -27851,7 +28415,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "TTI": {
    "n": "TETRA Technologies",
@@ -28058,6 +28622,33 @@
    ],
    "u": "2026-11-29"
   },
+  "UCB": {
+   "n": "United Community Banks",
+   "s": [
+    {
+     "d": "2002-05-30",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-04-29",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2011-06-20",
+     "a": 1,
+     "b": 5,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
   "UDR": {
    "n": "UDR, Inc.",
    "s": [
@@ -28202,6 +28793,54 @@
     }
    ],
    "u": "2026-11-29"
+  },
+  "UMBF": {
+   "n": "UMB Financial",
+   "s": [
+    {
+     "d": "1987-01-05",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1996-12-09",
+     "a": 105,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1997-12-09",
+     "a": 105,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1999-12-09",
+     "a": 110,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2001-12-10",
+     "a": 105,
+     "b": 100,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2006-05-31",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "UMC": {
    "n": "United Microelectronics",
@@ -28675,7 +29314,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "UVV": {
    "n": "Universal Corporation",
@@ -28737,7 +29376,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VEA": {
    "n": "Vanguard FTSE Developed Markets ETF",
@@ -28808,6 +29447,26 @@
     }
    ],
    "u": "2026-12-01"
+  },
+  "VHI": {
+   "n": "Valhi",
+   "s": [
+    {
+     "d": "2012-05-11",
+     "a": 3,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2020-06-02",
+     "a": 1,
+     "b": 12,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "VIAV": {
    "n": "Viavi Solutions",
@@ -28880,7 +29539,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VIG": {
    "n": "Vanguard Dividend Appreciation ETF",
@@ -28898,7 +29557,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VIOO": {
    "n": "Vanguard S&P Small-Cap 600 ETF",
@@ -28911,7 +29570,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VIOV": {
    "n": "Vanguard S&P Small-Cap 600 Value ETF",
@@ -28924,7 +29583,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VIXY": {
    "n": "ProShares VIX Short-Term Futures",
@@ -29311,7 +29970,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VONV": {
    "n": "Vanguard Russell 1000 Value",
@@ -29324,7 +29983,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VOO": {
    "n": "Vanguard S&P 500 ETF",
@@ -29352,7 +30011,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VRNS": {
    "n": "Varonis Systems",
@@ -29365,7 +30024,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VRSK": {
    "n": "Verisk Analytics",
@@ -29601,7 +30260,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VST": {
    "n": "Vistra Corp.",
@@ -29676,7 +30335,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-11-28"
+   "u": "2026-12-03"
   },
   "VUG": {
    "n": "Vanguard Growth ETF",
@@ -29757,6 +30416,103 @@
     }
    ],
    "u": "2026-11-30"
+  },
+  "WAFD": {
+   "n": "WaFd",
+   "s": [
+    {
+     "d": "1984-02-16",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1985-06-24",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1987-03-20",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1990-03-12",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1992-03-02",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1997-02-05",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1998-02-10",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1999-02-10",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2001-02-07",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2002-02-06",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2003-02-05",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2004-02-04",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2005-02-02",
+     "a": 11,
+     "b": 10,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "WAT": {
    "n": "Waters Corporation",
@@ -30297,6 +31053,39 @@
     }
    ],
    "u": "2026-11-30"
+  },
+  "WSBC": {
+   "n": "WesBanco",
+   "s": [
+    {
+     "d": "1993-04-23",
+     "a": 2,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "1997-08-04",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
+  },
+  "WSFS": {
+   "n": "WSFS Financial",
+   "s": [
+    {
+     "d": "2015-05-19",
+     "a": 3,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-03"
   },
   "WSM": {
    "n": "Williams-Sonoma, Inc.",
