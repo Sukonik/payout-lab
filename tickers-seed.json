@@ -921,6 +921,10 @@
    "n": "Boot Barn Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "BORR": {
+   "n": "Borr Drilling",
+   "type": "ADR_VARIABLE"
+  },
   "BOTZ": {
    "n": "Global X Robotics and Artificial Intelligence",
    "type": "ETF_PASS_THROUGH"
@@ -1893,6 +1897,10 @@
    "n": "Roundhill Memory ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "DRD": {
+   "n": "DRDGOLD",
+   "type": "ADR_VARIABLE"
+  },
   "DRH": {
    "n": "DiamondRock Hospitality",
    "type": "EQUITY_STANDARD"
@@ -2147,6 +2155,10 @@
   },
   "EPRT": {
    "n": "Essential Properties Realty Trust",
+   "type": "EQUITY_STANDARD"
+  },
+  "EPSN": {
+   "n": "Epsilon Energy",
    "type": "EQUITY_STANDARD"
   },
   "EQAL": {
@@ -3749,6 +3761,10 @@
    "n": "IPG Photonics",
    "type": "EQUITY_STANDARD"
   },
+  "IPI": {
+   "n": "Intrepid Potash",
+   "type": "EQUITY_STANDARD"
+  },
   "IPO": {
    "n": "Renaissance IPO ETF",
    "type": "ETF_PASS_THROUGH"
@@ -4213,6 +4229,10 @@
    "n": "Kite Realty Group Trust",
    "type": "EQUITY_STANDARD"
   },
+  "KRO": {
+   "n": "Kronos Worldwide",
+   "type": "EQUITY_STANDARD"
+  },
   "KROP": {
    "n": "Global X AgTech & Food Innovation ETF",
    "type": "ETF_PASS_THROUGH"
@@ -4467,6 +4487,10 @@
   },
   "LWLG": {
    "n": "Lightwave Logic",
+   "type": "EQUITY_STANDARD"
+  },
+  "LXU": {
+   "n": "LSB Industries",
    "type": "EQUITY_STANDARD"
   },
   "LYFT": {
@@ -4745,6 +4769,10 @@
    "n": "iShares MSCI USA Momentum Factor",
    "type": "ETF_PASS_THROUGH"
   },
+  "MTUS": {
+   "n": "Metallus",
+   "type": "EQUITY_STANDARD"
+  },
   "MTW": {
    "n": "Manitowoc Company",
    "type": "EQUITY_STANDARD"
@@ -4867,6 +4895,10 @@
   },
   "NJR": {
    "n": "New Jersey Resources",
+   "type": "EQUITY_STANDARD"
+  },
+  "NL": {
+   "n": "NL Industries",
    "type": "EQUITY_STANDARD"
   },
   "NLOP": {
@@ -5044,6 +5076,10 @@
   "OARK": {
    "n": "YieldMax Innovation Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
+  },
+  "OBE": {
+   "n": "Obsidian Energy",
+   "type": "ADR_VARIABLE"
   },
   "OC": {
    "n": "Owens Corning",
@@ -5485,6 +5521,10 @@
    "n": "Invesco NASDAQ Internet ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "PNRG": {
+   "n": "PrimeEnergy Resources",
+   "type": "EQUITY_STANDARD"
+  },
   "POET": {
    "n": "POET Technologies",
    "type": "ADR_VARIABLE"
@@ -5852,6 +5892,10 @@
   "REMX": {
    "n": "VanEck Rare Earth and Strategic Metals",
    "type": "ETF_PASS_THROUGH"
+  },
+  "REPX": {
+   "n": "Riley Exploration Permian",
+   "type": "EQUITY_STANDARD"
   },
   "RES": {
    "n": "RPC Inc.",
@@ -7109,6 +7153,10 @@
    "n": "Terreno Realty",
    "type": "EQUITY_STANDARD"
   },
+  "TROX": {
+   "n": "Tronox Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "TRTX": {
    "n": "TPG RE Finance Trust",
    "type": "EQUITY_STANDARD"
@@ -7479,6 +7527,10 @@
   },
   "VGZ": {
    "n": "Vista Gold Corp.",
+   "type": "EQUITY_STANDARD"
+  },
+  "VHI": {
+   "n": "Valhi",
    "type": "EQUITY_STANDARD"
   },
   "VIAV": {
