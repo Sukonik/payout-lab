@@ -1397,6 +1397,10 @@
    "n": "PC Connection",
    "type": "EQUITY_STANDARD"
   },
+  "CNYA": {
+   "n": "iShares MSCI China A ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "COCO": {
    "n": "Vita Coco Company",
    "type": "EQUITY_STANDARD"
@@ -1688,6 +1692,10 @@
   "DBI": {
    "n": "Designer Brands",
    "type": "EQUITY_STANDARD"
+  },
+  "DBJP": {
+   "n": "Xtrackers MSCI Japan Hedged Equity ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "DBO": {
    "n": "Invesco DB Oil",
@@ -2013,6 +2021,10 @@
    "n": "SPDR Bloomberg Emerging Markets Local Bond ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "ECH": {
+   "n": "iShares MSCI Chile ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "ECNS": {
    "n": "iShares MSCI China Small-Cap ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2087,6 +2099,10 @@
   },
   "EIRL": {
    "n": "iShares MSCI Ireland ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "EIS": {
+   "n": "iShares MSCI Israel ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "ELF": {
@@ -2188,6 +2204,10 @@
   "EPSN": {
    "n": "Epsilon Energy",
    "type": "EQUITY_STANDARD"
+  },
+  "EPU": {
+   "n": "iShares MSCI Peru and Global Exposure ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "EQAL": {
    "n": "Invesco Russell 1000 Equal Weight",
@@ -2303,6 +2323,10 @@
   },
   "EWJ": {
    "n": "iShares MSCI Japan",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "EWJV": {
+   "n": "iShares MSCI Japan Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "EWK": {
@@ -3287,6 +3311,10 @@
   },
   "HERO": {
    "n": "Global X Video Games & Esports ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "HEWJ": {
+   "n": "iShares Currency Hedged MSCI Japan ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "HGV": {
@@ -4316,6 +4344,10 @@
   "KRYS": {
    "n": "Krystal Biotech",
    "type": "EQUITY_STANDARD"
+  },
+  "KSA": {
+   "n": "iShares MSCI Saudi Arabia ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "KSS": {
    "n": "Kohls",
@@ -5817,6 +5849,10 @@
    "n": "Papa John's",
    "type": "EQUITY_STANDARD"
   },
+  "QAT": {
+   "n": "iShares MSCI Qatar ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "QBTS": {
    "n": "D-Wave Quantum",
    "type": "EQUITY_STANDARD"
@@ -7316,6 +7352,10 @@
   "UAA": {
    "n": "Under Armour",
    "type": "EQUITY_STANDARD"
+  },
+  "UAE": {
+   "n": "iShares MSCI UAE ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "UBSI": {
    "n": "United Bankshares",
