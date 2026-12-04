@@ -993,9 +993,25 @@
    "n": "Invesco BulletShares 2028 Corporate Bond ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "BSCT": {
+   "n": "Invesco BulletShares 2029 Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "BSCU": {
+   "n": "Invesco BulletShares 2030 Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "BSET": {
    "n": "Bassett Furniture Industries",
    "type": "EQUITY_STANDARD"
+  },
+  "BSJT": {
+   "n": "Invesco BulletShares 2029 High Yield Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "BSJU": {
+   "n": "Invesco BulletShares 2030 High Yield Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "BSV": {
    "n": "Vanguard Short-Term Bond",
@@ -1104,6 +1120,10 @@
   "CAL": {
    "n": "Caleres",
    "type": "EQUITY_STANDARD"
+  },
+  "CALF": {
+   "n": "Pacer US Small Cap Cash Cows 100 ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "CALM": {
    "n": "Cal-Maine Foods",
@@ -1741,6 +1761,10 @@
    "n": "Dimensional World ex US Core Equity 2",
    "type": "ETF_PASS_THROUGH"
   },
+  "DFCA": {
+   "n": "Dimensional California Municipal Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DFCF": {
    "n": "Dimensional Core Fixed Income ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1755,6 +1779,10 @@
   },
   "DFGR": {
    "n": "Dimensional Global Real Estate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFGX": {
+   "n": "Dimensional Global ex US Real Estate ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DFH": {
@@ -2457,6 +2485,10 @@
    "n": "First Trust Dow Jones Internet Index",
    "type": "ETF_PASS_THROUGH"
   },
+  "FDRR": {
+   "n": "Fidelity Dividend ETF for Rising Rates",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FENY": {
    "n": "Fidelity MSCI Energy",
    "type": "ETF_PASS_THROUGH"
@@ -2596,6 +2628,10 @@
   "FLR": {
    "n": "Fluor",
    "type": "EQUITY_STANDARD"
+  },
+  "FLRG": {
+   "n": "Fidelity US Multifactor ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "FLRN": {
    "n": "SPDR Bloomberg Investment Grade Floating Rate ETF",
@@ -2813,6 +2849,10 @@
    "n": "First Trust Indxx Global Natural Resources Income ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FTSL": {
+   "n": "First Trust Senior Loan ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FTSM": {
    "n": "First Trust Enhanced Short Maturity ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2956,6 +2996,10 @@
   "GCO": {
    "n": "Genesco",
    "type": "EQUITY_STANDARD"
+  },
+  "GCOW": {
+   "n": "Pacer Global Cash Cows Dividend ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "GDX": {
    "n": "VanEck Gold Miners",
@@ -3469,6 +3513,14 @@
    "n": "iShares iBonds Dec 2030 Term Corporate ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "IBDU": {
+   "n": "iShares iBonds Dec 2029 Term Corporate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "IBDV": {
+   "n": "iShares iBonds Dec 2030 Term Corporate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "IBIT": {
    "n": "iShares Bitcoin Trust",
    "type": "ETF_PASS_THROUGH"
@@ -3485,6 +3537,22 @@
    "n": "Ibotta",
    "type": "EQUITY_STANDARD"
   },
+  "IBTG": {
+   "n": "iShares iBonds Dec 2028 Term Treasury ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "IBTH": {
+   "n": "iShares iBonds Dec 2029 Term Treasury ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "IBTI": {
+   "n": "iShares iBonds Dec 2030 Term Treasury ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "IBTJ": {
+   "n": "iShares iBonds Dec 2031 Term Treasury ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "IBUY": {
    "n": "Amplify Online Retail ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3499,6 +3567,10 @@
   },
   "ICLN": {
    "n": "iShares Global Clean Energy",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "ICOW": {
+   "n": "Pacer Developed Markets International Cash Cows 100 ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "ICSH": {
@@ -5693,9 +5765,17 @@
    "n": "Invesco Healthcare Select Tilt ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "PTLC": {
+   "n": "Pacer Trendpilot US Large Cap ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "PTLO": {
    "n": "Portillo's",
    "type": "EQUITY_STANDARD"
+  },
+  "PTMC": {
+   "n": "Pacer Trendpilot US Mid Cap ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "PTON": {
    "n": "Peloton Interactive",
@@ -6321,6 +6401,10 @@
    "n": "ALPS Sector Dividend Dogs ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SDVY": {
+   "n": "First Trust SMID Cap Rising Dividend Achievers ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SE": {
    "n": "Sea Limited",
    "type": "EQUITY_STANDARD"
@@ -6575,6 +6659,10 @@
   },
   "SMOG": {
    "n": "VanEck Low Carbon Energy ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "SMOT": {
+   "n": "VanEck Morningstar SMID Moat ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "SMP": {
