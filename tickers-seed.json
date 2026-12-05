@@ -165,6 +165,10 @@
    "n": "Argan",
    "type": "EQUITY_STANDARD"
   },
+  "AGYS": {
+   "n": "Agilysys",
+   "type": "EQUITY_STANDARD"
+  },
   "AHT": {
    "n": "Ashford Hospitality Trust",
    "type": "EQUITY_STANDARD"
@@ -1737,6 +1741,10 @@
    "n": "Douglas Emmett",
    "type": "EQUITY_STANDARD"
   },
+  "DEM": {
+   "n": "WisdomTree Emerging Markets High Dividend Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DEO": {
    "n": "Diageo",
    "type": "ADR_VARIABLE"
@@ -1983,6 +1991,10 @@
   },
   "DWAS": {
    "n": "Invesco Dorsey Wright SmallCap Momentum ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DWX": {
+   "n": "SPDR S&P International Dividend ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DX": {
@@ -2541,6 +2553,10 @@
    "n": "F&G Annuities & Life",
    "type": "EQUITY_STANDARD"
   },
+  "FGD": {
+   "n": "First Trust Dow Jones Global Select Dividend Index Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FHB": {
    "n": "First Hawaiian",
    "type": "EQUITY_STANDARD"
@@ -3076,6 +3092,10 @@
   "GKOS": {
    "n": "Glaukos",
    "type": "EQUITY_STANDARD"
+  },
+  "GLBE": {
+   "n": "Global-E Online",
+   "type": "ADR_VARIABLE"
   },
   "GLD": {
    "n": "SPDR Gold Shares",
@@ -4829,6 +4849,10 @@
    "n": "MP Materials",
    "type": "EQUITY_STANDARD"
   },
+  "MQ": {
+   "n": "Marqeta",
+   "type": "EQUITY_STANDARD"
+  },
   "MRCY": {
    "n": "Mercury Systems",
    "type": "EQUITY_STANDARD"
@@ -5793,6 +5817,10 @@
    "n": "ProShares Short QQQ",
    "type": "ETF_PASS_THROUGH"
   },
+  "PSR": {
+   "n": "Invesco Active US Real Estate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "PSTG": {
    "n": "Pure Storage",
    "type": "EQUITY_STANDARD"
@@ -5884,6 +5912,10 @@
   "QDEL": {
    "n": "QuidelOrtho",
    "type": "EQUITY_STANDARD"
+  },
+  "QDF": {
+   "n": "FlexShares Quality Dividend Index Fund",
+   "type": "ETF_PASS_THROUGH"
   },
   "QDTE": {
    "n": "Roundhill Innovation-100 0DTE Covered Call Strategy",
@@ -7268,6 +7300,10 @@
   "TOLZ": {
    "n": "ProShares DJ Brookfield Global Infrastructure ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "TOST": {
+   "n": "Toast",
+   "type": "EQUITY_STANDARD"
   },
   "TOTL": {
    "n": "SPDR DoubleLine Total Return Tactical",
