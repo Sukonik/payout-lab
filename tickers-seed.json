@@ -201,6 +201,10 @@
    "n": "Astera Labs",
    "type": "EQUITY_STANDARD"
   },
+  "ALCO": {
+   "n": "Alico",
+   "type": "EQUITY_STANDARD"
+  },
   "ALG": {
    "n": "Alamo Group",
    "type": "EQUITY_STANDARD"
@@ -2023,6 +2027,10 @@
   },
   "EBC": {
    "n": "Eastern Bankshares",
+   "type": "EQUITY_STANDARD"
+  },
+  "EBF": {
+   "n": "Ennis",
    "type": "EQUITY_STANDARD"
   },
   "EBIZ": {
@@ -4517,6 +4525,10 @@
    "n": "Lemonade",
    "type": "EQUITY_STANDARD"
   },
+  "LMNR": {
+   "n": "Limoneira",
+   "type": "EQUITY_STANDARD"
+  },
   "LNC": {
    "n": "Lincoln National",
    "type": "EQUITY_STANDARD"
@@ -6944,6 +6956,10 @@
   "SPTS": {
    "n": "SPDR Portfolio Short Term Treasury",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SPWH": {
+   "n": "Sportsmans Warehouse Holdings",
+   "type": "EQUITY_STANDARD"
   },
   "SPXC": {
    "n": "SPX Technologies",
