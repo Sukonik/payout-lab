@@ -4953,6 +4953,10 @@
    "n": "MYR Group",
    "type": "EQUITY_STANDARD"
   },
+  "NAT": {
+   "n": "Nordic American Tankers",
+   "type": "ADR_VARIABLE"
+  },
   "NB": {
    "n": "NioCorp Developments",
    "type": "ADR_VARIABLE"
@@ -7336,6 +7340,10 @@
   "TRIP": {
    "n": "Tripadvisor",
    "type": "EQUITY_STANDARD"
+  },
+  "TRMD": {
+   "n": "TORM plc",
+   "type": "ADR_VARIABLE"
   },
   "TRN": {
    "n": "Trinity Industries",
