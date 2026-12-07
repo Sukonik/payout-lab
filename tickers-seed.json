@@ -2069,6 +2069,10 @@
    "n": "iShares MSCI Emerging Markets Min Vol Factor ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "EES": {
+   "n": "WisdomTree US SmallCap Earnings Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "EFA": {
    "n": "iShares MSCI EAFE",
    "type": "ETF_PASS_THROUGH"
@@ -2096,6 +2100,10 @@
   "EFV": {
    "n": "iShares MSCI EAFE Value ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "EGHT": {
+   "n": "8x8",
+   "type": "EQUITY_STANDARD"
   },
   "EGO": {
    "n": "Eldorado Gold",
@@ -2163,6 +2171,10 @@
   },
   "ENFR": {
    "n": "Alerian Energy Infrastructure ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "ENOR": {
+   "n": "iShares MSCI Norway ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "ENPH": {
@@ -2439,6 +2451,10 @@
   },
   "EZBC": {
    "n": "Franklin Bitcoin",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "EZM": {
+   "n": "WisdomTree US MidCap Earnings Fund",
    "type": "ETF_PASS_THROUGH"
   },
   "EZU": {
@@ -4059,6 +4075,10 @@
   },
   "IWV": {
    "n": "iShares Russell 3000",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "IWX": {
+   "n": "iShares Russell Top 200 Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "IWY": {
@@ -5736,6 +5756,10 @@
   "PRCT": {
    "n": "PROCEPT BioRobotics",
    "type": "EQUITY_STANDARD"
+  },
+  "PRFZ": {
+   "n": "Invesco FTSE RAFI US 1500 Small-Mid ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "PRGO": {
    "n": "Perrigo",
