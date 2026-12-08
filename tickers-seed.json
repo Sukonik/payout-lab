@@ -2041,6 +2041,10 @@
    "n": "SPDR Bloomberg Emerging Markets Local Bond ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "EC": {
+   "n": "Ecopetrol",
+   "type": "ADR_VARIABLE"
+  },
   "ECH": {
    "n": "iShares MSCI Chile ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3689,6 +3693,10 @@
    "n": "iShares U.S. Utilities ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "IE": {
+   "n": "Ivanhoe Electric",
+   "type": "EQUITY_STANDARD"
+  },
   "IEF": {
    "n": "iShares 7-10 Year Treasury Bond",
    "type": "ETF_PASS_THROUGH"
@@ -5061,6 +5069,10 @@
    "n": "FlexShares STOXX Global Broad Infrastructure",
    "type": "ETF_PASS_THROUGH"
   },
+  "NG": {
+   "n": "NovaGold Resources",
+   "type": "ADR_VARIABLE"
+  },
   "NGVC": {
    "n": "Natural Grocers",
    "type": "EQUITY_STANDARD"
@@ -5468,6 +5480,10 @@
   "PALL": {
    "n": "abrdn Physical Palladium Shares",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PAM": {
+   "n": "Pampa Energia",
+   "type": "ADR_VARIABLE"
   },
   "PARR": {
    "n": "Par Pacific Holdings",
@@ -7253,6 +7269,10 @@
    "n": "Taseko Mines",
    "type": "EQUITY_STANDARD"
   },
+  "TGS": {
+   "n": "Transportadora de Gas del Sur",
+   "type": "ADR_VARIABLE"
+  },
   "THC": {
    "n": "Tenet Healthcare",
    "type": "EQUITY_STANDARD"
@@ -7817,6 +7837,10 @@
    "n": "Vanguard Industrials",
    "type": "ETF_PASS_THROUGH"
   },
+  "VIST": {
+   "n": "Vista Energy",
+   "type": "ADR_VARIABLE"
+  },
   "VITL": {
    "n": "Vital Farms",
    "type": "EQUITY_STANDARD"
@@ -8340,6 +8364,10 @@
   "YORW": {
    "n": "York Water",
    "type": "EQUITY_STANDARD"
+  },
+  "YPF": {
+   "n": "YPF Sociedad Anonima",
+   "type": "ADR_VARIABLE"
   },
   "YUMC": {
    "n": "Yum China Holdings",
