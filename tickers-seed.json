@@ -1593,6 +1593,10 @@
    "n": "Carlisle Companies",
    "type": "EQUITY_STANDARD"
   },
+  "CSR": {
+   "n": "Centerspace",
+   "type": "EQUITY_STANDARD"
+  },
   "CTO": {
    "n": "CTO Realty Growth",
    "type": "EQUITY_STANDARD"
@@ -5815,6 +5819,10 @@
   },
   "PRIM": {
    "n": "Primoris Services",
+   "type": "EQUITY_STANDARD"
+  },
+  "PRKS": {
+   "n": "United Parks & Resorts",
    "type": "EQUITY_STANDARD"
   },
   "PRLB": {
