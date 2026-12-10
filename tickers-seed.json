@@ -2789,6 +2789,14 @@
    "n": "Schwab Fundamental US Small Company Index",
    "type": "ETF_PASS_THROUGH"
   },
+  "FNDB": {
+   "n": "Schwab Fundamental US Broad Market ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FNDC": {
+   "n": "Schwab Fundamental International Small Company ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FNDE": {
    "n": "Schwab Fundamental Emerging Markets Large Company Index",
    "type": "ETF_PASS_THROUGH"
@@ -6569,6 +6577,10 @@
    "n": "ScanSource",
    "type": "EQUITY_STANDARD"
   },
+  "SCYB": {
+   "n": "Schwab High Yield Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SCZ": {
    "n": "iShares MSCI EAFE Small-Cap",
    "type": "ETF_PASS_THROUGH"
@@ -7203,6 +7215,10 @@
   },
   "SVOL": {
    "n": "Simplify Volatility Premium",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "SWAN": {
+   "n": "Amplify BlackSwan Growth and Treasury Core ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "SWX": {
