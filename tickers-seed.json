@@ -1917,6 +1917,10 @@
    "n": "WisdomTree US LargeCap Dividend",
    "type": "ETF_PASS_THROUGH"
   },
+  "DLO": {
+   "n": "DLocal",
+   "type": "ADR_VARIABLE"
+  },
   "DLTH": {
    "n": "Duluth Holdings",
    "type": "EQUITY_STANDARD"
@@ -4889,6 +4893,10 @@
    "n": "Modine Manufacturing",
    "type": "EQUITY_STANDARD"
   },
+  "MOMO": {
+   "n": "Hello Group",
+   "type": "ADR_VARIABLE"
+  },
   "MOO": {
    "n": "VanEck Agribusiness",
    "type": "ETF_PASS_THROUGH"
@@ -7143,6 +7151,10 @@
   },
   "STM": {
    "n": "STMicroelectronics",
+   "type": "ADR_VARIABLE"
+  },
+  "STNE": {
+   "n": "StoneCo",
    "type": "ADR_VARIABLE"
   },
   "STNG": {
