@@ -6653,6 +6653,10 @@
    "n": "Super Group",
    "type": "ADR_VARIABLE"
   },
+  "SGI": {
+   "n": "Somnigroup International",
+   "type": "EQUITY_STANDARD"
+  },
   "SGML": {
    "n": "Sigma Lithium Corporation",
    "type": "ADR_VARIABLE"
@@ -6796,6 +6800,10 @@
   "SLG": {
    "n": "SL Green Realty",
    "type": "EQUITY_STANDARD"
+  },
+  "SLI": {
+   "n": "Standard Lithium",
+   "type": "ADR_VARIABLE"
   },
   "SLM": {
    "n": "SLM Corporation",
