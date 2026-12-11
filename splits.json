@@ -1,7 +1,7 @@
 {
  "note": "Stock split history. Dates are the first day trading at the new share count. Entries with ver 1 were cross-checked against company filings or reputable coverage; ver 0 entries come from the public record and are replaced by Tiingo-derived values when the refresh Action reaches that ticker. `upcoming` is hand-kept: add only splits an issuer has announced, with a source link. Nothing here predicts a split.",
- "updated": "2026-12-11T04:49:35.939Z",
- "upcomingAsOf": "2026-12-10",
+ "updated": "2026-12-11T20:04:27.184Z",
+ "upcomingAsOf": "2026-12-11",
  "tickers": {
   "A": {
    "n": "Agilent Technologies",
@@ -32212,17 +32212,6 @@
  },
  "upcoming": [
   {
-   "t": "AIFC",
-   "n": "AI Financial Corporation",
-   "a": 1,
-   "b": 40,
-   "exDate": "2026-12-10",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
-  },
-  {
    "t": "BLNK",
    "n": "Blink Energy Co.",
    "a": 1,
@@ -32231,7 +32220,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "CETX",
@@ -32242,7 +32231,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "CYPH",
@@ -32253,7 +32242,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "HPAI",
@@ -32264,7 +32253,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "JDZG",
@@ -32275,7 +32264,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "MYSZ",
@@ -32286,7 +32275,40 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "CENN",
+   "n": "Cenntro Inc.",
+   "a": 1,
+   "b": 25,
+   "exDate": "2026-12-14",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "DGNX",
+   "n": "Diginex Limited",
+   "a": 1,
+   "b": 10,
+   "exDate": "2026-12-14",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "GMHS",
+   "n": "Gamehaus Holdings Inc.",
+   "a": 1,
+   "b": 10,
+   "exDate": "2026-12-14",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
   },
   {
    "t": "OPTT",
@@ -32297,7 +32319,40 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "PCSA",
+   "n": "Processa Pharmaceuticals, Inc.",
+   "a": 1,
+   "b": 9,
+   "exDate": "2026-12-14",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "RYET",
+   "n": "Ruanyun Edai Technology Inc.",
+   "a": 1,
+   "b": 30,
+   "exDate": "2026-12-14",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "ZCMD",
+   "n": "ZHONGCHAO INC.",
+   "a": 1,
+   "b": 83,
+   "exDate": "2026-12-14",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
   },
   {
    "t": "ARCX",
@@ -32308,7 +32363,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "COHX",
@@ -32319,7 +32374,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "IGC",
@@ -32330,7 +32385,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "LWLX",
@@ -32341,7 +32396,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "NEBX",
@@ -32352,7 +32407,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "NVTX",
@@ -32363,7 +32418,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "ONDU",
@@ -32374,7 +32429,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "PATX",
@@ -32385,7 +32440,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "QBTX",
@@ -32396,7 +32451,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "RMBX",
@@ -32407,7 +32462,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "UPSX",
@@ -32418,7 +32473,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "WDCX",
@@ -32429,7 +32484,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "WULX",
@@ -32440,7 +32495,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "t": "GLTR",
@@ -32451,7 +32506,18 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
+  },
+  {
+   "t": "QNME",
+   "n": "Quanome Technologies, Inc.",
+   "a": 1,
+   "b": 50,
+   "exDate": "2026-12-21",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-11"
   }
  ]
 }
