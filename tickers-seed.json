@@ -2489,6 +2489,10 @@
    "n": "iShares MSCI Eurozone",
    "type": "ETF_PASS_THROUGH"
   },
+  "FAB": {
+   "n": "First Trust Multi Cap Value AlphaDEX Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FAF": {
    "n": "First American Financial",
    "type": "EQUITY_STANDARD"
@@ -2975,6 +2979,10 @@
   },
   "FTXN": {
    "n": "First Trust Nasdaq Oil & Gas ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FTXO": {
+   "n": "First Trust Nasdaq Bank ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "FTXR": {
@@ -5647,6 +5655,10 @@
   },
   "PEY": {
    "n": "Invesco High Yield Equity Dividend Achievers",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "PEZ": {
+   "n": "Invesco Consumer Cyclicals Momentum ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "PFF": {
