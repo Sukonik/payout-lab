@@ -481,6 +481,10 @@
    "n": "Associated Banc-Corp",
    "type": "EQUITY_STANDARD"
   },
+  "ASC": {
+   "n": "Ardmore Shipping",
+   "type": "ADR_VARIABLE"
+  },
   "ASHR": {
    "n": "Xtrackers Harvest CSI 300 China A-Shares",
    "type": "ETF_PASS_THROUGH"
@@ -3181,6 +3185,10 @@
    "n": "SPDR Gold MiniShares",
    "type": "ETF_PASS_THROUGH"
   },
+  "GLNG": {
+   "n": "Golar LNG",
+   "type": "ADR_VARIABLE"
+  },
   "GLOB": {
    "n": "Globant",
    "type": "ADR_VARIABLE"
@@ -5125,6 +5133,10 @@
    "n": "Nexa Resources",
    "type": "ADR_VARIABLE"
   },
+  "NFE": {
+   "n": "New Fortress Energy",
+   "type": "EQUITY_STANDARD"
+  },
   "NFG": {
    "n": "National Fuel Gas",
    "type": "EQUITY_STANDARD"
@@ -5152,6 +5164,10 @@
   "NICE": {
    "n": "NICE Ltd",
    "type": "ADR_VARIABLE"
+  },
+  "NINE": {
+   "n": "Nine Energy Service",
+   "type": "EQUITY_STANDARD"
   },
   "NIO": {
    "n": "NIO",
