@@ -433,6 +433,10 @@
    "n": "ARK Space Exploration and Innovation",
    "type": "ETF_PASS_THROUGH"
   },
+  "ARLO": {
+   "n": "Arlo Technologies",
+   "type": "EQUITY_STANDARD"
+  },
   "ARM": {
    "n": "Arm Holdings",
    "type": "EQUITY_STANDARD"
@@ -2241,6 +2245,10 @@
    "n": "EPAM Systems",
    "type": "EQUITY_STANDARD"
   },
+  "EPC": {
+   "n": "Edgewell Personal Care",
+   "type": "EQUITY_STANDARD"
+  },
   "EPHE": {
    "n": "iShares MSCI Philippines ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3429,6 +3437,10 @@
    "n": "Hecla Mining",
    "type": "EQUITY_STANDARD"
   },
+  "HLF": {
+   "n": "Herbalife",
+   "type": "EQUITY_STANDARD"
+  },
   "HLI": {
    "n": "Houlihan Lokey",
    "type": "EQUITY_STANDARD"
@@ -3453,6 +3465,10 @@
    "n": "Harmony Gold Mining",
    "type": "ADR_VARIABLE"
   },
+  "HNI": {
+   "n": "HNI Corp",
+   "type": "EQUITY_STANDARD"
+  },
   "HODL": {
    "n": "VanEck Bitcoin",
    "type": "ETF_PASS_THROUGH"
@@ -3472,6 +3488,10 @@
   "HOMZ": {
    "n": "Hoya Capital Housing ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "HOV": {
+   "n": "Hovnanian Enterprises",
+   "type": "EQUITY_STANDARD"
   },
   "HP": {
    "n": "Helmerich & Payne",
@@ -4801,6 +4821,10 @@
    "n": "SPDR S&P MidCap 400",
    "type": "ETF_PASS_THROUGH"
   },
+  "MED": {
+   "n": "Medifast",
+   "type": "EQUITY_STANDARD"
+  },
   "MEDP": {
    "n": "Medpace Holdings",
    "type": "EQUITY_STANDARD"
@@ -5249,6 +5273,10 @@
    "n": "Nuveen Short-Term REIT ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "NUS": {
+   "n": "Nu Skin Enterprises",
+   "type": "EQUITY_STANDARD"
+  },
   "NVDY": {
    "n": "YieldMax NVDA Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
@@ -5327,6 +5355,10 @@
   },
   "OC": {
    "n": "Owens Corning",
+   "type": "EQUITY_STANDARD"
+  },
+  "ODC": {
+   "n": "Oil-Dri Corporation of America",
    "type": "EQUITY_STANDARD"
   },
   "OEF": {
@@ -7293,6 +7325,10 @@
    "n": "Trip.com Group",
    "type": "ADR_VARIABLE"
   },
+  "TDC": {
+   "n": "Teradata",
+   "type": "EQUITY_STANDARD"
+  },
   "TDIV": {
    "n": "First Trust NASDAQ Technology Dividend",
    "type": "ETF_PASS_THROUGH"
@@ -7721,6 +7757,10 @@
    "n": "iShares MSCI USA Min Vol Factor",
    "type": "ETF_PASS_THROUGH"
   },
+  "USNA": {
+   "n": "USANA Health Sciences",
+   "type": "EQUITY_STANDARD"
+  },
   "USO": {
    "n": "United States Oil Fund",
    "type": "ETF_PASS_THROUGH"
@@ -7908,6 +7948,10 @@
   "VIOV": {
    "n": "Vanguard S&P Small-Cap 600 Value ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "VIRC": {
+   "n": "Virco Mfg",
+   "type": "EQUITY_STANDARD"
   },
   "VIRT": {
    "n": "Virtu Financial",
