@@ -6369,6 +6369,10 @@
    "n": "RPM International",
    "type": "EQUITY_STANDARD"
   },
+  "RPT": {
+   "n": "RPT Realty",
+   "type": "EQUITY_STANDARD"
+  },
   "RPV": {
    "n": "Invesco S&P 500 Pure Value ETF",
    "type": "ETF_PASS_THROUGH"
