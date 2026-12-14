@@ -473,6 +473,10 @@
    "n": "Arrowhead Pharmaceuticals",
    "type": "EQUITY_STANDARD"
   },
+  "AS": {
+   "n": "Amer Sports",
+   "type": "ADR_VARIABLE"
+  },
   "ASAN": {
    "n": "Asana",
    "type": "EQUITY_STANDARD"
@@ -979,6 +983,10 @@
   },
   "BRKR": {
    "n": "Bruker",
+   "type": "EQUITY_STANDARD"
+  },
+  "BRLT": {
+   "n": "Brilliant Earth Group",
    "type": "EQUITY_STANDARD"
   },
   "BROS": {
@@ -3001,6 +3009,10 @@
    "n": "First Trust Nasdaq Transportation ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FUBO": {
+   "n": "fuboTV",
+   "type": "EQUITY_STANDARD"
+  },
   "FUL": {
    "n": "H.B. Fuller",
    "type": "EQUITY_STANDARD"
@@ -4969,6 +4981,10 @@
    "n": "MP Materials",
    "type": "EQUITY_STANDARD"
   },
+  "MPAA": {
+   "n": "Motorcar Parts of America",
+   "type": "EQUITY_STANDARD"
+  },
   "MQ": {
    "n": "Marqeta",
    "type": "EQUITY_STANDARD"
@@ -5580,6 +5596,10 @@
   "PAM": {
    "n": "Pampa Energia",
    "type": "ADR_VARIABLE"
+  },
+  "PARA": {
+   "n": "Paramount Global",
+   "type": "EQUITY_STANDARD"
   },
   "PARR": {
    "n": "Par Pacific Holdings",
@@ -7052,6 +7072,10 @@
   "SPHB": {
    "n": "Invesco S&P 500 High Beta",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SPHR": {
+   "n": "Sphere Entertainment",
+   "type": "EQUITY_STANDARD"
   },
   "SPHY": {
    "n": "SPDR Portfolio High Yield Bond",
