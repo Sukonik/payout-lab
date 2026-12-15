@@ -2793,6 +2793,10 @@
    "n": "Flexsteel Industries",
    "type": "EQUITY_STANDARD"
   },
+  "FLY": {
+   "n": "Firefly Aerospace",
+   "type": "EQUITY_STANDARD"
+  },
   "FMAT": {
    "n": "Fidelity MSCI Materials",
    "type": "ETF_PASS_THROUGH"
@@ -3351,6 +3355,10 @@
   },
   "GSHD": {
    "n": "Goosehead Insurance",
+   "type": "EQUITY_STANDARD"
+  },
+  "GSIT": {
+   "n": "GSI Technology",
    "type": "EQUITY_STANDARD"
   },
   "GSY": {
@@ -4509,6 +4517,10 @@
    "n": "Kite Realty Group Trust",
    "type": "EQUITY_STANDARD"
   },
+  "KRMN": {
+   "n": "Karman Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "KRO": {
    "n": "Kronos Worldwide",
    "type": "EQUITY_STANDARD"
@@ -5113,6 +5125,10 @@
    "n": "McEwen Mining",
    "type": "EQUITY_STANDARD"
   },
+  "MX": {
+   "n": "MagnaChip Semiconductor",
+   "type": "EQUITY_STANDARD"
+  },
   "MXI": {
    "n": "iShares Global Materials ETF",
    "type": "ETF_PASS_THROUGH"
@@ -5287,6 +5303,10 @@
   },
   "NRDS": {
    "n": "NerdWallet",
+   "type": "EQUITY_STANDARD"
+  },
+  "NSIT": {
+   "n": "Insight Enterprises",
    "type": "EQUITY_STANDARD"
   },
   "NSSC": {
@@ -6116,6 +6136,10 @@
   "PXJ": {
    "n": "Invesco Oil & Gas Services ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PXLW": {
+   "n": "Pixelworks",
+   "type": "EQUITY_STANDARD"
   },
   "PZA": {
    "n": "Invesco National AMT-Free Municipal Bond ETF",
@@ -7021,6 +7045,10 @@
    "n": "Semtech",
    "type": "EQUITY_STANDARD"
   },
+  "SMTK": {
+   "n": "SmartKem",
+   "type": "EQUITY_STANDARD"
+  },
   "SNAP": {
    "n": "Snap",
    "type": "EQUITY_STANDARD"
@@ -7096,6 +7124,10 @@
   "SPBO": {
    "n": "State Street SPDR Portfolio Corporate Bond ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SPCE": {
+   "n": "Virgin Galactic",
+   "type": "EQUITY_STANDARD"
   },
   "SPCX": {
    "n": "SpaceX",
@@ -7385,6 +7417,10 @@
    "n": "Sypris Solutions",
    "type": "EQUITY_STANDARD"
   },
+  "TAK": {
+   "n": "Takeda Pharmaceutical",
+   "type": "ADR_VARIABLE"
+  },
   "TAL": {
    "n": "TAL Education Group",
    "type": "ADR_VARIABLE"
@@ -7632,6 +7668,10 @@
   "TRTX": {
    "n": "TPG RE Finance Trust",
    "type": "EQUITY_STANDARD"
+  },
+  "TSAT": {
+   "n": "Telesat",
+   "type": "ADR_VARIABLE"
   },
   "TSLY": {
    "n": "YieldMax TSLA Option Income Strategy",
@@ -8151,6 +8191,10 @@
   },
   "VOYA": {
    "n": "Voya Financial",
+   "type": "EQUITY_STANDARD"
+  },
+  "VOYG": {
+   "n": "Voyager Technologies",
    "type": "EQUITY_STANDARD"
   },
   "VPL": {
