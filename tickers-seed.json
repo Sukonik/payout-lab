@@ -49,6 +49,10 @@
    "n": "Acadia Healthcare",
    "type": "EQUITY_STANDARD"
   },
+  "ACHR": {
+   "n": "Archer Aviation",
+   "type": "EQUITY_STANDARD"
+  },
   "ACI": {
    "n": "Albertsons",
    "type": "EQUITY_STANDARD"
@@ -353,6 +357,10 @@
    "n": "APi Group",
    "type": "EQUITY_STANDARD"
   },
+  "APLD": {
+   "n": "Applied Digital",
+   "type": "EQUITY_STANDARD"
+  },
   "APLE": {
    "n": "Apple Hospitality REIT",
    "type": "EQUITY_STANDARD"
@@ -448,6 +456,10 @@
   "AROC": {
    "n": "Archrock",
    "type": "EQUITY_STANDARD"
+  },
+  "ARQQ": {
+   "n": "Arqit Quantum",
+   "type": "ADR_VARIABLE"
   },
   "ARQT": {
    "n": "Arcutis Biotherapeutics",
@@ -856,6 +868,10 @@
   "BKLN": {
    "n": "Invesco Senior Loan",
    "type": "ETF_PASS_THROUGH"
+  },
+  "BKSY": {
+   "n": "BlackSky Technology",
+   "type": "EQUITY_STANDARD"
   },
   "BKU": {
    "n": "BankUnited",
@@ -3245,6 +3261,10 @@
    "n": "Grocery Outlet",
    "type": "EQUITY_STANDARD"
   },
+  "GOAU": {
+   "n": "US Global GO GOLD and Precious Metal Miners ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "GOEX": {
    "n": "Global X Gold Explorers ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3993,6 +4013,10 @@
    "n": "Samsara",
    "type": "EQUITY_STANDARD"
   },
+  "IPAR": {
+   "n": "Inter Parfums",
+   "type": "EQUITY_STANDARD"
+  },
   "IPAY": {
    "n": "Amplify Digital Payments ETF",
    "type": "ETF_PASS_THROUGH"
@@ -4313,6 +4337,10 @@
    "n": "SPDR Bloomberg High Yield Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "JOBY": {
+   "n": "Joby Aviation",
+   "type": "EQUITY_STANDARD"
+  },
   "JOE": {
    "n": "The St. Joe Company",
    "type": "EQUITY_STANDARD"
@@ -4544,6 +4572,10 @@
   "LADR": {
    "n": "Ladder Capital",
    "type": "EQUITY_STANDARD"
+  },
+  "LAES": {
+   "n": "SEALSQ",
+   "type": "ADR_VARIABLE"
   },
   "LAMR": {
    "n": "Lamar Advertising",
@@ -4943,6 +4975,10 @@
   },
   "MNRO": {
    "n": "Monro",
+   "type": "EQUITY_STANDARD"
+  },
+  "MNTS": {
+   "n": "Momentus",
    "type": "EQUITY_STANDARD"
   },
   "MOAT": {
@@ -5359,6 +5395,10 @@
   },
   "NXST": {
    "n": "Nexstar Media Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "NXT": {
+   "n": "Nextracker",
    "type": "EQUITY_STANDARD"
   },
   "NXTG": {
@@ -5805,6 +5845,10 @@
    "n": "POSCO Holdings",
    "type": "ADR_VARIABLE"
   },
+  "PL": {
+   "n": "Planet Labs",
+   "type": "EQUITY_STANDARD"
+  },
   "PLAB": {
    "n": "Photronics",
    "type": "EQUITY_STANDARD"
@@ -6216,6 +6260,10 @@
   "RDVY": {
    "n": "First Trust Rising Dividend Achievers",
    "type": "ETF_PASS_THROUGH"
+  },
+  "RDW": {
+   "n": "Redwire",
+   "type": "EQUITY_STANDARD"
   },
   "RDY": {
    "n": "Dr. Reddy's Laboratories",
