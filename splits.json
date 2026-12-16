@@ -1,7 +1,7 @@
 {
  "note": "Stock split history. Dates are the first day trading at the new share count. Entries with ver 1 were cross-checked against company filings or reputable coverage; ver 0 entries come from the public record and are replaced by Tiingo-derived values when the refresh Action reaches that ticker. `upcoming` is hand-kept: add only splits an issuer has announced, with a source link. Nothing here predicts a split.",
- "updated": "2026-12-16T05:17:44.477Z",
- "upcomingAsOf": "2026-12-15",
+ "updated": "2026-12-16T14:50:07.790Z",
+ "upcomingAsOf": "2026-12-16",
  "tickers": {
   "A": {
    "n": "Agilent Technologies",
@@ -32745,169 +32745,37 @@
  },
  "upcoming": [
   {
-   "t": "ARCX",
-   "n": "Tradr 2X Long ACHR Daily ETF",
+   "t": "DPU",
+   "n": "Nexpu Ltd.",
+   "a": 1,
+   "b": 50,
+   "exDate": "2026-12-17",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-16"
+  },
+  {
+   "t": "MEGL",
+   "n": "Magic Empire Global Limited",
+   "a": 1,
+   "b": 100,
+   "exDate": "2026-12-17",
+   "status": "announced",
+   "src": "Nasdaq calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-splits",
+   "asOf": "2026-12-16"
+  },
+  {
+   "t": "PMAX",
+   "n": "Powell Max Limited",
    "a": 1,
    "b": 4,
-   "exDate": "2026-12-15",
+   "exDate": "2026-12-17",
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "BGL",
-   "n": "Blue Gold Limited",
-   "a": 1,
-   "b": 20,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "COHX",
-   "n": "Investment Managers Series Trust II Tradr 2X Long COHR Daily E",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "FULC",
-   "n": "Fulcrum Therapeutics, Inc.",
-   "a": 1,
-   "b": 30,
-   "exDate": "2026-12-15",
-   "status": "unverified",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-14"
-  },
-  {
-   "t": "IGC",
-   "n": "IGC Pharma, Inc.",
-   "a": 1,
-   "b": 10,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "LWLX",
-   "n": "Tradr 2X Long CIEN Daily ETF Tradr 2X Long LWLG Daily ETF",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "NEBX",
-   "n": "Tradr 2X Long NBIS Daily ETF",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "NVTX",
-   "n": "Tradr 2X Long NVTS Daily ETF",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "ONDU",
-   "n": "Investment Managers Series Trust II Tradr 2X Long ONDS Daily E",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "PATX",
-   "n": "Investment Managers Series Trust II Tradr 2X Long PATH Daily E",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "QBTX",
-   "n": "Tradr 2X Long QBTS Daily ETF",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "RMBX",
-   "n": "Tradr 2X Long CIEN Daily ETF Tradr 2X Long RMBS Daily ETF",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "UPSX",
-   "n": "Tradr 2X Long UPST Daily ETF",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "WDCX",
-   "n": "Investment Managers Series Trust II Tradr 2X Long WDC Daily ET",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
-  },
-  {
-   "t": "WULX",
-   "n": "Investment Managers Series Trust II Tradr 2X Long WULF Daily E",
-   "a": 1,
-   "b": 4,
-   "exDate": "2026-12-15",
-   "status": "announced",
-   "src": "Nasdaq calendar",
-   "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
+   "asOf": "2026-12-16"
   },
   {
    "t": "GLTR",
@@ -32918,7 +32786,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
+   "asOf": "2026-12-16"
   },
   {
    "t": "QNME",
@@ -32929,7 +32797,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
+   "asOf": "2026-12-16"
   },
   {
    "t": "IRE",
@@ -32940,7 +32808,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-15"
+   "asOf": "2026-12-16"
   }
  ]
 }
