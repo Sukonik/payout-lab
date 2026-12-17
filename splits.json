@@ -1,7 +1,7 @@
 {
  "note": "Stock split history. Dates are the first day trading at the new share count. Entries with ver 1 were cross-checked against company filings or reputable coverage; ver 0 entries come from the public record and are replaced by Tiingo-derived values when the refresh Action reaches that ticker. `upcoming` is hand-kept: add only splits an issuer has announced, with a source link. Nothing here predicts a split.",
- "updated": "2026-12-16T20:28:01.981Z",
- "upcomingAsOf": "2026-12-16",
+ "updated": "2026-12-17T10:30:20.543Z",
+ "upcomingAsOf": "2026-12-17",
  "tickers": {
   "A": {
    "n": "Agilent Technologies",
@@ -32753,7 +32753,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-17"
   },
   {
    "t": "MEGL",
@@ -32764,7 +32764,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-17"
   },
   {
    "t": "PMAX",
@@ -32775,7 +32775,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-17"
   },
   {
    "t": "GLTR",
@@ -32786,7 +32786,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-17"
   },
   {
    "t": "QNME",
@@ -32797,7 +32797,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-17"
   },
   {
    "t": "IRE",
@@ -32808,7 +32808,7 @@
    "status": "announced",
    "src": "Nasdaq calendar",
    "url": "https://www.nasdaq.com/market-activity/stock-splits",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-17"
   }
  ]
 }
