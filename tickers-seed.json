@@ -197,6 +197,10 @@
    "n": "AAR Corp.",
    "type": "EQUITY_STANDARD"
   },
+  "AIRI": {
+   "n": "Air Industries Group",
+   "type": "EQUITY_STANDARD"
+  },
   "AIRR": {
    "n": "First Trust RiverFront Dynamic Developed International ETF",
    "type": "ETF_PASS_THROUGH"
@@ -311,6 +315,10 @@
   },
   "AMR": {
    "n": "Alpha Metallurgical Resources",
+   "type": "EQUITY_STANDARD"
+  },
+  "AMRC": {
+   "n": "Ameresco",
    "type": "EQUITY_STANDARD"
   },
   "AMRX": {
@@ -512,6 +520,10 @@
   "ASHR": {
    "n": "Xtrackers Harvest CSI 300 China A-Shares",
    "type": "ETF_PASS_THROUGH"
+  },
+  "ASIX": {
+   "n": "AdvanSix",
+   "type": "EQUITY_STANDARD"
   },
   "ASM": {
    "n": "Avino Silver & Gold Mines",
@@ -897,6 +909,10 @@
    "n": "BlackLine",
    "type": "EQUITY_STANDARD"
   },
+  "BLBD": {
+   "n": "Blue Bird",
+   "type": "EQUITY_STANDARD"
+  },
   "BLDP": {
    "n": "Ballard Power Systems",
    "type": "ADR_VARIABLE"
@@ -999,6 +1015,10 @@
   },
   "BRBR": {
    "n": "BellRing Brands",
+   "type": "EQUITY_STANDARD"
+  },
+  "BRC": {
+   "n": "Brady",
    "type": "EQUITY_STANDARD"
   },
   "BRCC": {
@@ -1164,6 +1184,10 @@
   "BYND": {
    "n": "Beyond Meat",
    "type": "EQUITY_STANDARD"
+  },
+  "CAAP": {
+   "n": "Corporacion America Airports",
+   "type": "ADR_VARIABLE"
   },
   "CACI": {
    "n": "CACI International",
@@ -1577,6 +1601,10 @@
    "n": "Invesco China Technology",
    "type": "ETF_PASS_THROUGH"
   },
+  "CRAI": {
+   "n": "CRA International",
+   "type": "EQUITY_STANDARD"
+  },
   "CRAK": {
    "n": "VanEck Oil Refiners ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1657,8 +1685,16 @@
    "n": "Centerspace",
    "type": "EQUITY_STANDARD"
   },
+  "CSV": {
+   "n": "Carriage Services",
+   "type": "EQUITY_STANDARD"
+  },
   "CTO": {
    "n": "CTO Realty Growth",
+   "type": "EQUITY_STANDARD"
+  },
+  "CTOS": {
+   "n": "Custom Truck One Source",
    "type": "EQUITY_STANDARD"
   },
   "CTRE": {
@@ -1920,6 +1956,10 @@
   "DFUV": {
    "n": "Dimensional US Marketwide Value",
    "type": "ETF_PASS_THROUGH"
+  },
+  "DGICA": {
+   "n": "Donegal Group",
+   "type": "EQUITY_STANDARD"
   },
   "DGII": {
    "n": "Digi International",
@@ -2221,6 +2261,10 @@
    "n": "EastGroup Properties",
    "type": "EQUITY_STANDARD"
   },
+  "EGY": {
+   "n": "VAALCO Energy",
+   "type": "EQUITY_STANDARD"
+  },
   "EHC": {
    "n": "Encompass Health",
    "type": "EQUITY_STANDARD"
@@ -2337,6 +2381,10 @@
    "n": "WisdomTree India Earnings",
    "type": "ETF_PASS_THROUGH"
   },
+  "EPM": {
+   "n": "Evolution Petroleum",
+   "type": "EQUITY_STANDARD"
+  },
   "EPOL": {
    "n": "iShares MSCI Poland",
    "type": "ETF_PASS_THROUGH"
@@ -2397,6 +2445,10 @@
    "n": "VanEck Video Gaming and eSports ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "ESQ": {
+   "n": "Esquire Financial Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "ESTC": {
    "n": "Elastic",
    "type": "EQUITY_STANDARD"
@@ -2439,6 +2491,10 @@
   },
   "EVGO": {
    "n": "EVgo",
+   "type": "EQUITY_STANDARD"
+  },
+  "EVI": {
+   "n": "EVI Industries",
    "type": "EQUITY_STANDARD"
   },
   "EVR": {
@@ -2624,6 +2680,10 @@
   "FBY": {
    "n": "YieldMax META Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
+  },
+  "FC": {
+   "n": "Franklin Covey",
+   "type": "EQUITY_STANDARD"
   },
   "FCEL": {
    "n": "FuelCell Energy",
@@ -3393,6 +3453,10 @@
    "n": "Green Brick Partners",
    "type": "EQUITY_STANDARD"
   },
+  "GRC": {
+   "n": "Gorman-Rupp",
+   "type": "EQUITY_STANDARD"
+  },
   "GREK": {
    "n": "Global X MSCI Greece",
    "type": "ETF_PASS_THROUGH"
@@ -3403,6 +3467,10 @@
   },
   "GRND": {
    "n": "Grindr",
+   "type": "EQUITY_STANDARD"
+  },
+  "GRNT": {
+   "n": "Granite Ridge Resources",
    "type": "EQUITY_STANDARD"
   },
   "GRPN": {
@@ -3507,6 +3575,14 @@
   },
   "HCI": {
    "n": "HCI Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "HCKT": {
+   "n": "Hackett Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "HCSG": {
+   "n": "Healthcare Services Group",
    "type": "EQUITY_STANDARD"
   },
   "HEDJ": {
@@ -3673,6 +3749,10 @@
    "n": "Hancock Whitney",
    "type": "EQUITY_STANDARD"
   },
+  "HWKN": {
+   "n": "Hawkins",
+   "type": "EQUITY_STANDARD"
+  },
   "HXL": {
    "n": "Hexcel",
    "type": "EQUITY_STANDARD"
@@ -3820,6 +3900,10 @@
   "ICF": {
    "n": "iShares Cohen and Steers REIT",
    "type": "ETF_PASS_THROUGH"
+  },
+  "ICFI": {
+   "n": "ICF International",
+   "type": "EQUITY_STANDARD"
   },
   "ICHR": {
    "n": "Ichor Holdings",
@@ -4037,6 +4121,10 @@
    "n": "iShares MSCI Intl Momentum Factor ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "IMXI": {
+   "n": "International Money Express",
+   "type": "EQUITY_STANDARD"
+  },
   "INDA": {
    "n": "iShares MSCI India",
    "type": "ETF_PASS_THROUGH"
@@ -4079,6 +4167,10 @@
   },
   "INTA": {
    "n": "Intapp",
+   "type": "EQUITY_STANDARD"
+  },
+  "INVA": {
+   "n": "Innoviva",
    "type": "EQUITY_STANDARD"
   },
   "IONQ": {
@@ -4437,6 +4529,10 @@
    "n": "The St. Joe Company",
    "type": "EQUITY_STANDARD"
   },
+  "JOUT": {
+   "n": "Johnson Outdoors",
+   "type": "EQUITY_STANDARD"
+  },
   "JPST": {
    "n": "JPMorgan Ultra-Short Income",
    "type": "ETF_PASS_THROUGH"
@@ -4497,6 +4593,10 @@
    "n": "SPDR S&P Capital Markets",
    "type": "ETF_PASS_THROUGH"
   },
+  "KE": {
+   "n": "Kimball Electronics",
+   "type": "EQUITY_STANDARD"
+  },
   "KELYA": {
    "n": "Kelly Services",
    "type": "EQUITY_STANDARD"
@@ -4552,6 +4652,10 @@
   "KNG": {
    "n": "FT Vest Rising Dividend Achievers Target Income ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "KNSA": {
+   "n": "Kiniksa Pharmaceuticals",
+   "type": "EQUITY_STANDARD"
   },
   "KNSL": {
    "n": "Kinsale Capital Group",
@@ -4683,6 +4787,10 @@
   },
   "LASR": {
    "n": "nLIGHT",
+   "type": "EQUITY_STANDARD"
+  },
+  "LAUR": {
+   "n": "Laureate Education",
    "type": "EQUITY_STANDARD"
   },
   "LAZ": {
@@ -4928,6 +5036,10 @@
   "MBB": {
    "n": "iShares MBS",
    "type": "ETF_PASS_THROUGH"
+  },
+  "MBIN": {
+   "n": "Merchants Bancorp",
+   "type": "EQUITY_STANDARD"
   },
   "MBLY": {
    "n": "Mobileye Global",
