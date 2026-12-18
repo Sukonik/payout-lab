@@ -25,6 +25,10 @@
    "n": "Advance Auto Parts",
    "type": "EQUITY_STANDARD"
   },
+  "AAT": {
+   "n": "American Assets Trust",
+   "type": "EQUITY_STANDARD"
+  },
   "AAXJ": {
    "n": "iShares MSCI All Country Asia ex Japan ETF",
    "type": "ETF_PASS_THROUGH"
@@ -179,6 +183,10 @@
   },
   "AI": {
    "n": "C3.ai",
+   "type": "EQUITY_STANDARD"
+  },
+  "AIN": {
+   "n": "Albany International",
    "type": "EQUITY_STANDARD"
   },
   "AIQ": {
@@ -647,6 +655,10 @@
   },
   "AXTA": {
    "n": "Axalta Coating Systems",
+   "type": "EQUITY_STANDARD"
+  },
+  "AXTI": {
+   "n": "AXT Inc",
    "type": "EQUITY_STANDARD"
   },
   "AYI": {
@@ -1221,6 +1233,10 @@
    "n": "Cava Group",
    "type": "EQUITY_STANDARD"
   },
+  "CBL": {
+   "n": "CBL and Associates Properties",
+   "type": "EQUITY_STANDARD"
+  },
   "CBRL": {
    "n": "Cracker Barrel",
    "type": "EQUITY_STANDARD"
@@ -1241,6 +1257,10 @@
    "n": "Century Communities",
    "type": "EQUITY_STANDARD"
   },
+  "CCSI": {
+   "n": "Consensus Cloud Solutions",
+   "type": "EQUITY_STANDARD"
+  },
   "CDC": {
    "n": "VictoryShares US EQ Income Enhanced Volatility Wtd ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1251,6 +1271,10 @@
   },
   "CDP": {
    "n": "COPT Defense Properties",
+   "type": "EQUITY_STANDARD"
+  },
+  "CECO": {
+   "n": "CECO Environmental",
    "type": "EQUITY_STANDARD"
   },
   "CELH": {
@@ -1408,6 +1432,10 @@
   "CMCL": {
    "n": "Caledonia Mining Corporation",
    "type": "ADR_VARIABLE"
+  },
+  "CMCO": {
+   "n": "Columbus McKinnon",
+   "type": "EQUITY_STANDARD"
   },
   "CMF": {
    "n": "iShares California Muni Bond",
@@ -1651,6 +1679,10 @@
   },
   "CUBI": {
    "n": "Customers Bancorp",
+   "type": "EQUITY_STANDARD"
+  },
+  "CURB": {
+   "n": "Curbline Properties",
    "type": "EQUITY_STANDARD"
   },
   "CUT": {
@@ -1897,6 +1929,10 @@
    "n": "WisdomTree Emerging Markets SmallCap Dividend Fund",
    "type": "ETF_PASS_THROUGH"
   },
+  "DHC": {
+   "n": "Diversified Healthcare Trust",
+   "type": "EQUITY_STANDARD"
+  },
   "DHS": {
    "n": "WisdomTree US High Dividend",
    "type": "ETF_PASS_THROUGH"
@@ -1961,6 +1997,10 @@
    "n": "Denison Mines",
    "type": "EQUITY_STANDARD"
   },
+  "DNOW": {
+   "n": "DNOW",
+   "type": "EQUITY_STANDARD"
+  },
   "DNUT": {
    "n": "Krispy Kreme",
    "type": "EQUITY_STANDARD"
@@ -2011,6 +2051,10 @@
   },
   "DRS": {
    "n": "Leonardo DRS",
+   "type": "EQUITY_STANDARD"
+  },
+  "DSGX": {
+   "n": "Descartes Systems",
    "type": "EQUITY_STANDARD"
   },
   "DSP": {
@@ -2064,6 +2108,10 @@
   "DXJ": {
    "n": "WisdomTree Japan Hedged Equity",
    "type": "ETF_PASS_THROUGH"
+  },
+  "DXPE": {
+   "n": "DXP Enterprises",
+   "type": "EQUITY_STANDARD"
   },
   "DY": {
    "n": "Dycom Industries",
@@ -2267,6 +2315,10 @@
   },
   "EOSE": {
    "n": "Eos Energy Enterprises",
+   "type": "EQUITY_STANDARD"
+  },
+  "EPAC": {
+   "n": "Enerpac Tool Group",
    "type": "EQUITY_STANDARD"
   },
   "EPAM": {
@@ -2877,6 +2929,10 @@
    "n": "FormFactor",
    "type": "EQUITY_STANDARD"
   },
+  "FORR": {
+   "n": "Forrester Research",
+   "type": "EQUITY_STANDARD"
+  },
   "FOSL": {
    "n": "Fossil Group",
    "type": "EQUITY_STANDARD"
@@ -3165,6 +3221,10 @@
    "n": "VanEck Junior Gold Miners",
    "type": "ETF_PASS_THROUGH"
   },
+  "GDYN": {
+   "n": "Grid Dynamics",
+   "type": "EQUITY_STANDARD"
+  },
   "GEO": {
    "n": "GEO Group",
    "type": "EQUITY_STANDARD"
@@ -3433,6 +3493,10 @@
    "n": "Xtrackers International Real Estate ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "HAYW": {
+   "n": "Hayward Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "HBM": {
    "n": "Hudbay Minerals",
    "type": "ADR_VARIABLE"
@@ -3491,6 +3555,10 @@
   },
   "HLI": {
    "n": "Houlihan Lokey",
+   "type": "EQUITY_STANDARD"
+  },
+  "HLIO": {
+   "n": "Helios Technologies",
    "type": "EQUITY_STANDARD"
   },
   "HLIT": {
@@ -3781,6 +3849,10 @@
    "n": "IDACORP",
    "type": "EQUITY_STANDARD"
   },
+  "IDCC": {
+   "n": "InterDigital",
+   "type": "EQUITY_STANDARD"
+  },
   "IDEV": {
    "n": "iShares Core MSCI International Developed Markets ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3908,6 +3980,10 @@
   "IHI": {
    "n": "iShares US Medical Devices",
    "type": "ETF_PASS_THROUGH"
+  },
+  "IIIN": {
+   "n": "Insteel Industries",
+   "type": "EQUITY_STANDARD"
   },
   "IIPR": {
    "n": "Innovative Industrial Properties",
@@ -4109,6 +4185,10 @@
    "n": "Itron",
    "type": "EQUITY_STANDARD"
   },
+  "ITRN": {
+   "n": "Ituran Location and Control",
+   "type": "EQUITY_STANDARD"
+  },
   "ITUB": {
    "n": "Itau Unibanco Holding",
    "type": "ADR_VARIABLE"
@@ -4295,6 +4375,10 @@
   },
   "JBGS": {
    "n": "JBG SMITH Properties",
+   "type": "EQUITY_STANDARD"
+  },
+  "JBI": {
+   "n": "Janus International",
    "type": "EQUITY_STANDARD"
   },
   "JBLU": {
@@ -4936,6 +5020,10 @@
   "MINT": {
    "n": "PIMCO Enhanced Short Maturity Active",
    "type": "ETF_PASS_THROUGH"
+  },
+  "MITK": {
+   "n": "Mitek Systems",
+   "type": "EQUITY_STANDARD"
   },
   "MJ": {
    "n": "Amplify Alternative Harvest ETF",
@@ -5595,6 +5683,10 @@
   },
   "OSK": {
    "n": "Oshkosh",
+   "type": "EQUITY_STANDARD"
+  },
+  "OSPN": {
+   "n": "OneSpan",
    "type": "EQUITY_STANDARD"
   },
   "OTEX": {
@@ -6411,6 +6503,10 @@
   },
   "RMBS": {
    "n": "Rambus",
+   "type": "EQUITY_STANDARD"
+  },
+  "RMNI": {
+   "n": "Rimini Street",
    "type": "EQUITY_STANDARD"
   },
   "RNG": {
@@ -7689,6 +7785,10 @@
    "n": "Trade Desk",
    "type": "EQUITY_STANDARD"
   },
+  "TTEC": {
+   "n": "TTEC Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "TTEK": {
    "n": "Tetra Tech",
    "type": "EQUITY_STANDARD"
@@ -7708,6 +7808,10 @@
   "TUR": {
    "n": "iShares MSCI Turkey",
    "type": "ETF_PASS_THROUGH"
+  },
+  "TUYA": {
+   "n": "Tuya",
+   "type": "ADR_VARIABLE"
   },
   "TW": {
    "n": "Tradeweb Markets",
@@ -8377,6 +8481,10 @@
    "n": "Workiva",
    "type": "EQUITY_STANDARD"
   },
+  "WLDN": {
+   "n": "Willdan Group",
+   "type": "EQUITY_STANDARD"
+  },
   "WLK": {
    "n": "Westlake Corporation",
    "type": "EQUITY_STANDARD"
@@ -8627,6 +8735,10 @@
   },
   "YORW": {
    "n": "York Water",
+   "type": "EQUITY_STANDARD"
+  },
+  "YOU": {
+   "n": "Clear Secure",
    "type": "EQUITY_STANDARD"
   },
   "YPF": {
