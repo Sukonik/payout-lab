@@ -45,6 +45,10 @@
    "n": "ACADIA Pharmaceuticals",
    "type": "EQUITY_STANDARD"
   },
+  "ACEL": {
+   "n": "Accel Entertainment",
+   "type": "EQUITY_STANDARD"
+  },
   "ACES": {
    "n": "ALPS Clean Energy ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1329,6 +1333,10 @@
    "n": "Cullen/Frost Bankers",
    "type": "EQUITY_STANDARD"
   },
+  "CGNT": {
+   "n": "Cognyte Software",
+   "type": "ADR_VARIABLE"
+  },
   "CGNX": {
    "n": "Cognex",
    "type": "EQUITY_STANDARD"
@@ -1491,6 +1499,10 @@
   },
   "CNX": {
    "n": "CNX Resources",
+   "type": "EQUITY_STANDARD"
+  },
+  "CNXC": {
+   "n": "Concentrix",
    "type": "EQUITY_STANDARD"
   },
   "CNXN": {
@@ -1797,6 +1809,10 @@
    "n": "Darling Ingredients",
    "type": "EQUITY_STANDARD"
   },
+  "DAVA": {
+   "n": "Endava",
+   "type": "EQUITY_STANDARD"
+  },
   "DBA": {
    "n": "Invesco DB Agriculture",
    "type": "ETF_PASS_THROUGH"
@@ -2031,6 +2047,10 @@
   },
   "DLTH": {
    "n": "Duluth Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "DMRC": {
+   "n": "Digimarc",
    "type": "EQUITY_STANDARD"
   },
   "DNN": {
@@ -2591,6 +2611,10 @@
   },
   "EXEL": {
    "n": "Exelixis",
+   "type": "EQUITY_STANDARD"
+  },
+  "EXFY": {
+   "n": "Expensify",
    "type": "EQUITY_STANDARD"
   },
   "EXI": {
@@ -3285,6 +3309,10 @@
    "n": "Grid Dynamics",
    "type": "EQUITY_STANDARD"
   },
+  "GENI": {
+   "n": "Genius Sports",
+   "type": "ADR_VARIABLE"
+  },
   "GEO": {
    "n": "GEO Group",
    "type": "EQUITY_STANDARD"
@@ -3475,6 +3503,10 @@
   },
   "GRPN": {
    "n": "Groupon",
+   "type": "EQUITY_STANDARD"
+  },
+  "GSAT": {
+   "n": "Globalstar",
    "type": "EQUITY_STANDARD"
   },
   "GSG": {
@@ -4153,6 +4185,10 @@
    "n": "Summit Hotel Properties",
    "type": "EQUITY_STANDARD"
   },
+  "INSE": {
+   "n": "Inspired Entertainment",
+   "type": "EQUITY_STANDARD"
+  },
   "INSG": {
    "n": "Inseego",
    "type": "EQUITY_STANDARD"
@@ -4557,6 +4593,10 @@
    "n": "Kaiser Aluminum",
    "type": "EQUITY_STANDARD"
   },
+  "KARO": {
+   "n": "Karat Packaging",
+   "type": "EQUITY_STANDARD"
+  },
   "KARS": {
    "n": "KraneShares Electric Vehicles and Future Mobility Index ETF",
    "type": "ETF_PASS_THROUGH"
@@ -4793,6 +4833,10 @@
    "n": "Laureate Education",
    "type": "EQUITY_STANDARD"
   },
+  "LAW": {
+   "n": "CS Disco",
+   "type": "EQUITY_STANDARD"
+  },
   "LAZ": {
    "n": "Lazard",
    "type": "EQUITY_STANDARD"
@@ -4993,6 +5037,10 @@
    "n": "Lyft",
    "type": "EQUITY_STANDARD"
   },
+  "LZ": {
+   "n": "LegalZoom",
+   "type": "EQUITY_STANDARD"
+  },
   "LZB": {
    "n": "La-Z-Boy",
    "type": "EQUITY_STANDARD"
@@ -5148,6 +5196,10 @@
   "MKTX": {
    "n": "MarketAxess",
    "type": "EQUITY_STANDARD"
+  },
+  "MLCO": {
+   "n": "Melco Resorts and Entertainment",
+   "type": "ADR_VARIABLE"
   },
   "MLI": {
    "n": "Mueller Industries",
@@ -5753,6 +5805,10 @@
    "n": "Onto Innovation",
    "type": "EQUITY_STANDARD"
   },
+  "OOMA": {
+   "n": "Ooma",
+   "type": "EQUITY_STANDARD"
+  },
   "OPCH": {
    "n": "Option Care Health",
    "type": "EQUITY_STANDARD"
@@ -5799,6 +5855,10 @@
   },
   "OSPN": {
    "n": "OneSpan",
+   "type": "EQUITY_STANDARD"
+  },
+  "OSW": {
+   "n": "OneSpaWorld Holdings",
    "type": "EQUITY_STANDARD"
   },
   "OTEX": {
@@ -5860,6 +5920,10 @@
   "PAM": {
    "n": "Pampa Energia",
    "type": "ADR_VARIABLE"
+  },
+  "PAR": {
+   "n": "PAR Technology",
+   "type": "EQUITY_STANDARD"
   },
   "PARA": {
    "n": "Paramount Global",
@@ -6465,6 +6529,10 @@
    "n": "Ultragenyx Pharmaceutical",
    "type": "EQUITY_STANDARD"
   },
+  "RBBN": {
+   "n": "Ribbon Communications",
+   "type": "EQUITY_STANDARD"
+  },
   "RBC": {
    "n": "RBC Bearings",
    "type": "EQUITY_STANDARD"
@@ -6693,6 +6761,10 @@
    "n": "Reliance Steel & Aluminum",
    "type": "EQUITY_STANDARD"
   },
+  "RSI": {
+   "n": "Rush Street Interactive",
+   "type": "EQUITY_STANDARD"
+  },
   "RSP": {
    "n": "Invesco S&P 500 Equal Weight",
    "type": "ETF_PASS_THROUGH"
@@ -6740,6 +6812,10 @@
   "RTH": {
    "n": "VanEck Retail ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "RUM": {
+   "n": "Rumble",
+   "type": "EQUITY_STANDARD"
   },
   "RUN": {
    "n": "Sunrun",
@@ -7257,6 +7333,10 @@
    "n": "SmartKem",
    "type": "EQUITY_STANDARD"
   },
+  "SMWB": {
+   "n": "Similarweb",
+   "type": "EQUITY_STANDARD"
+  },
   "SNAP": {
    "n": "Snap",
    "type": "EQUITY_STANDARD"
@@ -7485,6 +7565,10 @@
    "n": "Spire",
    "type": "EQUITY_STANDARD"
   },
+  "SRAD": {
+   "n": "Sportradar Group",
+   "type": "ADR_VARIABLE"
+  },
   "SRET": {
    "n": "Global X SuperDividend REIT ETF",
    "type": "ETF_PASS_THROUGH"
@@ -7645,6 +7729,10 @@
    "n": "Molson Coors Beverage",
    "type": "EQUITY_STANDARD"
   },
+  "TASK": {
+   "n": "TaskUs",
+   "type": "EQUITY_STANDARD"
+  },
   "TBIL": {
    "n": "US Treasury 3 Month Bill ETF",
    "type": "ETF_PASS_THROUGH"
@@ -7668,6 +7756,10 @@
   "TDIV": {
    "n": "First Trust NASDAQ Technology Dividend",
    "type": "ETF_PASS_THROUGH"
+  },
+  "TDOC": {
+   "n": "Teladoc Health",
+   "type": "EQUITY_STANDARD"
   },
   "TDTT": {
    "n": "FlexShares iBoxx 3-Year Target Duration TIPS ETF",
@@ -8345,6 +8437,10 @@
    "n": "Valmont Industries",
    "type": "EQUITY_STANDARD"
   },
+  "VNET": {
+   "n": "VNET Group",
+   "type": "ADR_VARIABLE"
+  },
   "VNM": {
    "n": "VanEck Vietnam",
    "type": "ETF_PASS_THROUGH"
@@ -8740,6 +8836,10 @@
   "XMMO": {
    "n": "Invesco S&P MidCap Momentum ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "XMTR": {
+   "n": "Xometry",
+   "type": "EQUITY_STANDARD"
   },
   "XMVM": {
    "n": "Invesco S&P MidCap Value with Momentum ETF",
