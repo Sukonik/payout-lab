@@ -1,6 +1,6 @@
 {
  "note": "Stock split history. Dates are the first day trading at the new share count. Entries with ver 1 were cross-checked against company filings or reputable coverage; ver 0 entries come from the public record and are replaced by Tiingo-derived values when the refresh Action reaches that ticker. `upcoming` is hand-kept: add only splits an issuer has announced, with a source link. Nothing here predicts a split.",
- "updated": "2026-12-18T23:10:11.654Z",
+ "updated": "2026-12-19T09:42:16.380Z",
  "upcomingAsOf": "2026-12-17",
  "tickers": {
   "A": {
@@ -188,12 +188,12 @@
      "post": 129.04
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ABBV": {
    "n": "AbbVie",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ABCB": {
    "n": "Ameris Bancorp",
@@ -1703,7 +1703,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "AMT": {
    "n": "American Tower",
@@ -1757,7 +1757,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ANET": {
    "n": "Arista Networks",
@@ -1807,7 +1807,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ANIP": {
    "n": "ANI Pharmaceuticals",
@@ -2139,7 +2139,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "APP": {
    "n": "AppLovin",
@@ -2482,7 +2482,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "ATO": {
    "n": "Atmos Energy",
@@ -3371,7 +3371,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "BDC": {
    "n": "Belden",
@@ -3831,7 +3831,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "BIO": {
    "n": "Bio-Rad Laboratories",
@@ -4803,7 +4803,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "CAG": {
    "n": "Conagra Brands",
@@ -5948,7 +5948,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "CHPT": {
    "n": "ChargePoint Holdings",
@@ -7750,7 +7750,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "CVNA": {
    "n": "Carvana",
@@ -7833,7 +7833,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "CW": {
    "n": "Curtiss-Wright",
@@ -8251,7 +8251,7 @@
   "DGRO": {
    "n": "iShares Core Dividend Growth ETF",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "DGX": {
    "n": "Quest Diagnostics",
@@ -8579,7 +8579,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "DLR": {
    "n": "Digital Realty",
@@ -8682,7 +8682,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "DORM": {
    "n": "Dorman Products",
@@ -8702,7 +8702,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "DOV": {
    "n": "Dover Corporation",
@@ -8839,7 +8839,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "DTE": {
    "n": "DTE Energy",
@@ -8978,7 +8978,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "DXPE": {
    "n": "DXP Enterprises",
@@ -9275,7 +9275,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EES": {
    "n": "WisdomTree US SmallCap Earnings Fund",
@@ -9288,7 +9288,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EFA": {
    "n": "iShares MSCI EAFE",
@@ -9301,7 +9301,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EFG": {
    "n": "iShares MSCI EAFE Growth ETF",
@@ -9548,7 +9548,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EMR": {
    "n": "Emerson Electric",
@@ -9820,7 +9820,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ETHE": {
    "n": "Grayscale Ethereum Trust",
@@ -9833,7 +9833,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ETN": {
    "n": "Eaton Corporation",
@@ -9963,7 +9963,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EWJ": {
    "n": "iShares MSCI Japan",
@@ -9976,7 +9976,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EWM": {
    "n": "iShares MSCI Malaysia ETF",
@@ -10002,7 +10002,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EWT": {
    "n": "iShares MSCI Taiwan",
@@ -10015,7 +10015,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EWU": {
    "n": "iShares MSCI United Kingdom",
@@ -10028,7 +10028,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EXC": {
    "n": "Exelon",
@@ -10059,7 +10059,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "EXPD": {
    "n": "Expeditors International",
@@ -10178,7 +10178,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EZM": {
    "n": "WisdomTree US MidCap Earnings Fund",
@@ -10191,7 +10191,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "EZU": {
    "n": "iShares MSCI Eurozone",
@@ -10204,7 +10204,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "F": {
    "n": "Ford Motor Company",
@@ -10331,7 +10331,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "FBNC": {
    "n": "First Bancorp (North Carolina)",
@@ -10439,7 +10439,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "FCX": {
    "n": "Freeport-McMoRan",
@@ -11230,7 +11230,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "FNDB": {
    "n": "Schwab Fundamental US Broad Market ETF",
@@ -11256,7 +11256,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "FNF": {
    "n": "Fidelity National Financial",
@@ -11502,7 +11502,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "FTV": {
    "n": "Fortive",
@@ -11520,7 +11520,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "FUL": {
    "n": "H.B. Fuller",
@@ -11554,7 +11554,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "FULT": {
    "n": "Fulton Financial",
@@ -12440,7 +12440,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "GOEX": {
    "n": "Global X Gold Explorers ETF",
@@ -12460,7 +12460,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "GOLD": {
    "n": "Barrick Mining",
@@ -12503,7 +12503,7 @@
      "post": 109.03
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "GORO": {
    "n": "Gold Resource Corporation",
@@ -12585,7 +12585,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "GRC": {
    "n": "Gorman-Rupp",
@@ -12699,6 +12699,19 @@
    "n": "Goldman Sachs",
    "s": [],
    "u": "2026-12-17"
+  },
+  "GSAT": {
+   "n": "Globalstar",
+   "s": [
+    {
+     "d": "2025-02-11",
+     "a": 1,
+     "b": 15,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-19"
   },
   "GTY": {
    "n": "Getty Realty",
@@ -13268,7 +13281,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "HDV": {
    "n": "iShares Core High Dividend ETF",
@@ -13551,7 +13564,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "HLT": {
    "n": "Hilton Worldwide",
@@ -15351,7 +15364,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "IP": {
    "n": "International Paper",
@@ -16341,12 +16354,12 @@
   "JEPI": {
    "n": "JPMorgan Equity Premium Income ETF",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "JEPQ": {
    "n": "JPMorgan Nasdaq Equity Premium Income ETF",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "JILL": {
    "n": "J.Jill",
@@ -16475,7 +16488,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "JNK": {
    "n": "SPDR Bloomberg High Yield Bond ETF",
@@ -16488,7 +16501,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "JOE": {
    "n": "The St. Joe Company",
@@ -16938,7 +16951,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "KNTK": {
    "n": "Kinetik Holdings",
@@ -17056,7 +17069,7 @@
      "post": 39.3
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "KOF": {
    "n": "Coca-Cola FEMSA",
@@ -17243,7 +17256,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "KXI": {
    "n": "iShares Global Consumer Staples ETF",
@@ -17418,7 +17431,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "LEE": {
    "n": "Lee Enterprises",
@@ -18204,7 +18217,7 @@
   "LYG": {
    "n": "Lloyds Banking Group (ADR)",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "LYV": {
    "n": "Live Nation Entertainment",
@@ -18267,7 +18280,7 @@
   "MAIN": {
    "n": "Main Street Capital",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "MANH": {
    "n": "Manhattan Associates",
@@ -18280,7 +18293,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "MAR": {
    "n": "Marriott International",
@@ -18703,7 +18716,7 @@
   "META": {
    "n": "Meta Platforms",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "METC": {
    "n": "Ramaco Resources",
@@ -18971,7 +18984,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "MLR": {
    "n": "Miller Industries",
@@ -19273,7 +19286,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "MOD": {
    "n": "Modine Manufacturing",
@@ -19300,7 +19313,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "MOS": {
    "n": "Mosaic Company (The)",
@@ -19648,7 +19661,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "MSI": {
    "n": "Motorola Solutions",
@@ -19855,7 +19868,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "MTUM": {
    "n": "iShares MSCI USA Momentum Factor ETF",
@@ -19990,7 +20003,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "MUX": {
    "n": "McEwen Mining",
@@ -20023,7 +20036,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "NCLH": {
    "n": "Norwegian Cruise Line Holdings",
@@ -20237,7 +20250,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "NFE": {
    "n": "New Fortress Energy",
@@ -21099,7 +21112,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "OARK": {
    "n": "YieldMax Innovation Option Income Strategy",
@@ -21378,7 +21391,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "OMC": {
    "n": "Omnicom Group",
@@ -21913,7 +21926,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "OXM": {
    "n": "Oxford Industries",
@@ -22037,6 +22050,19 @@
    ],
    "u": "2026-12-18"
   },
+  "PAR": {
+   "n": "PAR Technology",
+   "s": [
+    {
+     "d": "2006-01-09",
+     "a": 3,
+     "b": 2,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-19"
+  },
   "PARA": {
    "n": "Paramount Global",
    "s": [
@@ -22076,7 +22102,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "PARR": {
    "n": "Par Pacific Holdings",
@@ -22491,7 +22517,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "PFE": {
    "n": "Pfizer",
@@ -22532,7 +22558,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "PFG": {
    "n": "Principal Financial Group",
@@ -22578,7 +22604,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "PGR": {
    "n": "Progressive Corporation",
@@ -23114,7 +23140,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "PRGO": {
    "n": "Perrigo",
@@ -23362,7 +23388,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "PTF": {
    "n": "Invesco Dorsey Wright Technology Momentum ETF",
@@ -23707,6 +23733,26 @@
     }
    ],
    "u": "2026-12-18"
+  },
+  "RBBN": {
+   "n": "Ribbon Communications",
+   "s": [
+    {
+     "d": "2000-10-10",
+     "a": 3,
+     "b": 1,
+     "src": "Yahoo Finance",
+     "ver": 1
+    },
+    {
+     "d": "2015-01-30",
+     "a": 1,
+     "b": 5,
+     "src": "Yahoo Finance",
+     "ver": 1
+    }
+   ],
+   "u": "2026-12-19"
   },
   "RCL": {
    "n": "Royal Caribbean Group",
@@ -24091,7 +24137,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RIG": {
    "n": "Transocean",
@@ -24104,7 +24150,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RING": {
    "n": "iShares MSCI Global Gold Miners",
@@ -24130,7 +24176,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RJF": {
    "n": "Raymond James Financial",
@@ -24336,7 +24382,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ROG": {
    "n": "Rogers Corporation",
@@ -24459,7 +24505,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ROP": {
    "n": "Roper Technologies",
@@ -24544,7 +24590,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RPM": {
    "n": "RPM International",
@@ -24592,7 +24638,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "RPT": {
    "n": "RPT Realty",
@@ -24625,7 +24671,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RS": {
    "n": "Reliance Steel & Aluminum",
@@ -24769,7 +24815,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RTH": {
    "n": "VanEck Retail ETF",
@@ -24782,7 +24828,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RTX": {
    "n": "RTX Corporation",
@@ -24857,7 +24903,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "RVTY": {
    "n": "Revvity",
@@ -24963,7 +25009,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "SAFE": {
    "n": "Safehold",
@@ -24996,7 +25042,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SAIA": {
    "n": "Saia",
@@ -25081,7 +25127,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SBLK": {
    "n": "Star Bulk Carriers",
@@ -25127,7 +25173,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-14"
+   "u": "2026-12-19"
   },
   "SBUX": {
    "n": "Starbucks",
@@ -25262,7 +25308,7 @@
      "post": 22.4
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SCHD": {
    "n": "Schwab US Dividend Equity ETF",
@@ -25277,7 +25323,7 @@
      "post": 28.54
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SCHF": {
    "n": "Schwab International Equity ETF",
@@ -25401,7 +25447,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SCHP": {
    "n": "Schwab US TIPS ETF",
@@ -25414,7 +25460,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SCHR": {
    "n": "Schwab Intermediate-Term US Treasury",
@@ -26372,7 +26418,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SMTC": {
    "n": "Semtech",
@@ -26946,7 +26992,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SPXE": {
    "n": "ProShares S&P 500 ex-Energy ETF",
@@ -27063,7 +27109,7 @@
   "SPYD": {
    "n": "SPDR Portfolio S&P 500 High Dividend ETF",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SPYG": {
    "n": "SPDR Portfolio S&P 500 Growth ETF",
@@ -27098,7 +27144,7 @@
      "post": 29.48
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "SPYX": {
    "n": "SPDR S&P 500 Fossil Fuel Reserves Free",
@@ -27387,7 +27433,7 @@
   "STAG": {
    "n": "STAG Industrial",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "STE": {
    "n": "Steris",
@@ -27840,7 +27886,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "TAL": {
    "n": "TAL Education Group",
@@ -30656,7 +30702,7 @@
   "VIG": {
    "n": "Vanguard Dividend Appreciation ETF",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "VIOG": {
    "n": "Vanguard S&P Small-Cap 600 Growth ETF",
@@ -31568,7 +31614,7 @@
   "VYM": {
    "n": "Vanguard High Dividend Yield ETF",
    "s": [],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "VZ": {
    "n": "Verizon",
@@ -31595,7 +31641,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "WAB": {
    "n": "Wabtec",
@@ -31980,7 +32026,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "WM": {
    "n": "Waste Management",
@@ -32502,7 +32548,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "WTW": {
    "n": "Willis Towers Watson",
@@ -32824,7 +32870,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "XOP": {
    "n": "SPDR S&P Oil and Gas Exploration and Production",
@@ -33086,7 +33132,7 @@
      "ver": 1
     }
    ],
-   "u": "2026-12-15"
+   "u": "2026-12-19"
   },
   "ZION": {
    "n": "Zions Bancorporation",
