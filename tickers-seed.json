@@ -1309,6 +1309,10 @@
    "n": "Celsius Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "CENN": {
+   "n": "Cenntro",
+   "type": "ADR_VARIABLE"
+  },
   "CENT": {
    "n": "Central Garden & Pet",
    "type": "EQUITY_STANDARD"
@@ -2037,6 +2041,10 @@
    "n": "Dick's Sporting Goods",
    "type": "EQUITY_STANDARD"
   },
+  "DLB": {
+   "n": "Dolby Laboratories",
+   "type": "EQUITY_STANDARD"
+  },
   "DLN": {
    "n": "WisdomTree US LargeCap Dividend",
    "type": "ETF_PASS_THROUGH"
@@ -2084,6 +2092,10 @@
   "DORM": {
    "n": "Dorman Products",
    "type": "EQUITY_STANDARD"
+  },
+  "DOX": {
+   "n": "Amdocs",
+   "type": "ADR_VARIABLE"
   },
   "DPZ": {
    "n": "Dominos Pizza",
@@ -3257,6 +3269,10 @@
    "n": "First Trust Small Cap Core AlphaDEX Fund",
    "type": "ETF_PASS_THROUGH"
   },
+  "G": {
+   "n": "Genpact",
+   "type": "EQUITY_STANDARD"
+  },
   "GAMR": {
    "n": "Amplify Video Game Tech ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3817,6 +3833,10 @@
    "n": "Xtrackers USD High Yield Corporate Bond ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "HYLN": {
+   "n": "Hyliion Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "HYMB": {
    "n": "SPDR Nuveen ICE High Yield Municipal Bond ETF",
    "type": "ETF_PASS_THROUGH"
@@ -4208,6 +4228,10 @@
   "INVA": {
    "n": "Innoviva",
    "type": "EQUITY_STANDARD"
+  },
+  "INVZ": {
+   "n": "Innoviz Technologies",
+   "type": "ADR_VARIABLE"
   },
   "IONQ": {
    "n": "IonQ",
@@ -4633,6 +4657,10 @@
    "n": "SPDR S&P Capital Markets",
    "type": "ETF_PASS_THROUGH"
   },
+  "KD": {
+   "n": "Kyndryl Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "KE": {
    "n": "Kimball Electronics",
    "type": "EQUITY_STANDARD"
@@ -4716,6 +4744,10 @@
   "KOMP": {
    "n": "SPDR S&P Kensho New Economies Composite ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "KOPN": {
+   "n": "Kopin",
+   "type": "EQUITY_STANDARD"
   },
   "KOS": {
    "n": "Kosmos Energy",
@@ -4839,6 +4871,10 @@
   },
   "LAZ": {
    "n": "Lazard",
+   "type": "EQUITY_STANDARD"
+  },
+  "LAZR": {
+   "n": "Luminar Technologies",
    "type": "EQUITY_STANDARD"
   },
   "LBRT": {
@@ -5775,6 +5811,10 @@
   },
   "ONB": {
    "n": "Old National Bancorp",
+   "type": "EQUITY_STANDARD"
+  },
+  "ONDS": {
+   "n": "Ondas Holdings",
    "type": "EQUITY_STANDARD"
   },
   "ONEO": {
@@ -8333,6 +8373,10 @@
    "n": "Vanguard Financials",
    "type": "ETF_PASS_THROUGH"
   },
+  "VFS": {
+   "n": "VinFast Auto",
+   "type": "ADR_VARIABLE"
+  },
   "VGIT": {
    "n": "Vanguard Intermediate-Term Treasury",
    "type": "ETF_PASS_THROUGH"
@@ -8581,6 +8625,10 @@
    "n": "Vanguard Ultra-Short Bond ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "VUZI": {
+   "n": "Vuzix",
+   "type": "EQUITY_STANDARD"
+  },
   "VV": {
    "n": "Vanguard Large-Cap",
    "type": "ETF_PASS_THROUGH"
@@ -8687,6 +8735,10 @@
   },
   "WK": {
    "n": "Workiva",
+   "type": "EQUITY_STANDARD"
+  },
+  "WKHS": {
+   "n": "Workhorse Group",
    "type": "EQUITY_STANDARD"
   },
   "WLDN": {
