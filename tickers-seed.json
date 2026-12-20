@@ -41,8 +41,16 @@
    "n": "Asbury Automotive Group",
    "type": "EQUITY_STANDARD"
   },
+  "ABM": {
+   "n": "ABM Industries",
+   "type": "EQUITY_STANDARD"
+  },
   "ACAD": {
    "n": "ACADIA Pharmaceuticals",
+   "type": "EQUITY_STANDARD"
+  },
+  "ACCO": {
+   "n": "ACCO Brands",
    "type": "EQUITY_STANDARD"
   },
   "ACEL": {
@@ -63,6 +71,10 @@
   },
   "ACI": {
    "n": "Albertsons",
+   "type": "EQUITY_STANDARD"
+  },
+  "ACIW": {
+   "n": "ACI Worldwide",
    "type": "EQUITY_STANDARD"
   },
   "ACLS": {
@@ -305,6 +317,10 @@
    "n": "Alerian MLP",
    "type": "ETF_PASS_THROUGH"
   },
+  "AMN": {
+   "n": "AMN Healthcare Services",
+   "type": "EQUITY_STANDARD"
+  },
   "AMPH": {
    "n": "Amphastar Pharmaceuticals",
    "type": "EQUITY_STANDARD"
@@ -339,6 +355,10 @@
   },
   "AN": {
    "n": "AutoNation",
+   "type": "EQUITY_STANDARD"
+  },
+  "ANDE": {
+   "n": "The Andersons",
    "type": "EQUITY_STANDARD"
   },
   "ANET": {
@@ -427,6 +447,10 @@
   },
   "ARHS": {
    "n": "Arhaus",
+   "type": "EQUITY_STANDARD"
+  },
+  "ARIS": {
+   "n": "Aris Water Solutions",
    "type": "EQUITY_STANDARD"
   },
   "ARKB": {
@@ -545,6 +569,10 @@
    "n": "Astec Industries",
    "type": "EQUITY_STANDARD"
   },
+  "ASTH": {
+   "n": "Astrana Health",
+   "type": "EQUITY_STANDARD"
+  },
   "ASTS": {
    "n": "AST SpaceMobile",
    "type": "EQUITY_STANDARD"
@@ -563,6 +591,10 @@
   },
   "ATI": {
    "n": "ATI Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "ATNI": {
+   "n": "ATN International",
    "type": "EQUITY_STANDARD"
   },
   "ATOM": {
@@ -781,6 +813,10 @@
    "n": "Boise Cascade",
    "type": "EQUITY_STANDARD"
   },
+  "BCO": {
+   "n": "Brinks",
+   "type": "EQUITY_STANDARD"
+  },
   "BCPC": {
    "n": "Balchem Corporation",
    "type": "EQUITY_STANDARD"
@@ -804,6 +840,14 @@
   "BETZ": {
    "n": "Roundhill Sports Betting & iGaming ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "BFH": {
+   "n": "Bread Financial",
+   "type": "EQUITY_STANDARD"
+  },
+  "BGC": {
+   "n": "BGC Group",
+   "type": "EQUITY_STANDARD"
   },
   "BGS": {
    "n": "B&G Foods",
@@ -1153,6 +1197,10 @@
    "n": "VanEck Social Sentiment ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "BV": {
+   "n": "BrightView Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "BVN": {
    "n": "Compania de Minas Buenaventura",
    "type": "ADR_VARIABLE"
@@ -1192,6 +1240,10 @@
   "CAAP": {
    "n": "Corporacion America Airports",
    "type": "ADR_VARIABLE"
+  },
+  "CABO": {
+   "n": "Cable One",
+   "type": "EQUITY_STANDARD"
   },
   "CACI": {
    "n": "CACI International",
@@ -1281,6 +1333,10 @@
    "n": "Cameco",
    "type": "EQUITY_STANDARD"
   },
+  "CCOI": {
+   "n": "Cogent Communications",
+   "type": "EQUITY_STANDARD"
+  },
   "CCS": {
    "n": "Century Communities",
    "type": "EQUITY_STANDARD"
@@ -1299,6 +1355,10 @@
   },
   "CDP": {
    "n": "COPT Defense Properties",
+   "type": "EQUITY_STANDARD"
+  },
+  "CDRE": {
+   "n": "Cadre Holdings",
    "type": "EQUITY_STANDARD"
   },
   "CECO": {
@@ -1477,6 +1537,10 @@
    "n": "iShares California Muni Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "CMP": {
+   "n": "Compass Minerals",
+   "type": "EQUITY_STANDARD"
+  },
   "CNBS": {
    "n": "Amplify Seymour Cannabis ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1500,6 +1564,10 @@
   "CNRG": {
    "n": "SPDR S&P Kensho Clean Power ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "CNS": {
+   "n": "Cohen and Steers",
+   "type": "EQUITY_STANDARD"
   },
   "CNX": {
    "n": "CNX Resources",
@@ -1701,6 +1769,10 @@
    "n": "Centerspace",
    "type": "EQUITY_STANDARD"
   },
+  "CSTM": {
+   "n": "Constellium",
+   "type": "ADR_VARIABLE"
+  },
   "CSV": {
    "n": "Carriage Services",
    "type": "EQUITY_STANDARD"
@@ -1735,6 +1807,10 @@
   },
   "CURB": {
    "n": "Curbline Properties",
+   "type": "EQUITY_STANDARD"
+  },
+  "CURV": {
+   "n": "Torrid Holdings",
    "type": "EQUITY_STANDARD"
   },
   "CUT": {
@@ -2057,6 +2133,10 @@
    "n": "Duluth Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "DLX": {
+   "n": "Deluxe",
+   "type": "EQUITY_STANDARD"
+  },
   "DMRC": {
    "n": "Digimarc",
    "type": "EQUITY_STANDARD"
@@ -2123,6 +2203,10 @@
   },
   "DRS": {
    "n": "Leonardo DRS",
+   "type": "EQUITY_STANDARD"
+  },
+  "DRVN": {
+   "n": "Driven Brands",
    "type": "EQUITY_STANDARD"
   },
   "DSGX": {
@@ -2228,6 +2312,10 @@
   "ECNS": {
    "n": "iShares MSCI China Small-Cap ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "ECVT": {
+   "n": "Ecovyst",
+   "type": "EQUITY_STANDARD"
   },
   "EDEN": {
    "n": "iShares MSCI Denmark ETF",
@@ -2531,6 +2619,10 @@
   },
   "EVR": {
    "n": "Evercore",
+   "type": "EQUITY_STANDARD"
+  },
+  "EVTC": {
+   "n": "Evertec",
    "type": "EQUITY_STANDARD"
   },
   "EWA": {
@@ -3353,9 +3445,17 @@
    "n": "Guardant Health",
    "type": "EQUITY_STANDARD"
   },
+  "GHC": {
+   "n": "Graham Holdings",
+   "type": "EQUITY_STANDARD"
+  },
   "GHYG": {
    "n": "iShares US & Intl High Yield Corp Bond ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "GIC": {
+   "n": "Global Industrial",
+   "type": "EQUITY_STANDARD"
   },
   "GII": {
    "n": "SPDR S&P Global Infrastructure ETF",
@@ -3439,6 +3539,10 @@
   },
   "GOLD": {
    "n": "Barrick Mining",
+   "type": "EQUITY_STANDARD"
+  },
+  "GOLF": {
+   "n": "Acushnet Holdings",
    "type": "EQUITY_STANDARD"
   },
   "GOOD": {
@@ -3773,6 +3877,10 @@
    "n": "H World Group",
    "type": "ADR_VARIABLE"
   },
+  "HTLD": {
+   "n": "Heartland Express",
+   "type": "EQUITY_STANDARD"
+  },
   "HTZ": {
    "n": "Hertz Global Holdings",
    "type": "EQUITY_STANDARD"
@@ -3923,6 +4031,10 @@
   },
   "IBOC": {
    "n": "International Bancshares",
+   "type": "EQUITY_STANDARD"
+  },
+  "IBP": {
+   "n": "Installed Building Products",
    "type": "EQUITY_STANDARD"
   },
   "IBTA": {
