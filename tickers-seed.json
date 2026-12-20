@@ -1077,6 +1077,10 @@
    "n": "Bridgford Foods",
    "type": "EQUITY_STANDARD"
   },
+  "BRKL": {
+   "n": "Brookline Bancorp",
+   "type": "EQUITY_STANDARD"
+  },
   "BRKR": {
    "n": "Bruker",
    "type": "EQUITY_STANDARD"
@@ -1391,6 +1395,10 @@
   },
   "CEVA": {
    "n": "CEVA Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "CFFN": {
+   "n": "Capitol Federal Financial",
    "type": "EQUITY_STANDARD"
   },
   "CFR": {
@@ -3525,6 +3533,10 @@
    "n": "Gentex",
    "type": "EQUITY_STANDARD"
   },
+  "GNW": {
+   "n": "Genworth Financial",
+   "type": "EQUITY_STANDARD"
+  },
   "GO": {
    "n": "Grocery Outlet",
    "type": "EQUITY_STANDARD"
@@ -3693,6 +3705,10 @@
    "n": "Amplify Cybersecurity",
    "type": "ETF_PASS_THROUGH"
   },
+  "HAFC": {
+   "n": "Hanmi Financial",
+   "type": "EQUITY_STANDARD"
+  },
   "HAIL": {
    "n": "SPDR S&P Kensho Smart Mobility ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3833,6 +3849,10 @@
    "n": "Hoya Capital Housing ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "HOPE": {
+   "n": "Hope Bancorp",
+   "type": "EQUITY_STANDARD"
+  },
   "HOV": {
    "n": "Hovnanian Enterprises",
    "type": "EQUITY_STANDARD"
@@ -3871,6 +3891,10 @@
   },
   "HRTG": {
    "n": "Heritage Insurance Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "HTH": {
+   "n": "Hilltop Holdings",
    "type": "EQUITY_STANDARD"
   },
   "HTHT": {
@@ -4116,6 +4140,10 @@
   "IDRV": {
    "n": "iShares Self-Driving EV and Tech",
    "type": "ETF_PASS_THROUGH"
+  },
+  "IDT": {
+   "n": "IDT Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "IDU": {
    "n": "iShares U.S. Utilities ETF",
@@ -5537,6 +5565,10 @@
    "n": "MaxLinear",
    "type": "EQUITY_STANDARD"
   },
+  "MYE": {
+   "n": "Myers Industries",
+   "type": "EQUITY_STANDARD"
+  },
   "MYRG": {
    "n": "MYR Group",
    "type": "EQUITY_STANDARD"
@@ -5699,6 +5731,10 @@
   },
   "NPO": {
    "n": "Enpro",
+   "type": "EQUITY_STANDARD"
+  },
+  "NRC": {
+   "n": "National Research Corporation",
    "type": "EQUITY_STANDARD"
   },
   "NRDS": {
@@ -6209,6 +6245,10 @@
    "n": "Invesco Consumer Cyclicals Momentum ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "PFBC": {
+   "n": "Preferred Bank",
+   "type": "EQUITY_STANDARD"
+  },
   "PFF": {
    "n": "iShares Preferred and Income Securities",
    "type": "ETF_PASS_THROUGH"
@@ -6305,6 +6345,14 @@
    "n": "Planet Fitness",
    "type": "EQUITY_STANDARD"
   },
+  "PLOW": {
+   "n": "Douglas Dynamics",
+   "type": "EQUITY_STANDARD"
+  },
+  "PLPC": {
+   "n": "Preformed Line Products",
+   "type": "EQUITY_STANDARD"
+  },
   "PLTK": {
    "n": "Playtika Holding",
    "type": "EQUITY_STANDARD"
@@ -6379,6 +6427,10 @@
   },
   "PRCT": {
    "n": "PROCEPT BioRobotics",
+   "type": "EQUITY_STANDARD"
+  },
+  "PRDO": {
+   "n": "Perdoceo Education",
    "type": "EQUITY_STANDARD"
   },
   "PRFZ": {
@@ -6777,6 +6829,10 @@
    "n": "Royal Gold",
    "type": "EQUITY_STANDARD"
   },
+  "RGR": {
+   "n": "Sturm Ruger",
+   "type": "EQUITY_STANDARD"
+  },
   "RGTI": {
    "n": "Rigetti Computing",
    "type": "EQUITY_STANDARD"
@@ -6839,6 +6895,10 @@
   },
   "RMNI": {
    "n": "Rimini Street",
+   "type": "EQUITY_STANDARD"
+  },
+  "RMR": {
+   "n": "RMR Group",
    "type": "EQUITY_STANDARD"
   },
   "RNG": {
@@ -7159,6 +7219,10 @@
   },
   "SCI": {
    "n": "Service Corporation International",
+   "type": "EQUITY_STANDARD"
+  },
+  "SCL": {
+   "n": "Stepan",
    "type": "EQUITY_STANDARD"
   },
   "SCMB": {
@@ -7633,6 +7697,10 @@
    "n": "Invesco S&P 500 Momentum ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SPNT": {
+   "n": "SiriusPoint",
+   "type": "ADR_VARIABLE"
+  },
   "SPOT": {
    "n": "Spotify",
    "type": "EQUITY_STANDARD"
@@ -7793,6 +7861,10 @@
    "n": "Scorpio Tankers",
    "type": "ADR_VARIABLE"
   },
+  "STRA": {
+   "n": "Strategic Education",
+   "type": "EQUITY_STANDARD"
+  },
   "STRL": {
    "n": "Sterling Infrastructure",
    "type": "EQUITY_STANDARD"
@@ -7883,6 +7955,10 @@
   },
   "TASK": {
    "n": "TaskUs",
+   "type": "EQUITY_STANDARD"
+  },
+  "TBBK": {
+   "n": "The Bancorp",
    "type": "EQUITY_STANDARD"
   },
   "TBIL": {
@@ -8113,8 +8189,16 @@
    "n": "Terreno Realty",
    "type": "EQUITY_STANDARD"
   },
+  "TRNS": {
+   "n": "Transcat",
+   "type": "EQUITY_STANDARD"
+  },
   "TROX": {
    "n": "Tronox Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "TRS": {
+   "n": "TriMas",
    "type": "EQUITY_STANDARD"
   },
   "TRTX": {
@@ -8227,6 +8311,10 @@
   },
   "UEIC": {
    "n": "Universal Electronics",
+   "type": "EQUITY_STANDARD"
+  },
+  "UFCS": {
+   "n": "United Fire Group",
    "type": "EQUITY_STANDARD"
   },
   "UFO": {
@@ -8375,6 +8463,10 @@
   },
   "UTHR": {
    "n": "United Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
+  "UTL": {
+   "n": "UNITIL",
    "type": "EQUITY_STANDARD"
   },
   "UTZ": {
@@ -8701,6 +8793,10 @@
    "n": "Vanguard FTSE All-World ex-US Small-Cap",
    "type": "ETF_PASS_THROUGH"
   },
+  "VSTS": {
+   "n": "Vestis",
+   "type": "EQUITY_STANDARD"
+  },
   "VT": {
    "n": "Vanguard Total World Stock",
    "type": "ETF_PASS_THROUGH"
@@ -8935,6 +9031,10 @@
   },
   "WTS": {
    "n": "Watts Water Technologies",
+   "type": "EQUITY_STANDARD"
+  },
+  "WTTR": {
+   "n": "Select Water Solutions",
    "type": "EQUITY_STANDARD"
   },
   "WULF": {
