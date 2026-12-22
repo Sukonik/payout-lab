@@ -6493,6 +6493,10 @@
    "n": "Invesco Global Water ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "PIZ": {
+   "n": "Invesco Developed Markets Momentum ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "PJP": {
    "n": "Invesco Pharmaceuticals ETF",
    "type": "ETF_PASS_THROUGH"
@@ -6773,6 +6777,10 @@
    "n": "Pacer Trendpilot US Mid Cap ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "PTNQ": {
+   "n": "Pacer Trendpilot 100 ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "PTON": {
    "n": "Peloton Interactive",
    "type": "EQUITY_STANDARD"
@@ -6803,6 +6811,10 @@
   },
   "PXF": {
    "n": "Invesco FTSE RAFI Developed Markets ex-US ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "PXH": {
+   "n": "Invesco FTSE RAFI Emerging Markets ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "PXJ": {
@@ -7265,6 +7277,10 @@
    "n": "Revolve Group",
    "type": "EQUITY_STANDARD"
   },
+  "RWJ": {
+   "n": "Invesco S&P SmallCap 600 Revenue ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "RWK": {
    "n": "Invesco S&P MidCap 400 Revenue ETF",
    "type": "ETF_PASS_THROUGH"
@@ -7489,6 +7505,10 @@
    "n": "U.S. Global Sea to Sky Cargo ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SECT": {
+   "n": "Main Sector Rotation ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SEDG": {
    "n": "SolarEdge Technologies",
    "type": "EQUITY_STANDARD"
@@ -7689,6 +7709,10 @@
    "n": "SLM Corporation",
    "type": "EQUITY_STANDARD"
   },
+  "SLQD": {
+   "n": "iShares 0-5 Year Investment Grade Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SLV": {
    "n": "iShares Silver Trust",
    "type": "ETF_PASS_THROUGH"
@@ -7703,6 +7727,14 @@
   },
   "SLY": {
    "n": "SPDR S&P 600 Small Cap",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "SLYG": {
+   "n": "SPDR S&P 600 Small Cap Growth ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "SLYV": {
+   "n": "SPDR S&P 600 Small Cap Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "SM": {
@@ -7877,6 +7909,10 @@
    "n": "Global X SuperIncome Preferred ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SPGP": {
+   "n": "Invesco S&P 500 GARP ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SPHB": {
    "n": "Invesco S&P 500 High Beta",
    "type": "ETF_PASS_THROUGH"
@@ -7961,6 +7997,10 @@
    "n": "SPDR Portfolio Short Term Treasury",
    "type": "ETF_PASS_THROUGH"
   },
+  "SPUS": {
+   "n": "SP Funds S&P 500 Sharia Industry Exclusions ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SPWH": {
    "n": "Sportsmans Warehouse Holdings",
    "type": "EQUITY_STANDARD"
@@ -7995,6 +8035,10 @@
   },
   "SPYX": {
    "n": "SPDR S&P 500 Fossil Fuel Reserves Free",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "SQLV": {
+   "n": "Franklin Small-Cap Quality Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "SQM": {
@@ -8119,6 +8163,10 @@
   },
   "SUSL": {
    "n": "iShares ESG MSCI USA Leaders ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "SVAL": {
+   "n": "iShares US Small Cap Value Factor ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "SVC": {
@@ -8301,6 +8349,10 @@
    "n": "iShares TIPS Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "TIPX": {
+   "n": "SPDR Bloomberg 1-10 Year TIPS ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "TKR": {
    "n": "Timken",
    "type": "EQUITY_STANDARD"
@@ -8315,6 +8367,10 @@
   },
   "TLT": {
    "n": "iShares 20+ Year Treasury Bond",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "TLTW": {
+   "n": "iShares 20+ Year Treasury Bond BuyWrite Strategy ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "TLYS": {
@@ -8337,6 +8393,10 @@
    "n": "Tencent Music Entertainment",
    "type": "ADR_VARIABLE"
   },
+  "TMFC": {
+   "n": "Motley Fool 100 Index ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "TNA": {
    "n": "Direxion Daily Small Cap Bull 3X Shares",
    "type": "ETF_PASS_THROUGH"
@@ -8356,6 +8416,10 @@
   "TNL": {
    "n": "Travel + Leisure Co.",
    "type": "EQUITY_STANDARD"
+  },
+  "TOK": {
+   "n": "iShares MSCI Kokusai ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "TOL": {
    "n": "Toll Brothers",
@@ -8521,6 +8585,10 @@
    "n": "United Community Banks",
    "type": "EQUITY_STANDARD"
   },
+  "UCON": {
+   "n": "First Trust TCW Unconstrained Plus Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "UCTT": {
    "n": "Ultra Clean Holdings",
    "type": "EQUITY_STANDARD"
@@ -8572,6 +8640,14 @@
   "UI": {
    "n": "Ubiquiti",
    "type": "EQUITY_STANDARD"
+  },
+  "UITB": {
+   "n": "VictoryShares Core Intermediate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "UIVM": {
+   "n": "USAA MSCI International Value Momentum ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "ULCC": {
    "n": "Frontier Group Holdings",
@@ -8633,6 +8709,10 @@
    "n": "Sprott Uranium Miners",
    "type": "ETF_PASS_THROUGH"
   },
+  "URTH": {
+   "n": "iShares MSCI World ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "USAS": {
    "n": "Americas Gold and Silver Corporation",
    "type": "ADR_VARIABLE"
@@ -8656,6 +8736,10 @@
   "USLM": {
    "n": "United States Lime & Minerals",
    "type": "EQUITY_STANDARD"
+  },
+  "USMF": {
+   "n": "WisdomTree U.S. Multifactor Fund",
+   "type": "ETF_PASS_THROUGH"
   },
   "USMV": {
    "n": "iShares MSCI USA Min Vol Factor",
@@ -8805,6 +8889,10 @@
    "n": "VinFast Auto",
    "type": "ADR_VARIABLE"
   },
+  "VFVA": {
+   "n": "Vanguard U.S. Value Factor ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "VGIT": {
    "n": "Vanguard Intermediate-Term Treasury",
    "type": "ETF_PASS_THROUGH"
@@ -8840,6 +8928,10 @@
   "VICR": {
    "n": "Vicor",
    "type": "EQUITY_STANDARD"
+  },
+  "VIDI": {
+   "n": "Vident International Equity Strategy ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "VIGI": {
    "n": "Vanguard International Dividend Appreciation",
@@ -9071,6 +9163,10 @@
   },
   "VWOB": {
    "n": "Vanguard Emerging Markets Government Bond",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "VXF": {
+   "n": "Vanguard Extended Market ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "W": {
@@ -9391,6 +9487,10 @@
   },
   "XSMO": {
    "n": "Invesco S&P SmallCap Momentum ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "XSOE": {
+   "n": "WisdomTree Emerging Markets ex-State-Owned Enterprises Fund",
    "type": "ETF_PASS_THROUGH"
   },
   "XSVM": {
