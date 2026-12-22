@@ -1805,6 +1805,10 @@
    "n": "Cirrus Logic",
    "type": "EQUITY_STANDARD"
   },
+  "CRVL": {
+   "n": "CorVel Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "CRWV": {
    "n": "CoreWeave",
    "type": "EQUITY_STANDARD"
@@ -2853,6 +2857,14 @@
    "n": "First Trust Global Wind Energy ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FBCG": {
+   "n": "Fidelity Blue Chip Growth ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FBCV": {
+   "n": "Fidelity Blue Chip Value ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FBIN": {
    "n": "Fortune Brands Innovations",
    "type": "EQUITY_STANDARD"
@@ -2909,6 +2921,10 @@
    "n": "Four Corners Property Trust",
    "type": "EQUITY_STANDARD"
   },
+  "FDHY": {
+   "n": "Fidelity High Yield Factor ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FDIG": {
    "n": "Fidelity Crypto Industry and Digital Payments ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2936,6 +2952,14 @@
   "FDRR": {
    "n": "Fidelity Dividend ETF for Rising Rates",
    "type": "ETF_PASS_THROUGH"
+  },
+  "FELC": {
+   "n": "Fidelity Enhanced Large Cap Core ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FELE": {
+   "n": "Franklin Electric Co., Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "FENY": {
    "n": "Fidelity MSCI Energy",
@@ -3045,6 +3069,10 @@
    "n": "Franklin FTSE Germany ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FLIA": {
+   "n": "Franklin International Aggregate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FLIN": {
    "n": "Franklin FTSE India ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3095,6 +3123,10 @@
   },
   "FLRN": {
    "n": "SPDR Bloomberg Investment Grade Floating Rate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FLSP": {
+   "n": "Franklin Systematic Style Premia ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "FLSW": {
@@ -3229,6 +3261,10 @@
    "n": "First Trust US Equity Opportunities",
    "type": "ETF_PASS_THROUGH"
   },
+  "FPXI": {
+   "n": "First Trust International Equity Opportunities ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FQAL": {
    "n": "Fidelity Quality Factor ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3281,6 +3317,10 @@
    "n": "Fortuna Mining",
    "type": "ADR_VARIABLE"
   },
+  "FSS": {
+   "n": "Federal Signal Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "FSTA": {
    "n": "Fidelity MSCI Consumer Staples",
    "type": "ETF_PASS_THROUGH"
@@ -3320,6 +3360,14 @@
   "FTI": {
    "n": "TechnipFMC",
    "type": "EQUITY_STANDARD"
+  },
+  "FTLS": {
+   "n": "First Trust Long/Short Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FTQI": {
+   "n": "First Trust Nasdaq BuyWrite Income ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "FTRI": {
    "n": "First Trust Indxx Global Natural Resources Income ETF",
@@ -5737,6 +5785,10 @@
    "n": "MYR Group",
    "type": "EQUITY_STANDARD"
   },
+  "NABL": {
+   "n": "N-able, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "NAT": {
    "n": "Nordic American Tankers",
    "type": "ADR_VARIABLE"
@@ -5909,6 +5961,10 @@
    "n": "Insight Enterprises",
    "type": "EQUITY_STANDARD"
   },
+  "NSP": {
+   "n": "Insperity, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "NSSC": {
    "n": "Napco Security Technologies",
    "type": "EQUITY_STANDARD"
@@ -6068,6 +6124,10 @@
   "OEF": {
    "n": "iShares S&P 100",
    "type": "ETF_PASS_THROUGH"
+  },
+  "OFG": {
+   "n": "OFG Bancorp",
+   "type": "EQUITY_STANDARD"
   },
   "OFIX": {
    "n": "Orthofix Medical",
@@ -7149,6 +7209,10 @@
    "n": "ROBO Global Robotics and Automation",
    "type": "ETF_PASS_THROUGH"
   },
+  "ROCK": {
+   "n": "Gibraltar Industries, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "RODM": {
    "n": "Hartford Multifactor Developed Markets (ex-US) ETF",
    "type": "ETF_PASS_THROUGH"
@@ -7339,6 +7403,10 @@
   },
   "SAFE": {
    "n": "Safehold",
+   "type": "EQUITY_STANDARD"
+  },
+  "SAFT": {
+   "n": "Safety Insurance Group, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "SAH": {
@@ -8197,6 +8265,10 @@
    "n": "Standex International",
    "type": "EQUITY_STANDARD"
   },
+  "SXT": {
+   "n": "Sensient Technologies Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "SYNA": {
    "n": "Synaptics",
    "type": "EQUITY_STANDARD"
@@ -8301,6 +8373,10 @@
    "n": "SPDR Nuveen Bloomberg Municipal Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "TFIN": {
+   "n": "Triumph Financial, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "TFLO": {
    "n": "iShares Treasury Floating Rate Bond",
    "type": "ETF_PASS_THROUGH"
@@ -8401,6 +8477,10 @@
    "n": "Direxion Daily Small Cap Bull 3X Shares",
    "type": "ETF_PASS_THROUGH"
   },
+  "TNC": {
+   "n": "Tennant Company",
+   "type": "EQUITY_STANDARD"
+  },
   "TNDM": {
    "n": "Tandem Diabetes Care",
    "type": "EQUITY_STANDARD"
@@ -8468,6 +8548,10 @@
   "TRMD": {
    "n": "TORM plc",
    "type": "ADR_VARIABLE"
+  },
+  "TRMK": {
+   "n": "Trustmark Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "TRN": {
    "n": "Trinity Industries",
@@ -8669,6 +8753,10 @@
    "n": "UMH Properties",
    "type": "EQUITY_STANDARD"
   },
+  "UNF": {
+   "n": "UniFirst Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "UNFI": {
    "n": "United Natural Foods",
    "type": "EQUITY_STANDARD"
@@ -8819,6 +8907,14 @@
   },
   "VC": {
    "n": "Visteon Corporation",
+   "type": "EQUITY_STANDARD"
+  },
+  "VCEB": {
+   "n": "Vanguard ESG U.S. Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "VCEL": {
+   "n": "Vericel Corporation",
    "type": "EQUITY_STANDARD"
   },
   "VCIT": {
@@ -9249,6 +9345,10 @@
    "n": "Whirlpool",
    "type": "EQUITY_STANDARD"
   },
+  "WINA": {
+   "n": "Winmark Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "WING": {
    "n": "Wingstop",
    "type": "EQUITY_STANDARD"
@@ -9428,6 +9528,10 @@
   "XMVM": {
    "n": "Invesco S&P MidCap Value with Momentum ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "XNCR": {
+   "n": "Xencor, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "XNTK": {
    "n": "SPDR NYSE Technology",
