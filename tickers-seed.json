@@ -113,6 +113,10 @@
    "n": "Agree Realty",
    "type": "EQUITY_STANDARD"
   },
+  "ADMA": {
+   "n": "ADMA Biologics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ADNT": {
    "n": "Adient plc",
    "type": "EQUITY_STANDARD"
@@ -649,6 +653,10 @@
    "n": "Aura Minerals Inc.",
    "type": "ADR_VARIABLE"
   },
+  "AUR": {
+   "n": "Aurora Innovation, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "AVA": {
    "n": "Avista",
    "type": "EQUITY_STANDARD"
@@ -667,6 +675,10 @@
   },
   "AVEM": {
    "n": "Avantis Emerging Markets Equity",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "AVES": {
+   "n": "Avantis Emerging Markets Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "AVGV": {
@@ -692,6 +704,10 @@
   "AVPT": {
    "n": "AvePoint",
    "type": "EQUITY_STANDARD"
+  },
+  "AVRE": {
+   "n": "Avantis Real Estate ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "AVT": {
    "n": "Avnet",
@@ -756,6 +772,10 @@
   "BAH": {
    "n": "Booz Allen Hamilton",
    "type": "EQUITY_STANDARD"
+  },
+  "BALI": {
+   "n": "iShares Advantage Large Cap Income ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "BALY": {
    "n": "Bally's",
@@ -1393,6 +1413,10 @@
    "n": "Coeur Mining",
    "type": "EQUITY_STANDARD"
   },
+  "CDNA": {
+   "n": "CareDx, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CDP": {
    "n": "COPT Defense Properties",
    "type": "EQUITY_STANDARD"
@@ -1441,8 +1465,40 @@
    "n": "Cullen/Frost Bankers",
    "type": "EQUITY_STANDARD"
   },
+  "CGBL": {
+   "n": "Capital Group Core Balanced ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGCP": {
+   "n": "Capital Group Core Plus Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGCV": {
+   "n": "Capital Group Conservative Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGDV": {
+   "n": "Capital Group Dividend Value ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGGO": {
+   "n": "Capital Group Global Growth Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "CGGR": {
    "n": "Capital Group Growth ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGHM": {
+   "n": "Capital Group Municipal High-Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGIE": {
+   "n": "Capital Group International Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGMU": {
+   "n": "Capital Group Municipal Income ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "CGNT": {
@@ -1453,12 +1509,20 @@
    "n": "Cognex",
    "type": "EQUITY_STANDARD"
   },
+  "CGSD": {
+   "n": "Capital Group Short Duration Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "CGUS": {
    "n": "Capital Group Core Equity ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "CGW": {
    "n": "Invesco S&P Global Water Index ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "CGXU": {
+   "n": "Capital Group International Focus Equity ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "CHAT": {
@@ -1953,6 +2017,10 @@
    "n": "Endava",
    "type": "EQUITY_STANDARD"
   },
+  "DAVE": {
+   "n": "Dave Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "DBA": {
    "n": "Invesco DB Agriculture",
    "type": "ETF_PASS_THROUGH"
@@ -2340,6 +2408,10 @@
   "DY": {
    "n": "Dycom Industries",
    "type": "EQUITY_STANDARD"
+  },
+  "DYNF": {
+   "n": "BlackRock US Equity Factor Rotation ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "EA": {
    "n": "Electronic Arts",
@@ -4697,6 +4769,10 @@
    "n": "iShares Russell 2000",
    "type": "ETF_PASS_THROUGH"
   },
+  "IWMI": {
+   "n": "NEOS Russell 2000 High Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "IWN": {
    "n": "iShares Russell 2000 Value",
    "type": "ETF_PASS_THROUGH"
@@ -5913,6 +5989,10 @@
    "n": "NMI Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "NNDM": {
+   "n": "Nano Dimension Ltd.",
+   "type": "ADR_VARIABLE"
+  },
   "NNE": {
    "n": "NANO Nuclear Energy",
    "type": "EQUITY_STANDARD"
@@ -6681,6 +6761,10 @@
    "n": "Permian Resources",
    "type": "EQUITY_STANDARD"
   },
+  "PRCH": {
+   "n": "Porch Group, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "PRCT": {
    "n": "PROCEPT BioRobotics",
    "type": "EQUITY_STANDARD"
@@ -6953,6 +7037,10 @@
    "n": "Direxion NASDAQ-100 Equal Weighted Index Shares",
    "type": "ETF_PASS_THROUGH"
   },
+  "QQQI": {
+   "n": "NEOS Nasdaq-100 High Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "QQQJ": {
    "n": "Invesco Nasdaq Next Gen 100",
    "type": "ETF_PASS_THROUGH"
@@ -7023,6 +7111,10 @@
   },
   "RBLX": {
    "n": "Roblox",
+   "type": "EQUITY_STANDARD"
+  },
+  "RBRK": {
+   "n": "Rubrik, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "RDIV": {
@@ -7368,6 +7460,10 @@
   "RXI": {
    "n": "iShares Global Consumer Discretionary ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "RXRX": {
+   "n": "Recursion Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "RYAN": {
    "n": "Ryan Specialty Holdings",
@@ -8101,6 +8197,10 @@
    "n": "ProShares S&P 500 ex-Health Care ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SPYI": {
+   "n": "NEOS S&P 500 High Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "SPYX": {
    "n": "SPDR S&P 500 Fossil Fuel Reserves Free",
    "type": "ETF_PASS_THROUGH"
@@ -8507,6 +8607,10 @@
   },
   "TOLZ": {
    "n": "ProShares DJ Brookfield Global Infrastructure ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "TOPT": {
+   "n": "iShares Top 20 U.S. Stocks ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "TOST": {
@@ -9184,6 +9288,10 @@
   "VRP": {
    "n": "Invesco Variable Rate Preferred ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "VRRM": {
+   "n": "Verra Mobility Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "VRT": {
    "n": "Vertiv",
