@@ -673,6 +673,10 @@
    "n": "Avantis International Small Cap Value",
    "type": "ETF_PASS_THROUGH"
   },
+  "AVEE": {
+   "n": "Avantis Emerging Markets ex-China Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "AVEM": {
    "n": "Avantis Emerging Markets Equity",
    "type": "ETF_PASS_THROUGH"
@@ -681,17 +685,33 @@
    "n": "Avantis Emerging Markets Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "AVGE": {
+   "n": "Avantis All Equity Markets ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "AVGV": {
    "n": "Avantis All Equity Markets Value",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "AVIV": {
+   "n": "Avantis International Large Cap Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "AVLV": {
    "n": "Avantis US Large Cap Value",
    "type": "ETF_PASS_THROUGH"
   },
+  "AVMV": {
+   "n": "Avantis U.S. Mid Cap Value ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "AVNT": {
    "n": "Avient Corporation",
    "type": "EQUITY_STANDARD"
+  },
+  "AVNV": {
+   "n": "Avantis All International Markets Value ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "AVNW": {
    "n": "Aviat Networks",
@@ -709,9 +729,21 @@
    "n": "Avantis Real Estate ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "AVSD": {
+   "n": "Avantis Responsible International Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "AVSU": {
+   "n": "Avantis Responsible U.S. Equity ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "AVT": {
    "n": "Avnet",
    "type": "EQUITY_STANDARD"
+  },
+  "AVUQ": {
+   "n": "Avantis U.S. Quality ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "AVUS": {
    "n": "Avantis US Equity",
@@ -887,6 +919,10 @@
   },
   "BEAM": {
    "n": "Beam Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
+  "BELFB": {
+   "n": "Bel Fuse Inc.",
    "type": "EQUITY_STANDARD"
   },
   "BEPC": {
@@ -2109,6 +2145,10 @@
    "n": "Dimensional International Core Equity Market",
    "type": "ETF_PASS_THROUGH"
   },
+  "DFAR": {
+   "n": "Dimensional US Real Estate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DFAS": {
    "n": "Dimensional US Small Cap",
    "type": "ETF_PASS_THROUGH"
@@ -2119,6 +2159,10 @@
   },
   "DFAU": {
    "n": "Dimensional US Core Equity Market",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFAW": {
+   "n": "Dimensional World Equity ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DFAX": {
@@ -2161,6 +2205,10 @@
    "n": "Dimensional Inflation-Protected Securities ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "DFIS": {
+   "n": "Dimensional International Small Cap ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DFIV": {
    "n": "Dimensional International Value",
    "type": "ETF_PASS_THROUGH"
@@ -2169,8 +2217,28 @@
    "n": "Dimensional US Large Cap Value",
    "type": "ETF_PASS_THROUGH"
   },
+  "DFNM": {
+   "n": "Dimensional National Municipal Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFSB": {
+   "n": "Dimensional Global Sustainability Fixed Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DFSD": {
    "n": "Dimensional Short-Duration Fixed Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFSE": {
+   "n": "Dimensional Emerging Markets Sustainability Core 1 ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFSI": {
+   "n": "Dimensional International Sustainability Core 1 ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFSU": {
+   "n": "Dimensional US Sustainability Core 1 ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DFSV": {
@@ -2183,6 +2251,10 @@
   },
   "DFUV": {
    "n": "Dimensional US Marketwide Value",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFVX": {
+   "n": "Dimensional US Large Cap Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DGICA": {
@@ -5385,6 +5457,10 @@
    "n": "Lantheus Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "LOAR": {
+   "n": "Loar Holdings Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "LOCO": {
    "n": "El Pollo Loco Holdings",
    "type": "EQUITY_STANDARD"
@@ -5411,6 +5487,10 @@
   },
   "LPLA": {
    "n": "LPL Financial",
+   "type": "EQUITY_STANDARD"
+  },
+  "LPTH": {
+   "n": "LightPath Technologies, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "LPX": {
@@ -7529,6 +7609,10 @@
    "n": "SAP",
    "type": "EQUITY_STANDARD"
   },
+  "SATL": {
+   "n": "Satellogic Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SATO": {
    "n": "Invesco Alerian Galaxy Crypto Economy ETF",
    "type": "ETF_PASS_THROUGH"
@@ -8096,6 +8180,10 @@
   "SPIP": {
    "n": "SPDR Portfolio TIPS",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SPIR": {
+   "n": "Spire Global, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "SPLB": {
    "n": "SPDR Portfolio Long Term Corporate Bond",
@@ -8683,6 +8771,10 @@
   },
   "TSAT": {
    "n": "Telesat",
+   "type": "ADR_VARIABLE"
+  },
+  "TSEM": {
+   "n": "Tower Semiconductor Ltd.",
    "type": "ADR_VARIABLE"
   },
   "TSLY": {
@@ -9567,6 +9659,10 @@
   },
   "WULF": {
    "n": "TeraWulf",
+   "type": "EQUITY_STANDARD"
+  },
+  "WWD": {
+   "n": "Woodward, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "WWW": {
