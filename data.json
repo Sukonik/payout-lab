@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T17:58:45.500Z",
- "source": "Yahoo Finance",
+ "updated": "2026-12-24T23:49:50.341Z",
+ "source": "Yahoo Finance + Tiingo",
  "tickers": {
   "SCHD": {
    "n": "Schwab US Dividend Equity ETF",
@@ -11425,11 +11425,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 312.96,
+   "p": 300.94,
    "d": 0.32,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:10.895Z",
+   "u": "2026-12-24T23:48:21.123Z",
    "per": 0.08,
    "last": "2026-11-16",
    "hist": [
@@ -11474,11 +11474,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 152.39,
+   "p": 158.8,
    "d": 2.44,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:11.263Z",
+   "u": "2026-12-24T23:48:21.502Z",
    "per": 0.61,
    "last": "2026-12-09",
    "hist": [
@@ -11523,11 +11523,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 145.85,
+   "p": 147.57,
    "d": 1.44,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:11.614Z",
+   "u": "2026-12-24T23:48:21.907Z",
    "per": 0.36,
    "last": "2026-12-03",
    "hist": [
@@ -11572,18 +11572,14 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 142.39,
-   "d": 1.2,
+   "p": 142.37,
+   "d": 1.6,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:11.976Z",
+   "u": "2026-12-24T23:48:22.320Z",
    "per": 0.4,
-   "last": "2026-09-21",
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-06-24",
-     "a": 0.37
-    },
     {
      "d": "2024-09-25",
      "a": 0.37
@@ -11611,21 +11607,25 @@
     {
      "d": "2026-09-21",
      "a": 0.4
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.4
     }
    ],
-   "g3": -0.0654,
-   "g5": 0.0085
+   "g3": 0.0286,
+   "g5": 0.0683
   },
   "JPM": {
    "n": "JPMorgan Chase",
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 304.23,
+   "p": 311.5,
    "d": 4.65,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:12.344Z",
+   "u": "2026-12-24T23:48:22.706Z",
    "per": 1.65,
    "last": "2026-10-06",
    "hist": [
@@ -11674,7 +11674,7 @@
    "d": 0.21,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:12.689Z",
+   "u": "2026-12-24T23:48:23.069Z",
    "per": 0.21,
    "last": "2026-09-21",
    "hist": [
@@ -11689,11 +11689,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 33.32,
+   "p": 33.41,
    "d": 0.92,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:21.586Z",
+   "u": "2026-12-24T23:48:23.474Z",
    "per": 0.23,
    "last": "2026-09-28",
    "hist": [
@@ -11738,11 +11738,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 17.91,
+   "p": 18.17,
    "d": 0.82,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:21.951Z",
+   "u": "2026-12-24T23:48:23.855Z",
    "per": 0.205,
    "last": "2026-12-01",
    "hist": [
@@ -11787,10 +11787,10 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 332.78,
+   "p": 307.63,
    "d": 0,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:22.296Z",
+   "u": "2026-12-24T23:48:24.209Z",
    "s": "Q3"
   },
   "KMB": {
@@ -11798,11 +11798,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 102.83,
+   "p": 103.35,
    "d": 5.12,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:22.665Z",
+   "u": "2026-12-24T23:48:24.600Z",
    "per": 1.28,
    "last": "2026-12-04",
    "hist": [
@@ -11847,11 +11847,11 @@
    "q": false,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 24.69,
+   "p": 25.04,
    "d": 1.08,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:23.035Z",
+   "u": "2026-12-24T23:48:24.987Z",
    "per": 0.28,
    "last": "2026-12-04",
    "hist": [
@@ -11896,11 +11896,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 32.53,
+   "p": 34.06,
    "d": 1.187,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:23.388Z",
+   "u": "2026-12-24T23:48:25.356Z",
    "per": 0.298,
    "last": "2026-11-02",
    "hist": [
@@ -11945,11 +11945,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 92.24,
+   "p": 94.18,
    "d": 0.77,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:23.738Z",
+   "u": "2026-12-24T23:48:25.726Z",
    "per": 0.195,
    "last": "2026-11-19",
    "hist": [
@@ -11994,11 +11994,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 152.82,
+   "p": 138.6,
    "d": 0.88,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:24.095Z",
+   "u": "2026-12-24T23:48:26.099Z",
    "per": 0.23,
    "last": "2026-11-16",
    "hist": [
@@ -12043,11 +12043,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 23.49,
+   "p": 24.57,
    "d": 1.6,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:24.445Z",
+   "u": "2026-12-24T23:48:26.472Z",
    "per": 0.4,
    "last": "2026-12-04",
    "hist": [
@@ -12092,11 +12092,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 68.76,
+   "p": 69.17,
    "d": 0.39,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:24.821Z",
+   "u": "2026-12-24T23:48:26.915Z",
    "per": 0.39,
    "last": "2026-11-16",
    "hist": [
@@ -12140,11 +12140,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 264.01,
+   "p": 274.75,
    "d": 1.25,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:42.942Z",
+   "u": "2026-12-24T23:48:46.255Z",
    "per": 1.25,
    "last": "2026-12-04",
    "hist": [
@@ -12189,11 +12189,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 380.37,
+   "p": 381.27,
    "d": 2.88,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:43.318Z",
+   "u": "2026-12-24T23:48:46.646Z",
    "per": 0.72,
    "last": "2026-11-24",
    "hist": [
@@ -12237,11 +12237,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 197.18,
+   "p": 179.05,
    "d": 1.18,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:43.665Z",
+   "u": "2026-12-24T23:48:47.015Z",
    "per": 0.33,
    "last": "2026-12-02",
    "hist": [
@@ -12286,11 +12286,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 35.28,
+   "p": 36.61,
    "d": 1.2,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:44.014Z",
+   "u": "2026-12-24T23:48:47.386Z",
    "per": 0.3,
    "last": "2026-11-02",
    "hist": [
@@ -12334,11 +12334,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 139.03,
+   "p": 139.63,
    "d": 1.74,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:44.367Z",
+   "u": "2026-12-24T23:48:47.750Z",
    "per": 0.45,
    "last": "2026-12-15",
    "hist": [
@@ -12383,11 +12383,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 64.02,
+   "p": 63.16,
    "d": 2,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:44.733Z",
+   "u": "2026-12-24T23:48:48.146Z",
    "per": 0.5,
    "last": "2026-10-07",
    "hist": [
@@ -12432,11 +12432,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 345.82,
+   "p": 356.58,
    "d": 5.32,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:55.240Z",
+   "u": "2026-12-24T23:48:59.341Z",
    "per": 1.36,
    "last": "2026-09-30",
    "hist": [
@@ -12481,11 +12481,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 1315,
+   "p": 1349.81,
    "d": 1.73,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:55.624Z",
+   "u": "2026-12-24T23:48:59.735Z",
    "per": 1.73,
    "last": "2026-11-13",
    "hist": [
@@ -12528,11 +12528,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 494.15,
+   "p": 508.25,
    "d": 6.4,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:56.007Z",
+   "u": "2026-12-24T23:49:00.128Z",
    "per": 1.6,
    "last": "2026-12-03",
    "hist": [
@@ -12577,10 +12577,10 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 190.57,
+   "p": 197.5,
    "d": 0,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:56.350Z",
+   "u": "2026-12-24T23:49:00.481Z",
    "s": "Q3"
   },
   "LMT": {
@@ -12588,11 +12588,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 601.16,
+   "p": 624.79,
    "d": 3.6,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:56.730Z",
+   "u": "2026-12-24T23:49:00.872Z",
    "per": 3.6,
    "last": "2026-12-01",
    "hist": [
@@ -12635,11 +12635,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 103.13,
+   "p": 106.36,
    "d": 0.252,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:57.097Z",
+   "u": "2026-12-24T23:49:01.265Z",
    "per": 0.063,
    "last": "2026-11-25",
    "hist": [
@@ -12684,11 +12684,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 218.2,
+   "p": 219.4,
    "d": 4.9,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:57.466Z",
+   "u": "2026-12-24T23:49:01.654Z",
    "per": 1.25,
    "last": "2026-10-21",
    "hist": [
@@ -12733,10 +12733,10 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 90.66,
+   "p": 96.18,
    "d": 0,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:57.807Z",
+   "u": "2026-12-24T23:49:02.016Z",
    "s": "Q3"
   },
   "LITE": {
@@ -12744,10 +12744,10 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 691.19,
+   "p": 632.33,
    "d": 0,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:58.147Z",
+   "u": "2026-12-24T23:49:02.368Z",
    "s": "Q3"
   },
   "LYB": {
@@ -12755,11 +12755,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 46.99,
+   "p": 47.13,
    "d": 2.76,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:58.499Z",
+   "u": "2026-12-24T23:49:02.771Z",
    "per": 0.69,
    "last": "2026-11-30",
    "hist": [
@@ -12804,11 +12804,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 188.84,
+   "p": 192.07,
    "d": 6.3,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:06.550Z",
+   "u": "2026-12-24T23:49:11.341Z",
    "per": 1.8,
    "last": "2026-12-01",
    "hist": [
@@ -12853,11 +12853,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 359.81,
+   "p": 366.14,
    "d": 4.1,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:06.904Z",
+   "u": "2026-12-24T23:49:11.707Z",
    "per": 1.1,
    "last": "2026-11-18",
    "hist": [
@@ -12902,11 +12902,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 402.97,
+   "p": 403.45,
    "d": 2.86,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:07.277Z",
+   "u": "2026-12-24T23:49:12.091Z",
    "per": 0.73,
    "last": "2026-11-19",
    "hist": [
@@ -12950,11 +12950,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 207.49,
+   "p": 214.29,
    "d": 0.99,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:07.645Z",
+   "u": "2026-12-24T23:49:12.492Z",
    "per": 0.99,
    "last": "2026-10-01",
    "hist": [
@@ -12999,11 +12999,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 545.24,
+   "p": 566.03,
    "d": 3.34,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:08.012Z",
+   "u": "2026-12-24T23:49:12.884Z",
    "per": 0.84,
    "last": "2026-12-01",
    "hist": [
@@ -13048,11 +13048,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 175.2,
+   "p": 160.61,
    "d": 0.24,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:08.363Z",
+   "u": "2026-12-24T23:49:13.256Z",
    "per": 0.06,
    "last": "2026-10-09",
    "hist": [
@@ -13090,18 +13090,18 @@
     }
    ],
    "g3": 0,
-   "g5": 0
+   "g5": 0.0592
   },
   "MAS": {
    "n": "Masco",
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 77.47,
+   "p": 77.62,
    "d": 0.32,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:08.733Z",
+   "u": "2026-12-24T23:49:13.640Z",
    "per": 0.32,
    "last": "2026-11-06",
    "hist": [
@@ -13146,11 +13146,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 654.8,
+   "p": 685.49,
    "d": 3.48,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:09.085Z",
+   "u": "2026-12-24T23:49:14.024Z",
    "per": 0.87,
    "last": "2026-10-09",
    "hist": [
@@ -13195,11 +13195,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 47.18,
+   "p": 48.09,
    "d": 1.92,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:09.469Z",
+   "u": "2026-12-24T23:49:14.403Z",
    "per": 0.48,
    "last": "2026-10-13",
    "hist": [
@@ -13244,11 +13244,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 282.6,
+   "p": 287.03,
    "d": 1.93,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:09.845Z",
+   "u": "2026-12-24T23:49:14.793Z",
    "per": 1.93,
    "last": "2026-12-01",
    "hist": [
@@ -13293,11 +13293,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 1058.97,
+   "p": 1092.86,
    "d": 3.52,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:28.309Z",
+   "u": "2026-12-24T23:49:34.241Z",
    "per": 0.94,
    "last": "2026-12-01",
    "hist": [
@@ -13342,13 +13342,13 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 93.21,
+   "p": 94.26,
    "d": 0.72,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:28.676Z",
+   "u": "2026-12-24T23:49:34.624Z",
    "per": 0.72,
-   "last": "2026-09-25",
+   "last": "2026-12-23",
    "hist": [
     {
      "d": "2022-09-22",
@@ -13379,7 +13379,7 @@
      "a": 0.69
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-12-23",
      "a": 0.72
     }
    ],
@@ -13391,11 +13391,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 136.02,
+   "p": 138.86,
    "d": 0.88,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:29.056Z",
+   "u": "2026-12-24T23:49:35.015Z",
    "per": 0.88,
    "last": "2026-12-15",
    "hist": [
@@ -13438,11 +13438,11 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 89.32,
+   "p": 92.18,
    "d": 2.347,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:29.428Z",
+   "u": "2026-12-24T23:49:35.404Z",
    "per": 0.593,
    "last": "2026-11-03",
    "hist": [
@@ -13487,10 +13487,10 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 1666.55,
+   "p": 1692.52,
    "d": 0,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:29.771Z",
+   "u": "2026-12-24T23:49:35.780Z",
    "s": "Q3"
   },
   "MGM": {
@@ -13498,10 +13498,10 @@
    "q": true,
    "type": "EQUITY_STANDARD",
    "sp500": true,
-   "p": 33.56,
+   "p": 33.26,
    "d": 0,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:30.125Z",
+   "u": "2026-12-24T23:49:36.152Z",
    "s": "Q3"
   },
   "MCHP": {
@@ -47471,12 +47471,12 @@
   "BRX": {
    "n": "Brixmor Property Group",
    "type": "EQUITY_STANDARD",
-   "p": 29.46,
+   "p": 29.75,
    "d": 1.232,
    "q": true,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:54.670Z",
+   "u": "2026-12-24T23:48:04.106Z",
    "per": 0.308,
    "last": "2026-10-02",
    "hist": [
@@ -47519,12 +47519,12 @@
   "GNMA": {
    "n": "iShares GNMA Bond ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 42.55,
+   "p": 42.42,
    "d": 1.754,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:55.040Z",
+   "u": "2026-12-24T23:48:04.506Z",
    "per": 0.178,
    "last": "2026-12-18",
    "hist": [
@@ -47567,12 +47567,12 @@
   "HR": {
    "n": "Healthcare Realty Trust",
    "type": "EQUITY_STANDARD",
-   "p": 20.14,
+   "p": 21,
    "d": 0.96,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:55.417Z",
+   "u": "2026-12-24T23:48:04.908Z",
    "per": 0.24,
    "last": "2026-11-10",
    "hist": [
@@ -47615,19 +47615,15 @@
   "IBND": {
    "n": "SPDR Bloomberg International Corporate Bond ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 28.52,
-   "d": 0.796,
+   "p": 28.53,
+   "d": 0.867,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:55.768Z",
-   "per": 0.07,
-   "last": "2026-12-01",
+   "u": "2026-12-24T23:48:05.279Z",
+   "per": 0.071,
+   "last": "2026-12-22",
    "hist": [
-    {
-     "d": "2026-05-01",
-     "a": 0.07
-    },
     {
      "d": "2026-06-01",
      "a": 0.076
@@ -47655,20 +47651,24 @@
     {
      "d": "2026-12-01",
      "a": 0.07
+    },
+    {
+     "d": "2026-12-22",
+     "a": 0.071
     }
    ],
-   "g3": 0.0851,
-   "g5": 0.4435
+   "g3": 0.1165,
+   "g5": 0.4684
   },
   "IGE": {
    "n": "iShares North American Natural Resources ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 58.6,
+   "p": 60.5,
    "d": 1.177,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:56.150Z",
+   "u": "2026-12-24T23:48:05.665Z",
    "per": 0.329,
    "last": "2026-12-15",
    "hist": [
@@ -47711,12 +47711,12 @@
   "IMTM": {
    "n": "iShares MSCI Intl Momentum Factor ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 40.55,
+   "p": 41.37,
    "d": 6.123,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:56.502Z",
+   "u": "2026-12-24T23:48:06.025Z",
    "per": 5.521,
    "last": "2026-12-15",
    "hist": [
@@ -47759,12 +47759,12 @@
   "IQLT": {
    "n": "iShares MSCI Intl Quality Factor ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 47.52,
+   "p": 48.78,
    "d": 1.1,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:56.850Z",
+   "u": "2026-12-24T23:48:06.391Z",
    "per": 0.354,
    "last": "2026-12-15",
    "hist": [
@@ -47807,12 +47807,12 @@
   "ISCV": {
    "n": "iShares Morningstar Small-Cap Value ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 73.88,
+   "p": 74.97,
    "d": 1.505,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:57.205Z",
+   "u": "2026-12-24T23:48:06.767Z",
    "per": 0.497,
    "last": "2026-12-15",
    "hist": [
@@ -47855,12 +47855,12 @@
   "ITM": {
    "n": "VanEck Intermediate Muni ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 45.15,
+   "p": 45.05,
    "d": 1.425,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:57.557Z",
+   "u": "2026-12-24T23:48:07.132Z",
    "per": 0.121,
    "last": "2026-12-01",
    "hist": [
@@ -47903,12 +47903,12 @@
   "IVLU": {
    "n": "iShares MSCI Intl Value Factor ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 39.49,
+   "p": 40.89,
    "d": 1.5,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:57.906Z",
+   "u": "2026-12-24T23:48:07.499Z",
    "per": 0.789,
    "last": "2026-12-15",
    "hist": [
@@ -47951,12 +47951,12 @@
   "KBH": {
    "n": "KB Home",
    "type": "EQUITY_STANDARD",
-   "p": 39.52,
+   "p": 39.9,
    "d": 1,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:58.275Z",
+   "u": "2026-12-24T23:48:07.924Z",
    "per": 0.25,
    "last": "2026-11-12",
    "hist": [
@@ -47999,12 +47999,12 @@
   "KMT": {
    "n": "Kennametal",
    "type": "EQUITY_STANDARD",
-   "p": 25.04,
+   "p": 25.33,
    "d": 0.8,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:58.882Z",
+   "u": "2026-12-24T23:48:08.305Z",
    "per": 0.2,
    "last": "2026-11-09",
    "hist": [
@@ -48047,22 +48047,22 @@
   "MHO": {
    "n": "M/I Homes",
    "type": "EQUITY_STANDARD",
-   "p": 114.43,
+   "p": 115.21,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:59.231Z",
+   "u": "2026-12-24T23:48:08.679Z",
    "s": "Q3"
   },
   "MTH": {
    "n": "Meritage Homes",
    "type": "EQUITY_STANDARD",
-   "p": 55.92,
+   "p": 56.3,
    "d": 1.92,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:59.619Z",
+   "u": "2026-12-24T23:48:09.062Z",
    "per": 0.48,
    "last": "2026-12-16",
    "hist": [
@@ -48104,12 +48104,12 @@
   "NHI": {
    "n": "National Health Investors",
    "type": "EQUITY_STANDARD",
-   "p": 62.82,
+   "p": 65.57,
    "d": 3.7,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:59.993Z",
+   "u": "2026-12-24T23:48:09.448Z",
    "per": 0.94,
    "last": "2026-09-30",
    "hist": [
@@ -48152,12 +48152,12 @@
   "OC": {
    "n": "Owens Corning",
    "type": "EQUITY_STANDARD",
-   "p": 129.94,
+   "p": 130.77,
    "d": 3.16,
    "q": true,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:00.341Z",
+   "u": "2026-12-24T23:48:09.810Z",
    "per": 0.79,
    "last": "2026-10-19",
    "hist": [
@@ -48204,18 +48204,18 @@
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:00.679Z",
+   "u": "2026-12-24T23:48:10.224Z",
    "s": "Q3"
   },
   "SMB": {
    "n": "VanEck Short Muni ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 17.09,
+   "p": 17.11,
    "d": 0.493,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:01.037Z",
+   "u": "2026-12-24T23:48:10.595Z",
    "per": 0.042,
    "last": "2026-12-01",
    "hist": [
@@ -48258,12 +48258,12 @@
   "TKR": {
    "n": "Timken",
    "type": "EQUITY_STANDARD",
-   "p": 105.39,
+   "p": 110.19,
    "d": 1.43,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:01.400Z",
+   "u": "2026-12-24T23:48:10.975Z",
    "per": 0.36,
    "last": "2026-11-24",
    "hist": [
@@ -48307,18 +48307,14 @@
    "n": "SPDR Bloomberg International Treasury Bond ETF",
    "type": "ETF_PASS_THROUGH",
    "p": 20.81,
-   "d": 0.478,
+   "d": 0.52,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:25.183Z",
-   "per": 0.044,
-   "last": "2026-12-01",
+   "u": "2026-12-24T23:48:27.284Z",
+   "per": 0.042,
+   "last": "2026-12-22",
    "hist": [
-    {
-     "d": "2026-05-01",
-     "a": 0.044
-    },
     {
      "d": "2026-06-01",
      "a": 0.045
@@ -48346,40 +48342,44 @@
     {
      "d": "2026-12-01",
      "a": 0.044
+    },
+    {
+     "d": "2026-12-22",
+     "a": 0.042
     }
    ],
-   "g3": 0.0833,
-   "g5": 0.1113
+   "g3": 0.1141,
+   "g5": 0.1302
   },
   "CARG": {
    "n": "CarGurus",
    "type": "EQUITY_STANDARD",
-   "p": 32.1,
+   "p": 33.19,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:25.528Z",
+   "u": "2026-12-24T23:48:27.658Z",
    "s": "Q3"
   },
   "CHEF": {
    "n": "Chefs' Warehouse",
    "type": "EQUITY_STANDARD",
-   "p": 118,
+   "p": 118.49,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:25.880Z",
+   "u": "2026-12-24T23:48:28.011Z",
    "s": "Q3"
   },
   "CMBS": {
    "n": "iShares CMBS ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 47.44,
+   "p": 47.6,
    "d": 1.792,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:26.242Z",
+   "u": "2026-12-24T23:48:28.381Z",
    "per": 0.161,
    "last": "2026-12-18",
    "hist": [
@@ -48422,19 +48422,15 @@
   "EBND": {
    "n": "SPDR Bloomberg Emerging Markets Local Bond ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 20.11,
-   "d": 1.139,
+   "p": 20.15,
+   "d": 1.244,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:26.595Z",
-   "per": 0.103,
-   "last": "2026-12-01",
+   "u": "2026-12-24T23:48:28.751Z",
+   "per": 0.105,
+   "last": "2026-12-22",
    "hist": [
-    {
-     "d": "2026-05-01",
-     "a": 0.102
-    },
     {
      "d": "2026-06-01",
      "a": 0.104
@@ -48462,32 +48458,36 @@
     {
      "d": "2026-12-01",
      "a": 0.103
+    },
+    {
+     "d": "2026-12-22",
+     "a": 0.105
     }
    ],
-   "g3": 0.0059,
-   "g5": 0.0398
+   "g3": 0.0359,
+   "g5": 0.0583
   },
   "FIVN": {
    "n": "Five9",
    "type": "EQUITY_STANDARD",
-   "p": 26.45,
+   "p": 27.49,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:26.935Z",
+   "u": "2026-12-24T23:48:29.150Z",
    "s": "Q3"
   },
   "FLRN": {
    "n": "SPDR Bloomberg Investment Grade Floating Rate ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 30.76,
-   "d": 1.184,
+   "p": 30.67,
+   "d": 1.19,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:27.290Z",
-   "per": 0.112,
-   "last": "2026-12-01",
+   "u": "2026-12-24T23:48:29.528Z",
+   "per": 0.118,
+   "last": "2026-12-22",
    "hist": [
     {
      "d": "2026-05-01",
@@ -48518,22 +48518,22 @@
      "a": 0.115
     },
     {
-     "d": "2026-12-01",
-     "a": 0.112
+     "d": "2026-12-22",
+     "a": 0.118
     }
    ],
-   "g3": -0.1199,
-   "g5": 0.578
+   "g3": -0.1184,
+   "g5": 0.5796
   },
   "HYDB": {
    "n": "iShares High Yield Bond Factor ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 43.47,
+   "p": 43.72,
    "d": 3.223,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:27.637Z",
+   "u": "2026-12-24T23:48:29.890Z",
    "per": 0.287,
    "last": "2026-12-18",
    "hist": [
@@ -48576,19 +48576,15 @@
   "HYGH": {
    "n": "iShares Interest Rate Hedged High Yield Bond ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 84.05,
-   "d": 5.492,
+   "p": 84.13,
+   "d": 5.451,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:27.986Z",
-   "per": 0.449,
-   "last": "2026-12-02",
+   "u": "2026-12-24T23:48:30.254Z",
+   "per": 0.434,
+   "last": "2026-12-23",
    "hist": [
-    {
-     "d": "2026-05-04",
-     "a": 0.488
-    },
     {
      "d": "2026-06-02",
      "a": 0.455
@@ -48616,20 +48612,24 @@
     {
      "d": "2026-12-02",
      "a": 0.449
+    },
+    {
+     "d": "2026-12-23",
+     "a": 0.434
     }
    ],
-   "g3": -0.0922,
-   "g5": 0.11
+   "g3": -0.1017,
+   "g5": 0.1064
   },
   "LTPZ": {
    "n": "PIMCO 15+ Year U.S. TIPS Index ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 45.56,
+   "p": 45.18,
    "d": 3.4,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:28.339Z",
+   "u": "2026-12-24T23:48:30.638Z",
    "per": 0.43,
    "last": "2026-12-01",
    "hist": [
@@ -48672,22 +48672,22 @@
   "LYFT": {
    "n": "Lyft",
    "type": "EQUITY_STANDARD",
-   "p": 14.92,
+   "p": 16.22,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:28.686Z",
+   "u": "2026-12-24T23:48:30.997Z",
    "s": "Q3"
   },
   "MKSI": {
    "n": "MKS Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 213.27,
+   "p": 189.89,
    "d": 1,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:29.045Z",
+   "u": "2026-12-24T23:48:31.381Z",
    "per": 0.25,
    "last": "2026-11-25",
    "hist": [
@@ -48730,12 +48730,12 @@
   "MTCH": {
    "n": "Match Group",
    "type": "EQUITY_STANDARD",
-   "p": 42.43,
+   "p": 43.28,
    "d": 0.79,
    "q": true,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:29.399Z",
+   "u": "2026-12-24T23:48:31.792Z",
    "per": 0.2,
    "last": "2026-10-05",
    "hist": [
@@ -48776,32 +48776,32 @@
   "PCOR": {
    "n": "Procore Technologies",
    "type": "EQUITY_STANDARD",
-   "p": 74.85,
+   "p": 74.92,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:29.746Z",
+   "u": "2026-12-24T23:48:32.181Z",
    "s": "Q3"
   },
   "PFGC": {
    "n": "Performance Food Group",
    "type": "EQUITY_STANDARD",
-   "p": 111.59,
+   "p": 111.33,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:30.085Z",
+   "u": "2026-12-24T23:48:32.533Z",
    "s": "Q3"
   },
   "PVH": {
    "n": "PVH Corp.",
    "type": "EQUITY_STANDARD",
-   "p": 93.35,
+   "p": 88.75,
    "d": 0.152,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:30.456Z",
+   "u": "2026-12-24T23:48:32.927Z",
    "per": 0.038,
    "last": "2026-11-25",
    "hist": [
@@ -48844,22 +48844,22 @@
   "SANM": {
    "n": "Sanmina",
    "type": "EQUITY_STANDARD",
-   "p": 183.92,
+   "p": 175.01,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:30.797Z",
+   "u": "2026-12-24T23:48:33.299Z",
    "s": "Q3"
   },
   "SCMB": {
    "n": "Schwab Municipal Bond ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 24.39,
+   "p": 24.35,
    "d": 0.908,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:31.149Z",
+   "u": "2026-12-24T23:48:33.697Z",
    "per": 0.071,
    "last": "2026-12-18",
    "hist": [
@@ -48906,7 +48906,7 @@
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:31.498Z",
+   "u": "2026-12-24T23:48:34.062Z",
    "per": 0.176,
    "last": "2026-12-01",
    "hist": [
@@ -48949,12 +48949,12 @@
   "TOL": {
    "n": "Toll Brothers",
    "type": "EQUITY_STANDARD",
-   "p": 129.92,
+   "p": 131.23,
    "d": 1.03,
    "q": true,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:31.845Z",
+   "u": "2026-12-24T23:48:34.438Z",
    "per": 0.26,
    "last": "2026-10-09",
    "hist": [
@@ -48997,32 +48997,32 @@
   "TREX": {
    "n": "Trex Company",
    "type": "EQUITY_STANDARD",
-   "p": 48.94,
+   "p": 51,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:42.233Z",
+   "u": "2026-12-24T23:48:45.513Z",
    "s": "Q3"
   },
   "TRIP": {
    "n": "Tripadvisor",
    "type": "EQUITY_STANDARD",
-   "p": 7.65,
+   "p": 7.39,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:42.575Z",
+   "u": "2026-12-24T23:48:45.868Z",
    "s": "Q3"
   },
   "TSM": {
    "n": "Taiwan Semiconductor Manufacturing",
    "type": "EQUITY_STANDARD",
-   "p": 355.06,
+   "p": 348.11,
    "d": 4.078,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:58.862Z",
+   "u": "2026-12-24T23:49:03.154Z",
    "per": 1.06,
    "last": "2026-12-10",
    "hist": [
@@ -49065,22 +49065,22 @@
   "TTD": {
    "n": "Trade Desk",
    "type": "EQUITY_STANDARD",
-   "p": 15.5,
+   "p": 15.33,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:59.204Z",
+   "u": "2026-12-24T23:49:03.511Z",
    "s": "Q3"
   },
   "TUR": {
    "n": "iShares MSCI Turkey",
    "type": "ETF_PASS_THROUGH",
-   "p": 27.88,
+   "p": 27.84,
    "d": 2.111,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:59.555Z",
+   "u": "2026-12-24T23:49:03.917Z",
    "per": 1.632,
    "last": "2026-12-15",
    "hist": [
@@ -49123,42 +49123,42 @@
   "TWLO": {
    "n": "Twilio",
    "type": "EQUITY_STANDARD",
-   "p": 168.91,
+   "p": 176.22,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:59.905Z",
+   "u": "2026-12-24T23:49:04.274Z",
    "s": "Q3"
   },
   "U": {
    "n": "Unity Software",
    "type": "EQUITY_STANDARD",
-   "p": 49.94,
+   "p": 53.49,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:00.248Z",
+   "u": "2026-12-24T23:49:04.632Z",
    "s": "Q3"
   },
   "UAA": {
    "n": "Under Armour",
    "type": "EQUITY_STANDARD",
-   "p": 4.02,
+   "p": 4.27,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:00.592Z",
+   "u": "2026-12-24T23:49:04.990Z",
    "s": "Q3"
   },
   "UFO": {
    "n": "Procure Space",
    "type": "ETF_PASS_THROUGH",
-   "p": 41.1,
+   "p": 41.59,
    "d": 0.152,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:00.951Z",
+   "u": "2026-12-24T23:49:05.361Z",
    "per": 0.004,
    "last": "2026-09-29",
    "hist": [
@@ -49201,19 +49201,15 @@
   "ULTY": {
    "n": "YieldMax Ultra Option Income Strategy",
    "type": "ETF_PASS_THROUGH",
-   "p": 19.04,
-   "d": 18.926,
+   "p": 18.92,
+   "d": 18.579,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:01.300Z",
+   "u": "2026-12-24T23:49:05.724Z",
    "per": 0.224,
-   "last": "2026-12-09",
+   "last": "2026-12-23",
    "hist": [
-    {
-     "d": "2026-10-28",
-     "a": 0.265
-    },
     {
      "d": "2026-11-04",
      "a": 0.247
@@ -49241,35 +49237,35 @@
     {
      "d": "2026-12-09",
      "a": 0.224
+    },
+    {
+     "d": "2026-12-23",
+     "a": 0.224
     }
    ]
   },
   "UNG": {
    "n": "United States Natural Gas Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 10.17,
+   "p": 10.13,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:01.640Z",
+   "u": "2026-12-24T23:49:06.080Z",
    "s": "Q3"
   },
   "UPRO": {
    "n": "ProShares UltraPro S&P500",
    "type": "ETF_PASS_THROUGH",
-   "p": 121.17,
-   "d": 1.131,
+   "p": 126.82,
+   "d": 1.275,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:01.993Z",
-   "per": 0.27,
-   "last": "2026-09-23",
+   "u": "2026-12-24T23:49:06.441Z",
+   "per": 0.484,
+   "last": "2026-12-23",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.255
-    },
     {
      "d": "2025-03-26",
      "a": 0.188
@@ -49297,30 +49293,34 @@
     {
      "d": "2026-09-23",
      "a": 0.27
+    },
+    {
+     "d": "2026-12-23",
+     "a": 0.484
     }
    ],
-   "g3": 0.2802,
-   "g5": 1.0954
+   "g3": 0.468,
+   "g5": 0.9519
   },
   "UPST": {
    "n": "Upstart",
    "type": "EQUITY_STANDARD",
-   "p": 17.97,
+   "p": 18.38,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:02.337Z",
+   "u": "2026-12-24T23:49:06.798Z",
    "s": "Q3"
   },
   "URA": {
    "n": "Global X Uranium",
    "type": "ETF_PASS_THROUGH",
-   "p": 30.29,
+   "p": 30.71,
    "d": 2.084,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:02.689Z",
+   "u": "2026-12-24T23:49:07.193Z",
    "per": 2.084,
    "last": "2025-12-30",
    "hist": [
@@ -49363,22 +49363,22 @@
   "URBN": {
    "n": "Urban Outfitters",
    "type": "EQUITY_STANDARD",
-   "p": 69.75,
+   "p": 67.35,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:03.031Z",
+   "u": "2026-12-24T23:49:07.554Z",
    "s": "Q3"
   },
   "URNM": {
    "n": "Sprott Uranium Miners",
    "type": "ETF_PASS_THROUGH",
-   "p": 38.39,
+   "p": 38.15,
    "d": 1.743,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:03.382Z",
+   "u": "2026-12-24T23:49:07.920Z",
    "per": 1.743,
    "last": "2025-12-18",
    "hist": [
@@ -49410,22 +49410,22 @@
   "USFD": {
    "n": "US Foods",
    "type": "EQUITY_STANDARD",
-   "p": 110.25,
+   "p": 110.09,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:03.721Z",
+   "u": "2026-12-24T23:49:08.307Z",
    "s": "Q3"
   },
   "USFR": {
    "n": "WisdomTree Floating Rate Treasury",
    "type": "ETF_PASS_THROUGH",
-   "p": 50.48,
+   "p": 50.5,
    "d": 1.88,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:04.070Z",
+   "u": "2026-12-24T23:49:08.672Z",
    "per": 0.164,
    "last": "2026-11-24",
    "hist": [
@@ -49462,18 +49462,18 @@
      "a": 0.164
     }
    ],
-   "g3": -0.0643,
+   "g3": -0.0714,
    "g5": 2.1565
   },
   "USHY": {
    "n": "iShares Broad USD High Yield Corporate Bond",
    "type": "ETF_PASS_THROUGH",
-   "p": 35.01,
+   "p": 35.21,
    "d": 2.547,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:04.436Z",
+   "u": "2026-12-24T23:49:09.050Z",
    "per": 0.231,
    "last": "2026-12-18",
    "hist": [
@@ -49516,12 +49516,12 @@
   "USMV": {
    "n": "iShares MSCI USA Min Vol Factor",
    "type": "ETF_PASS_THROUGH",
-   "p": 101.37,
+   "p": 103.22,
    "d": 1.422,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:04.783Z",
+   "u": "2026-12-24T23:49:09.433Z",
    "per": 0.402,
    "last": "2026-12-15",
    "hist": [
@@ -49564,22 +49564,22 @@
   "USO": {
    "n": "United States Oil Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 136.62,
+   "p": 136.02,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:05.125Z",
+   "u": "2026-12-24T23:49:09.821Z",
    "s": "Q3"
   },
   "USRT": {
    "n": "iShares Core US REIT",
    "type": "ETF_PASS_THROUGH",
-   "p": 64.34,
+   "p": 66.3,
    "d": 1.792,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:05.480Z",
+   "u": "2026-12-24T23:49:10.209Z",
    "per": 0.733,
    "last": "2026-12-15",
    "hist": [
@@ -49622,12 +49622,12 @@
   "USSG": {
    "n": "Xtrackers MSCI USA ESG Leaders Equity",
    "type": "ETF_PASS_THROUGH",
-   "p": 65.2,
+   "p": 66.17,
    "d": 0.799,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:05.834Z",
+   "u": "2026-12-24T23:49:10.591Z",
    "per": 0.315,
    "last": "2026-12-18",
    "hist": [
@@ -49675,7 +49675,7 @@
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:06.177Z",
+   "u": "2026-12-24T23:49:10.947Z",
    "per": 0.063,
    "last": "2026-09-21",
    "hist": [
@@ -49688,32 +49688,32 @@
   "ALGM": {
    "n": "Allegro MicroSystems",
    "type": "EQUITY_STANDARD",
-   "p": 34.3,
+   "p": 32.95,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:30.466Z",
+   "u": "2026-12-24T23:49:36.510Z",
    "s": "Q3"
   },
   "AMBA": {
    "n": "Ambarella",
    "type": "EQUITY_STANDARD",
-   "p": 34.71,
+   "p": 33.03,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:30.808Z",
+   "u": "2026-12-24T23:49:36.864Z",
    "s": "Q3"
   },
   "AMKR": {
    "n": "Amkor Technology",
    "type": "EQUITY_STANDARD",
-   "p": 33.15,
+   "p": 30.58,
    "d": 0.336,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:31.160Z",
+   "u": "2026-12-24T23:49:37.243Z",
    "per": 0.084,
    "last": "2026-12-09",
    "hist": [
@@ -49756,12 +49756,12 @@
   "BATT": {
    "n": "Amplify Lithium & Battery Technology ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 11.47,
+   "p": 11.61,
    "d": 0.256,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:31.513Z",
+   "u": "2026-12-24T23:49:37.614Z",
    "per": 0.256,
    "last": "2025-12-30",
    "hist": [
@@ -49804,62 +49804,62 @@
   "CALX": {
    "n": "Calix",
    "type": "EQUITY_STANDARD",
-   "p": 33.39,
+   "p": 37.78,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:31.856Z",
+   "u": "2026-12-24T23:49:37.968Z",
    "s": "Q3"
   },
   "CAMT": {
    "n": "Camtek",
    "type": "EQUITY_STANDARD",
-   "p": 92.51,
+   "p": 81.35,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:32.203Z",
+   "u": "2026-12-24T23:49:38.339Z",
    "s": "Q3"
   },
   "DIOD": {
    "n": "Diodes Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 85.18,
+   "p": 80.46,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:32.558Z",
+   "u": "2026-12-24T23:49:38.695Z",
    "s": "Q3"
   },
   "EXTR": {
    "n": "Extreme Networks",
    "type": "EQUITY_STANDARD",
-   "p": 33.48,
+   "p": 32.99,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:32.909Z",
+   "u": "2026-12-24T23:49:39.084Z",
    "s": "Q3"
   },
   "FORM": {
    "n": "FormFactor",
    "type": "EQUITY_STANDARD",
-   "p": 84.2,
+   "p": 73.4,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:33.251Z",
+   "u": "2026-12-24T23:49:39.439Z",
    "s": "Q3"
   },
   "FTHI": {
    "n": "First Trust BuyWrite Income ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 22.02,
+   "p": 22.24,
    "d": 2.112,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:33.600Z",
+   "u": "2026-12-24T23:49:39.806Z",
    "per": 0.176,
    "last": "2026-12-11",
    "hist": [
@@ -49896,28 +49896,28 @@
      "a": 0.176
     }
    ],
-   "g3": 0.0547,
+   "g3": 0.0518,
    "g5": 0.1708
   },
   "GLTR": {
    "n": "abrdn Physical Precious Metals Basket Shares ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 151.7,
+   "p": 15.13,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:33.940Z",
+   "u": "2026-12-24T23:49:40.164Z",
    "s": "Q3"
   },
   "HYS": {
    "n": "PIMCO 0-5 Year High Yield Corporate Bond Index ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 88.75,
+   "p": 89.23,
    "d": 6.64,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:34.291Z",
+   "u": "2026-12-24T23:49:40.528Z",
    "per": 0.49,
    "last": "2026-12-01",
    "hist": [
@@ -49960,22 +49960,59 @@
   "IGPT": {
    "n": "Invesco AI and Next Gen Software ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 78.68,
-   "d": 0,
+   "p": 77.14,
+   "d": 0.573,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:34.642Z",
-   "s": "Q3"
+   "u": "2026-12-24T23:49:40.893Z",
+   "s": "A",
+   "per": 0.573,
+   "last": "2026-12-21",
+   "hist": [
+    {
+     "d": "2020-03-23",
+     "a": 0.0187
+    },
+    {
+     "d": "2021-09-20",
+     "a": 0.0573
+    },
+    {
+     "d": "2021-12-20",
+     "a": 2.5853
+    },
+    {
+     "d": "2022-09-19",
+     "a": 0.2597
+    },
+    {
+     "d": "2022-12-19",
+     "a": 0.168
+    },
+    {
+     "d": "2025-06-23",
+     "a": 0.017
+    },
+    {
+     "d": "2025-09-22",
+     "a": 0.01
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.573
+    }
+   ],
+   "g5": -0.2634
   },
   "IPAY": {
    "n": "Amplify Digital Payments ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 46.64,
+   "p": 48.07,
    "d": 0.411,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:34.999Z",
+   "u": "2026-12-24T23:49:41.253Z",
    "per": 0.411,
    "last": "2025-12-30",
    "hist": [
@@ -50016,52 +50053,52 @@
   "IPGP": {
    "n": "IPG Photonics",
    "type": "EQUITY_STANDARD",
-   "p": 69,
+   "p": 65.4,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:35.340Z",
+   "u": "2026-12-24T23:49:41.606Z",
    "s": "Q3"
   },
   "MTSI": {
    "n": "MACOM Technology Solutions",
    "type": "EQUITY_STANDARD",
-   "p": 271.81,
+   "p": 245.41,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:35.682Z",
+   "u": "2026-12-24T23:49:41.959Z",
    "s": "Q3"
   },
   "NTNX": {
    "n": "Nutanix",
    "type": "EQUITY_STANDARD",
-   "p": 49.82,
+   "p": 50.28,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:36.023Z",
+   "u": "2026-12-24T23:49:42.314Z",
    "s": "Q3"
   },
   "OSIS": {
    "n": "OSI Systems",
    "type": "EQUITY_STANDARD",
-   "p": 193.99,
+   "p": 185.26,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:36.363Z",
+   "u": "2026-12-24T23:49:42.666Z",
    "s": "Q3"
   },
   "PFXF": {
    "n": "VanEck Preferred Securities ex Financials ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 16.1,
+   "p": 16.45,
    "d": 1.076,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:36.716Z",
+   "u": "2026-12-24T23:49:43.067Z",
    "per": 0.09,
    "last": "2026-12-01",
    "hist": [
@@ -50104,29 +50141,25 @@
   "PLXS": {
    "n": "Plexus",
    "type": "EQUITY_STANDARD",
-   "p": 198.6,
+   "p": 192.41,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:37.057Z",
+   "u": "2026-12-24T23:49:43.572Z",
    "s": "Q3"
   },
   "PSK": {
    "n": "SPDR ICE Preferred Securities ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 27.33,
-   "d": 1.9,
+   "p": 27.15,
+   "d": 2.06,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:42.433Z",
+   "u": "2026-12-24T23:49:49.205Z",
    "per": 0.16,
-   "last": "2026-12-01",
+   "last": "2026-12-22",
    "hist": [
-    {
-     "d": "2026-05-01",
-     "a": 0.18
-    },
     {
      "d": "2026-06-01",
      "a": 0.18
@@ -50154,10 +50187,14 @@
     {
      "d": "2026-12-01",
      "a": 0.16
+    },
+    {
+     "d": "2026-12-22",
+     "a": 0.16
     }
    ],
-   "g3": -0.0416,
-   "g5": -0.0253
+   "g3": -0.0154,
+   "g5": -0.0094
   },
   "RINF": {
    "n": "ProShares Inflation Expectations ETF",
@@ -65523,12 +65560,12 @@
   "AAON": {
    "n": "AAON",
    "type": "EQUITY_STANDARD",
-   "p": 88.73,
+   "p": 87.3,
    "d": 0.4,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:32.213Z",
+   "u": "2026-12-24T23:48:34.814Z",
    "per": 0.1,
    "last": "2026-11-25",
    "hist": [
@@ -65571,12 +65608,12 @@
   "AER": {
    "n": "AerCap Holdings",
    "type": "ADR_VARIABLE",
-   "p": 170.18,
+   "p": 176.88,
    "d": 1.6,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:32.558Z",
+   "u": "2026-12-24T23:48:35.170Z",
    "per": 0.4,
    "last": "2026-11-10",
    "hist": [
@@ -65617,12 +65654,12 @@
   "AGCO": {
    "n": "AGCO",
    "type": "EQUITY_STANDARD",
-   "p": 95.46,
+   "p": 100.16,
    "d": 1.19,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:32.922Z",
+   "u": "2026-12-24T23:48:35.598Z",
    "per": 0.3,
    "last": "2026-11-16",
    "hist": [
@@ -65665,12 +65702,12 @@
   "BOAT": {
    "n": "SonicShares Global Shipping ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 48.44,
+   "p": 50.79,
    "d": 3.042,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:33.272Z",
+   "u": "2026-12-24T23:48:35.984Z",
    "per": 0.757,
    "last": "2026-09-28",
    "hist": [
@@ -65713,19 +65750,15 @@
   "CGW": {
    "n": "Invesco S&P Global Water Index ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 63.6,
-   "d": 0.996,
+   "p": 61.21,
+   "d": 4.013,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:33.631Z",
-   "per": 0.996,
-   "last": "2025-12-22",
+   "u": "2026-12-24T23:48:36.355Z",
+   "per": 4.013,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2018-12-24",
-     "a": 0.667
-    },
     {
      "d": "2019-12-23",
      "a": 0.607
@@ -65753,20 +65786,24 @@
     {
      "d": "2025-12-22",
      "a": 0.996
+    },
+    {
+     "d": "2026-12-21",
+     "a": 4.013
     }
    ],
-   "g3": 0.0661,
-   "g5": 0.0066
+   "g3": 0.6964,
+   "g5": 0.3301
   },
   "CSL": {
    "n": "Carlisle Companies",
    "type": "EQUITY_STANDARD",
-   "p": 400.72,
+   "p": 399.68,
    "d": 4.7,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:34.007Z",
+   "u": "2026-12-24T23:48:36.737Z",
    "per": 1.25,
    "last": "2026-11-18",
    "hist": [
@@ -65809,12 +65846,12 @@
   "DBP": {
    "n": "Invesco DB Precious Metals Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 79.43,
+   "p": 76.29,
    "d": 2.504,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:34.364Z",
+   "u": "2026-12-24T23:48:37.103Z",
    "per": 2.504,
    "last": "2025-12-22",
    "hist": [
@@ -65851,27 +65888,28 @@
      "a": 2.504
     }
    ],
-   "g3": 0.0388
+   "g3": 0.0388,
+   "est": true
   },
   "DY": {
    "n": "Dycom Industries",
    "type": "EQUITY_STANDARD",
-   "p": 183.24,
+   "p": 179.63,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:34.705Z",
+   "u": "2026-12-24T23:48:37.457Z",
    "s": "Q3"
   },
   "FIW": {
    "n": "First Trust Water ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 114.09,
+   "p": 114.95,
    "d": 0.786,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:35.057Z",
+   "u": "2026-12-24T23:48:37.828Z",
    "per": 0.219,
    "last": "2026-12-11",
    "hist": [
@@ -65908,18 +65946,18 @@
      "a": 0.219
     }
    ],
-   "g3": 0.093,
-   "g5": 0.1658
+   "g3": 0.0676,
+   "g5": 0.173
   },
   "FMF": {
    "n": "First Trust Managed Futures Strategy Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 47.78,
+   "p": 47.56,
    "d": 5.06,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:35.407Z",
+   "u": "2026-12-24T23:48:38.195Z",
    "per": 4.411,
    "last": "2026-12-11",
    "hist": [
@@ -65957,17 +65995,17 @@
     }
    ],
    "g3": 0.5256,
-   "g5": 2.7309
+   "g5": 0.2765
   },
   "FTAI": {
    "n": "FTAI Aviation",
    "type": "EQUITY_STANDARD",
-   "p": 190.84,
+   "p": 200.11,
    "d": 1.85,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:35.757Z",
+   "u": "2026-12-24T23:48:38.565Z",
    "per": 0.5,
    "last": "2026-11-10",
    "hist": [
@@ -66010,12 +66048,12 @@
   "GATX": {
    "n": "GATX",
    "type": "EQUITY_STANDARD",
-   "p": 175.54,
+   "p": 181.08,
    "d": 0.66,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:36.141Z",
+   "u": "2026-12-24T23:48:38.956Z",
    "per": 0.66,
    "last": "2026-12-15",
    "hist": [
@@ -66058,12 +66096,12 @@
   "GBX": {
    "n": "Greenbrier Companies",
    "type": "EQUITY_STANDARD",
-   "p": 32.02,
+   "p": 33.16,
    "d": 1.34,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:36.510Z",
+   "u": "2026-12-24T23:48:39.342Z",
    "per": 0.34,
    "last": "2026-11-10",
    "hist": [
@@ -66106,11 +66144,11 @@
   "IESC": {
    "n": "IES Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 184,
+   "p": 178.02,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:36.854Z",
+   "u": "2026-12-24T23:48:39.695Z",
    "s": "Q3"
   },
   "IRDM": {
@@ -66121,7 +66159,7 @@
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:37.199Z",
+   "u": "2026-12-24T23:48:40.111Z",
    "per": 0.15,
    "last": "2026-09-15",
    "hist": [
@@ -66163,12 +66201,12 @@
   "LPX": {
    "n": "Louisiana-Pacific",
    "type": "EQUITY_STANDARD",
-   "p": 68.77,
+   "p": 69,
    "d": 1.2,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:37.564Z",
+   "u": "2026-12-24T23:48:40.535Z",
    "per": 0.3,
    "last": "2026-11-20",
    "hist": [
@@ -66211,22 +66249,22 @@
   "MTZ": {
    "n": "MasTec",
    "type": "EQUITY_STANDARD",
-   "p": 185.43,
+   "p": 190.04,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:37.904Z",
+   "u": "2026-12-24T23:48:40.894Z",
    "s": "Q3"
   },
   "OSK": {
    "n": "Oshkosh",
    "type": "EQUITY_STANDARD",
-   "p": 133.51,
+   "p": 140.71,
    "d": 2.28,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:38.269Z",
+   "u": "2026-12-24T23:48:41.273Z",
    "per": 0.57,
    "last": "2026-11-16",
    "hist": [
@@ -66269,19 +66307,15 @@
   "PHO": {
    "n": "Invesco Water Resources ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 75.2,
-   "d": 0.372,
+   "p": 75.96,
+   "d": 0.371,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:38.640Z",
-   "per": 0.061,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:41.643Z",
+   "per": 0.082,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.092
-    },
     {
      "d": "2025-03-24",
      "a": 0.098
@@ -66309,27 +66343,27 @@
     {
      "d": "2026-09-21",
      "a": 0.061
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.082
     }
    ],
-   "g3": 0.011,
-   "g5": 0.2518
+   "g3": 0.0101,
+   "g5": 0.2512
   },
   "PIO": {
    "n": "Invesco Global Water ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 45.12,
-   "d": 0.39,
+   "p": 45.61,
+   "d": 0.388,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:38.993Z",
-   "per": 0.306,
-   "last": "2026-06-22",
+   "u": "2026-12-24T23:48:42.018Z",
+   "per": 0.037,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-09-23",
-     "a": 0.028
-    },
     {
      "d": "2024-12-23",
      "a": 0.05
@@ -66357,27 +66391,27 @@
     {
      "d": "2026-06-22",
      "a": 0.306
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.037
     }
    ],
-   "g3": 0.0541,
-   "g5": -0.0548
+   "g3": 0.0523,
+   "g5": -0.0558
   },
   "RSPN": {
    "n": "Invesco S&P 500 Equal Weight Industrials ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 60.44,
-   "d": 0.539,
+   "p": 61.61,
+   "d": 0.595,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:39.356Z",
-   "per": 0.183,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:42.467Z",
+   "per": 0.146,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.159
-    },
     {
      "d": "2025-03-24",
      "a": 0.111
@@ -66405,35 +66439,27 @@
     {
      "d": "2026-09-21",
      "a": 0.183
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.146
     }
    ],
-   "g3": 0.0578,
-   "g5": 0.2079
+   "g3": 0.0932,
+   "g5": 0.232
   },
   "SATS": {
    "n": "EchoStar",
    "type": "EQUITY_STANDARD",
-   "p": 75.1,
-   "d": 2.584,
+   "p": 82.07,
+   "d": 2.755,
    "q": true,
    "s": "M",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:39.700Z",
+   "u": "2026-12-24T23:48:42.822Z",
    "per": 0.057,
-   "last": "2026-12-18",
+   "last": "2026-12-23",
    "hist": [
-    {
-     "d": "2026-12-09",
-     "a": 0.057
-    },
-    {
-     "d": "2026-12-10",
-     "a": 0.057
-    },
-    {
-     "d": "2026-12-11",
-     "a": 0.057
-    },
     {
      "d": "2026-12-14",
      "a": 0.057
@@ -66453,18 +66479,30 @@
     {
      "d": "2026-12-18",
      "a": 0.057
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.057
+    },
+    {
+     "d": "2026-12-22",
+     "a": 0.057
+    },
+    {
+     "d": "2026-12-23",
+     "a": 0.057
     }
    ]
   },
   "SSD": {
    "n": "Simpson Manufacturing",
    "type": "EQUITY_STANDARD",
-   "p": 181.88,
+   "p": 182.37,
    "d": 1.18,
    "q": true,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:40.057Z",
+   "u": "2026-12-24T23:48:43.198Z",
    "per": 0.3,
    "last": "2026-10-01",
    "hist": [
@@ -66507,19 +66545,15 @@
   "TOLZ": {
    "n": "ProShares DJ Brookfield Global Infrastructure ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 58.89,
-   "d": 1.808,
+   "p": 60.02,
+   "d": 1.874,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:40.405Z",
-   "per": 0.428,
-   "last": "2026-09-23",
+   "u": "2026-12-24T23:48:43.599Z",
+   "per": 0.433,
+   "last": "2026-12-23",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.354
-    },
     {
      "d": "2025-03-26",
      "a": 0.234
@@ -66547,20 +66581,24 @@
     {
      "d": "2026-09-23",
      "a": 0.428
+    },
+    {
+     "d": "2026-12-23",
+     "a": 0.433
     }
    ],
-   "g3": -0.0085,
-   "g5": 0.0342
+   "g3": 0.0711,
+   "g5": 0.0364
   },
   "TRN": {
    "n": "Trinity Industries",
    "type": "EQUITY_STANDARD",
-   "p": 27.39,
+   "p": 28.09,
    "d": 0.31,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:40.787Z",
+   "u": "2026-12-24T23:48:43.990Z",
    "per": 0.31,
    "last": "2026-10-15",
    "hist": [
@@ -66601,12 +66639,12 @@
   "UFPI": {
    "n": "UFP Industries",
    "type": "EQUITY_STANDARD",
-   "p": 71.07,
+   "p": 71.84,
    "d": 1.44,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:41.161Z",
+   "u": "2026-12-24T23:48:44.431Z",
    "per": 0.36,
    "last": "2026-12-01",
    "hist": [
@@ -66649,22 +66687,22 @@
   "VSAT": {
    "n": "Viasat",
    "type": "EQUITY_STANDARD",
-   "p": 64.24,
+   "p": 60.96,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:41.502Z",
+   "u": "2026-12-24T23:48:44.788Z",
    "s": "Q3"
   },
   "WMS": {
    "n": "Advanced Drainage Systems",
    "type": "EQUITY_STANDARD",
-   "p": 114.81,
+   "p": 114.68,
    "d": 0.78,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:41.852Z",
+   "u": "2026-12-24T23:48:45.159Z",
    "per": 0.2,
    "last": "2026-12-01",
    "hist": [
@@ -70237,12 +70275,12 @@
   "AFG": {
    "n": "American Financial Group",
    "type": "EQUITY_STANDARD",
-   "p": 144.05,
+   "p": 146.98,
    "d": 3.5,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:01.766Z",
+   "u": "2026-12-24T23:48:11.405Z",
    "per": 3.5,
    "last": "2026-11-16",
    "hist": [
@@ -70279,17 +70317,17 @@
      "a": 3.5
     }
    ],
-   "g5": -0.3307
+   "g5": -0.3405
   },
   "ALLY": {
    "n": "Ally Financial",
    "type": "EQUITY_STANDARD",
-   "p": 36.43,
+   "p": 38.25,
    "d": 1.25,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:02.110Z",
+   "u": "2026-12-24T23:48:11.778Z",
    "per": 0.35,
    "last": "2026-11-02",
    "hist": [
@@ -70332,12 +70370,12 @@
   "AXS": {
    "n": "Axis Capital Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 99.02,
+   "p": 102.08,
    "d": 1.32,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:02.473Z",
+   "u": "2026-12-24T23:48:12.157Z",
    "per": 0.44,
    "last": "2026-09-30",
    "hist": [
@@ -70380,12 +70418,12 @@
   "BOKF": {
    "n": "BOK Financial",
    "type": "EQUITY_STANDARD",
-   "p": 110.53,
+   "p": 113.42,
    "d": 2.67,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:02.838Z",
+   "u": "2026-12-24T23:48:12.552Z",
    "per": 0.78,
    "last": "2026-11-18",
    "hist": [
@@ -70428,12 +70466,12 @@
   "BPOP": {
    "n": "Popular",
    "type": "EQUITY_STANDARD",
-   "p": 129.96,
+   "p": 131.37,
    "d": 3.3,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:03.199Z",
+   "u": "2026-12-24T23:48:12.941Z",
    "per": 0.9,
    "last": "2026-11-13",
    "hist": [
@@ -70476,12 +70514,12 @@
   "CBSH": {
    "n": "Commerce Bancshares",
    "type": "EQUITY_STANDARD",
-   "p": 45.15,
+   "p": 45.22,
    "d": 1.087,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:03.577Z",
+   "u": "2026-12-24T23:48:13.349Z",
    "per": 0.262,
    "last": "2026-12-01",
    "hist": [
@@ -70524,12 +70562,12 @@
   "CFR": {
    "n": "Cullen/Frost Bankers",
    "type": "EQUITY_STANDARD",
-   "p": 129.9,
+   "p": 130.33,
    "d": 4.09,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:03.940Z",
+   "u": "2026-12-24T23:48:13.772Z",
    "per": 1.03,
    "last": "2026-11-30",
    "hist": [
@@ -70572,12 +70610,12 @@
   "COLB": {
    "n": "Columbia Banking System",
    "type": "EQUITY_STANDARD",
-   "p": 25.51,
+   "p": 25.84,
    "d": 1.49,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:04.309Z",
+   "u": "2026-12-24T23:48:14.158Z",
    "per": 0.38,
    "last": "2026-11-27",
    "hist": [
@@ -70620,12 +70658,12 @@
   "ESNT": {
    "n": "Essent Group",
    "type": "EQUITY_STANDARD",
-   "p": 62.11,
+   "p": 65.43,
    "d": 1.4,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:04.653Z",
+   "u": "2026-12-24T23:48:14.518Z",
    "per": 0.35,
    "last": "2026-12-01",
    "hist": [
@@ -70668,12 +70706,12 @@
   "EWBC": {
    "n": "East West Bancorp",
    "type": "EQUITY_STANDARD",
-   "p": 113.71,
+   "p": 114.85,
    "d": 3.2,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:05.051Z",
+   "u": "2026-12-24T23:48:14.907Z",
    "per": 0.8,
    "last": "2026-11-02",
    "hist": [
@@ -70716,12 +70754,12 @@
   "FNB": {
    "n": "F.N.B. Corporation",
    "type": "EQUITY_STANDARD",
-   "p": 15.03,
+   "p": 15.16,
    "d": 0.51,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:05.422Z",
+   "u": "2026-12-24T23:48:15.296Z",
    "per": 0.13,
    "last": "2026-12-01",
    "hist": [
@@ -70764,12 +70802,12 @@
   "ONB": {
    "n": "Old National Bancorp",
    "type": "EQUITY_STANDARD",
-   "p": 21.1,
+   "p": 21.38,
    "d": 0.145,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:05.788Z",
+   "u": "2026-12-24T23:48:15.677Z",
    "per": 0.145,
    "last": "2026-12-04",
    "hist": [
@@ -70812,12 +70850,12 @@
   "OZK": {
    "n": "Bank OZK",
    "type": "EQUITY_STANDARD",
-   "p": 43.08,
+   "p": 44.21,
    "d": 1.9,
    "q": true,
    "s": "Q1",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:06.161Z",
+   "u": "2026-12-24T23:48:16.058Z",
    "per": 0.49,
    "last": "2026-10-13",
    "hist": [
@@ -70860,12 +70898,12 @@
   "PFSI": {
    "n": "PennyMac Financial Services",
    "type": "EQUITY_STANDARD",
-   "p": 61.63,
+   "p": 64.01,
    "d": 1.2,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:06.507Z",
+   "u": "2026-12-24T23:48:16.423Z",
    "per": 0.3,
    "last": "2026-11-16",
    "hist": [
@@ -70908,12 +70946,12 @@
   "RDN": {
    "n": "Radian Group",
    "type": "EQUITY_STANDARD",
-   "p": 36.46,
+   "p": 37.38,
    "d": 1.02,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:06.878Z",
+   "u": "2026-12-24T23:48:16.813Z",
    "per": 0.255,
    "last": "2026-11-23",
    "hist": [
@@ -70956,12 +70994,12 @@
   "RLI": {
    "n": "RLI Corp",
    "type": "EQUITY_STANDARD",
-   "p": 60.85,
+   "p": 61.79,
    "d": 5.7,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:07.244Z",
+   "u": "2026-12-24T23:48:17.278Z",
    "per": 3.18,
    "last": "2026-11-30",
    "hist": [
@@ -71004,12 +71042,12 @@
   "RNR": {
    "n": "RenaissanceRe Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 319.24,
+   "p": 330.15,
    "d": 1.64,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:07.613Z",
+   "u": "2026-12-24T23:48:17.662Z",
    "per": 0.41,
    "last": "2026-12-15",
    "hist": [
@@ -71052,12 +71090,12 @@
   "SIGI": {
    "n": "Selective Insurance Group",
    "type": "EQUITY_STANDARD",
-   "p": 100.34,
+   "p": 102.83,
    "d": 1.77,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:07.977Z",
+   "u": "2026-12-24T23:48:18.044Z",
    "per": 0.48,
    "last": "2026-11-16",
    "hist": [
@@ -71100,12 +71138,12 @@
   "SLM": {
    "n": "SLM Corporation",
    "type": "EQUITY_STANDARD",
-   "p": 14.89,
+   "p": 15.52,
    "d": 0.52,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:08.339Z",
+   "u": "2026-12-24T23:48:18.472Z",
    "per": 0.13,
    "last": "2026-12-04",
    "hist": [
@@ -71148,12 +71186,12 @@
   "THG": {
    "n": "Hanover Insurance Group",
    "type": "EQUITY_STANDARD",
-   "p": 224.45,
+   "p": 226.87,
    "d": 3.9,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:08.706Z",
+   "u": "2026-12-24T23:48:18.855Z",
    "per": 1.05,
    "last": "2026-12-15",
    "hist": [
@@ -71196,12 +71234,12 @@
   "UBSI": {
    "n": "United Bankshares",
    "type": "EQUITY_STANDARD",
-   "p": 41.25,
+   "p": 41.68,
    "d": 1.52,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:09.072Z",
+   "u": "2026-12-24T23:48:19.242Z",
    "per": 0.38,
    "last": "2026-12-11",
    "hist": [
@@ -71244,12 +71282,12 @@
   "VLY": {
    "n": "Valley National Bancorp",
    "type": "EQUITY_STANDARD",
-   "p": 12.05,
+   "p": 12.35,
    "d": 0.44,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:09.462Z",
+   "u": "2026-12-24T23:48:19.628Z",
    "per": 0.11,
    "last": "2026-12-15",
    "hist": [
@@ -71292,12 +71330,12 @@
   "WAL": {
    "n": "Western Alliance Bancorporation",
    "type": "EQUITY_STANDARD",
-   "p": 62.37,
+   "p": 63.94,
    "d": 1.72,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:09.809Z",
+   "u": "2026-12-24T23:48:19.992Z",
    "per": 0.46,
    "last": "2026-11-12",
    "hist": [
@@ -71340,12 +71378,12 @@
   "WTFC": {
    "n": "Wintrust Financial",
    "type": "EQUITY_STANDARD",
-   "p": 130.85,
+   "p": 131.46,
    "d": 2.2,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:10.166Z",
+   "u": "2026-12-24T23:48:20.367Z",
    "per": 0.55,
    "last": "2026-11-05",
    "hist": [
@@ -71388,12 +71426,12 @@
   "ZION": {
    "n": "Zions Bancorporation",
    "type": "EQUITY_STANDARD",
-   "p": 55.6,
+   "p": 56.46,
    "d": 1.86,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:55:10.532Z",
+   "u": "2026-12-24T23:48:20.744Z",
    "per": 0.48,
    "last": "2026-11-12",
    "hist": [
@@ -75795,82 +75833,82 @@
   "AMC": {
    "n": "AMC Entertainment Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 3.67,
+   "p": 3.91,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:45.081Z",
+   "u": "2026-12-24T23:48:48.505Z",
    "s": "Q3"
   },
   "ARRY": {
    "n": "Array Technologies",
    "type": "EQUITY_STANDARD",
-   "p": 3.94,
+   "p": 3.86,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:45.423Z",
+   "u": "2026-12-24T23:48:48.874Z",
    "s": "Q3"
   },
   "BILI": {
    "n": "Bilibili",
    "type": "ADR_VARIABLE",
-   "p": 12.68,
+   "p": 13.39,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:45.787Z",
+   "u": "2026-12-24T23:48:49.247Z",
    "s": "Q3"
   },
   "BUZZ": {
    "n": "VanEck Social Sentiment ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 30.6,
+   "p": 30.71,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:46.130Z",
+   "u": "2026-12-24T23:48:49.604Z",
    "s": "Q3"
   },
   "CART": {
    "n": "Maplebear (Instacart)",
    "type": "EQUITY_STANDARD",
-   "p": 56.33,
+   "p": 56.5,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:46.473Z",
+   "u": "2026-12-24T23:48:49.958Z",
    "s": "Q3"
   },
   "CHPT": {
    "n": "ChargePoint Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 11.86,
+   "p": 12.75,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:46.818Z",
+   "u": "2026-12-24T23:48:50.351Z",
    "s": "Q3"
   },
   "CSIQ": {
    "n": "Canadian Solar",
    "type": "EQUITY_STANDARD",
-   "p": 4.5,
+   "p": 4.58,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:47.165Z",
+   "u": "2026-12-24T23:48:50.709Z",
    "s": "Q3"
   },
   "EDU": {
    "n": "New Oriental Education & Technology",
    "type": "ADR_VARIABLE",
-   "p": 45.2,
+   "p": 44.81,
    "d": 1.6,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:47.518Z",
+   "u": "2026-12-24T23:48:51.081Z",
    "per": 1,
    "last": "2026-11-18",
    "hist": [
@@ -75907,12 +75945,12 @@
   "EUSA": {
    "n": "iShares MSCI USA Equal Weighted ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 113.11,
+   "p": 114.91,
    "d": 1.726,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:47.868Z",
+   "u": "2026-12-24T23:48:51.446Z",
    "per": 0.672,
    "last": "2026-12-15",
    "hist": [
@@ -75955,32 +75993,32 @@
   "FLNC": {
    "n": "Fluence Energy",
    "type": "EQUITY_STANDARD",
-   "p": 6.56,
+   "p": 6.45,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:48.209Z",
+   "u": "2026-12-24T23:48:51.802Z",
    "s": "Q3"
   },
   "GOTU": {
    "n": "Gaotu Techedu",
    "type": "ADR_VARIABLE",
-   "p": 1.88,
+   "p": 1.9,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:48.551Z",
+   "u": "2026-12-24T23:48:52.158Z",
    "s": "Q3"
   },
   "HTHT": {
    "n": "H World Group",
    "type": "ADR_VARIABLE",
-   "p": 51.97,
+   "p": 53.48,
    "d": 2.17,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:48.899Z",
+   "u": "2026-12-24T23:48:52.525Z",
    "per": 0.87,
    "last": "2026-09-08",
    "hist": [
@@ -76022,12 +76060,12 @@
   "JKS": {
    "n": "JinkoSolar Holding",
    "type": "ADR_VARIABLE",
-   "p": 7.28,
+   "p": 7.22,
    "d": 1.5,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:49.244Z",
+   "u": "2026-12-24T23:48:52.919Z",
    "per": 1.5,
    "last": "2026-06-22",
    "hist": [
@@ -76053,12 +76091,12 @@
   "QFIN": {
    "n": "Qifu Technology",
    "type": "ADR_VARIABLE",
-   "p": 6.64,
+   "p": 7.21,
    "d": 1.24,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:49.597Z",
+   "u": "2026-12-24T23:48:53.283Z",
    "per": 0.46,
    "last": "2026-09-09",
    "hist": [
@@ -76101,12 +76139,12 @@
   "QQEW": {
    "n": "First Trust NASDAQ-100 Equal Weighted Index Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 152.29,
+   "p": 150.68,
    "d": 0.043,
    "q": true,
    "s": "S",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:49.950Z",
+   "u": "2026-12-24T23:48:53.648Z",
    "per": 0.023,
    "last": "2026-12-11",
    "hist": [
@@ -76143,18 +76181,18 @@
      "a": 0.023
     }
    ],
-   "g3": -0.5998,
-   "g5": -0.3075
+   "g3": -0.6255,
+   "g5": -0.313
   },
   "QQXT": {
    "n": "First Trust NASDAQ-100 Ex-Technology Sector Index Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 101.07,
+   "p": 102.83,
    "d": 0.9,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:50.308Z",
+   "u": "2026-12-24T23:48:54.018Z",
    "per": 0.319,
    "last": "2026-12-11",
    "hist": [
@@ -76191,25 +76229,21 @@
      "a": 0.319
     }
    ],
-   "g3": 0.0631,
-   "g5": 0.24
+   "g3": -0.024,
+   "g5": 0.2392
   },
   "RSPC": {
    "n": "Invesco S&P 500 Equal Weight Communication Services ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 38.78,
-   "d": 0.406,
+   "p": 40.36,
+   "d": 0.397,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:50.661Z",
-   "per": 0.1,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:54.467Z",
+   "per": 0.12,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.098
-    },
     {
      "d": "2025-03-24",
      "a": 0.101
@@ -76237,27 +76271,27 @@
     {
      "d": "2026-09-21",
      "a": 0.1
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.12
     }
    ],
-   "g3": 0.12,
-   "g5": 0.0631
+   "g3": 0.1116,
+   "g5": 0.0583
   },
   "RSPD": {
    "n": "Invesco S&P 500 Equal Weight Consumer Discretionary ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 54.8,
-   "d": 0.512,
+   "p": 55.17,
+   "d": 0.465,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:51.015Z",
-   "per": 0.132,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:54.840Z",
+   "per": 0.07,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.104
-    },
     {
      "d": "2025-03-24",
      "a": 0.181
@@ -76285,27 +76319,27 @@
     {
      "d": "2026-09-21",
      "a": 0.132
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.07
     }
    ],
-   "g3": -0.0032,
-   "g5": 0.1917
+   "g3": -0.0347,
+   "g5": 0.169
   },
   "RSPF": {
    "n": "Invesco S&P 500 Equal Weight Financials ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 78.58,
-   "d": 1.249,
+   "p": 80.13,
+   "d": 1.207,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:51.373Z",
-   "per": 0.29,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:55.219Z",
+   "per": 0.247,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.317
-    },
     {
      "d": "2025-03-24",
      "a": 0.335
@@ -76333,27 +76367,27 @@
     {
      "d": "2026-09-21",
      "a": 0.29
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.247
     }
    ],
-   "g3": -0.005,
-   "g5": 0.1098
+   "g3": -0.0163,
+   "g5": 0.1022
   },
   "RSPH": {
    "n": "Invesco S&P 500 Equal Weight Health Care ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 39.82,
-   "d": 0.224,
+   "p": 40.66,
+   "d": 0.213,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:51.736Z",
-   "per": 0.052,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:55.599Z",
+   "per": 0.042,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.057
-    },
     {
      "d": "2025-03-24",
      "a": 0.055
@@ -76381,27 +76415,27 @@
     {
      "d": "2026-09-21",
      "a": 0.052
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.042
     }
    ],
-   "g3": 0.0427,
-   "g5": 0.1285
+   "g3": 0.0253,
+   "g5": 0.1172
   },
   "RSPM": {
    "n": "Invesco S&P 500 Equal Weight Materials ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 37.16,
-   "d": 0.689,
+   "p": 37.59,
+   "d": 0.855,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:52.088Z",
-   "per": 0.179,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:55.982Z",
+   "per": 0.339,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.171
-    },
     {
      "d": "2025-03-24",
      "a": 0.179
@@ -76429,27 +76463,27 @@
     {
      "d": "2026-09-21",
      "a": 0.179
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.339
     }
    ],
-   "g3": -0.0008,
-   "g5": 0.1219
+   "g3": 0.0738,
+   "g5": 0.1714
   },
   "RSPS": {
    "n": "Invesco S&P 500 Equal Weight Consumer Staples ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 31.46,
-   "d": 0.888,
+   "p": 31.61,
+   "d": 0.737,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:52.439Z",
-   "per": 0.199,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:56.349Z",
+   "per": 0.08,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.228
-    },
     {
      "d": "2025-03-24",
      "a": 0.199
@@ -76477,27 +76511,27 @@
     {
      "d": "2026-09-21",
      "a": 0.199
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.08
     }
    ],
-   "g3": 0.0058,
-   "g5": 0.1164
+   "g3": -0.0548,
+   "g5": 0.0756
   },
   "RSPT": {
    "n": "Invesco S&P 500 Equal Weight Technology ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 61.94,
-   "d": 0.154,
+   "p": 61.22,
+   "d": 0.151,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:52.793Z",
-   "per": 0.033,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:48:56.714Z",
+   "per": 0.036,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2024-12-23",
-     "a": 0.038
-    },
     {
      "d": "2025-03-24",
      "a": 0.044
@@ -76525,49 +76559,53 @@
     {
      "d": "2026-09-21",
      "a": 0.033
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.036
     }
    ],
-   "g3": -0.0547,
-   "g5": 0.0405
+   "g3": -0.0609,
+   "g5": 0.0364
   },
   "RUN": {
    "n": "Sunrun",
    "type": "EQUITY_STANDARD",
-   "p": 8.13,
+   "p": 8.21,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:53.132Z",
+   "u": "2026-12-24T23:48:57.098Z",
    "s": "Q3"
   },
   "SABR": {
    "n": "Sabre Corporation",
    "type": "EQUITY_STANDARD",
-   "p": 1.73,
+   "p": 1.63,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:53.478Z",
+   "u": "2026-12-24T23:48:57.463Z",
    "s": "Q3"
   },
   "SHLS": {
    "n": "Shoals Technologies Group",
    "type": "EQUITY_STANDARD",
-   "p": 6.94,
+   "p": 6.81,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:53.823Z",
+   "u": "2026-12-24T23:48:57.854Z",
    "s": "Q3"
   },
   "TAL": {
    "n": "TAL Education Group",
    "type": "ADR_VARIABLE",
-   "p": 9.96,
+   "p": 9.94,
    "d": 0.1,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:54.172Z",
+   "u": "2026-12-24T23:48:58.217Z",
    "s": "A",
    "per": 0.1,
    "last": "2026-12-01",
@@ -76589,14 +76627,14 @@
   "TCAF": {
    "n": "T. Rowe Price Capital Appreciation Equity ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 42.32,
-   "d": 0.192,
+   "p": 42.69,
+   "d": 0.227,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:54.516Z",
-   "per": 0.192,
-   "last": "2025-12-23",
+   "u": "2026-12-24T23:48:58.588Z",
+   "per": 0.227,
+   "last": "2026-12-21",
    "hist": [
     {
      "d": "2023-12-20",
@@ -76609,19 +76647,23 @@
     {
      "d": "2025-12-23",
      "a": 0.192
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.227
     }
    ],
-   "g3": 0.3932
+   "g3": 0.4732
   },
   "ZTO": {
    "n": "ZTO Express (Cayman)",
    "type": "ADR_VARIABLE",
-   "p": 20.29,
+   "p": 21.14,
    "d": 0.39,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:15:54.867Z",
+   "u": "2026-12-24T23:48:58.949Z",
    "per": 0.39,
    "last": "2026-04-08",
    "hist": [
@@ -83078,12 +83120,12 @@
   "KGS": {
    "n": "Kodiak Gas Services",
    "type": "EQUITY_STANDARD",
-   "p": 45.61,
+   "p": 46.74,
    "d": 1.98,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:48.287Z",
+   "u": "2026-12-24T23:47:57.360Z",
    "per": 0.51,
    "last": "2026-11-16",
    "hist": [
@@ -83125,12 +83167,12 @@
   "MSEX": {
    "n": "Middlesex Water",
    "type": "EQUITY_STANDARD",
-   "p": 56.03,
+   "p": 55.75,
    "d": 1.46,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:48.654Z",
+   "u": "2026-12-24T23:47:57.748Z",
    "per": 0.38,
    "last": "2026-11-16",
    "hist": [
@@ -83173,12 +83215,12 @@
   "NE": {
    "n": "Noble Corporation",
    "type": "EQUITY_STANDARD",
-   "p": 41.13,
+   "p": 41.84,
    "d": 2,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:48.999Z",
+   "u": "2026-12-24T23:47:58.111Z",
    "per": 0.5,
    "last": "2026-11-25",
    "hist": [
@@ -83220,12 +83262,12 @@
   "NJR": {
    "n": "New Jersey Resources",
    "type": "EQUITY_STANDARD",
-   "p": 50.75,
+   "p": 52.05,
    "d": 1.95,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:49.370Z",
+   "u": "2026-12-24T23:47:58.501Z",
    "per": 0.5,
    "last": "2026-12-14",
    "hist": [
@@ -83268,12 +83310,12 @@
   "NOV": {
    "n": "NOV Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 17.48,
+   "p": 17.97,
    "d": 0.45,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:49.736Z",
+   "u": "2026-12-24T23:47:58.874Z",
    "per": 0.09,
    "last": "2026-12-04",
    "hist": [
@@ -83316,32 +83358,32 @@
   "OII": {
    "n": "Oceaneering International",
    "type": "EQUITY_STANDARD",
-   "p": 32.54,
+   "p": 33.52,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:50.083Z",
+   "u": "2026-12-24T23:47:59.235Z",
    "s": "Q3"
   },
   "OIS": {
    "n": "Oil States International",
    "type": "EQUITY_STANDARD",
-   "p": 6.91,
+   "p": 7.06,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:50.425Z",
+   "u": "2026-12-24T23:47:59.592Z",
    "s": "Q3"
   },
   "ORA": {
    "n": "Ormat Technologies",
    "type": "EQUITY_STANDARD",
-   "p": 89.05,
+   "p": 88.97,
    "d": 0.48,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:50.780Z",
+   "u": "2026-12-24T23:47:59.965Z",
    "per": 0.12,
    "last": "2026-11-18",
    "hist": [
@@ -83384,22 +83426,22 @@
   "PARR": {
    "n": "Par Pacific Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 64.53,
+   "p": 64.68,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:51.120Z",
+   "u": "2026-12-24T23:48:00.323Z",
    "s": "Q3"
   },
   "RES": {
    "n": "RPC Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 5.42,
+   "p": 5.52,
    "d": 0.16,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:51.478Z",
+   "u": "2026-12-24T23:48:00.732Z",
    "per": 0.04,
    "last": "2026-11-10",
    "hist": [
@@ -83441,31 +83483,31 @@
   "REX": {
    "n": "REX American Resources",
    "type": "EQUITY_STANDARD",
-   "p": 33.81,
+   "p": 33.86,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:51.816Z",
+   "u": "2026-12-24T23:48:01.091Z",
    "s": "Q3"
   },
   "TALO": {
    "n": "Talos Energy",
    "type": "EQUITY_STANDARD",
-   "p": 13.64,
+   "p": 13.74,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:52.174Z",
+   "u": "2026-12-24T23:48:01.455Z",
    "s": "Q3"
   },
   "TTI": {
    "n": "TETRA Technologies",
    "type": "EQUITY_STANDARD",
-   "p": 5.67,
+   "p": 5.81,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:52.536Z",
+   "u": "2026-12-24T23:48:01.828Z",
    "s": "Q3"
   },
   "VAL": {
@@ -83475,18 +83517,18 @@
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:52.879Z",
+   "u": "2026-12-24T23:48:02.183Z",
    "s": "Q3"
   },
   "WHD": {
    "n": "Cactus Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 57.84,
+   "p": 57.51,
    "d": 0.58,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:53.237Z",
+   "u": "2026-12-24T23:48:02.590Z",
    "per": 0.15,
    "last": "2026-11-30",
    "hist": [
@@ -83529,12 +83571,12 @@
   "WTI": {
    "n": "W&T Offshore",
    "type": "EQUITY_STANDARD",
-   "p": 2.72,
+   "p": 2.76,
    "d": 0.04,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:53.590Z",
+   "u": "2026-12-24T23:48:02.963Z",
    "per": 0.01,
    "last": "2026-11-12",
    "hist": [
@@ -83576,12 +83618,12 @@
   "WTRG": {
    "n": "Essential Utilities",
    "type": "EQUITY_STANDARD",
-   "p": 46.52,
+   "p": 46.74,
    "d": 1.408,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:53.957Z",
+   "u": "2026-12-24T23:48:03.355Z",
    "per": 0.361,
    "last": "2026-11-10",
    "hist": [
@@ -83624,12 +83666,12 @@
   "YORW": {
    "n": "York Water",
    "type": "EQUITY_STANDARD",
-   "p": 31.07,
+   "p": 30.91,
    "d": 0.912,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-20T22:54:54.323Z",
+   "u": "2026-12-24T23:48:03.738Z",
    "per": 0.228,
    "last": "2026-09-30",
    "hist": [
@@ -90431,362 +90473,362 @@
   "ALNY": {
    "n": "Alnylam Pharmaceuticals",
    "type": "EQUITY_STANDARD",
-   "p": 172.37,
+   "p": 172,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:10.186Z",
+   "u": "2026-12-24T23:49:15.150Z",
    "s": "Q3"
   },
   "ALRM": {
    "n": "Alarm.com Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 65.35,
+   "p": 64.47,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:10.528Z",
+   "u": "2026-12-24T23:49:15.542Z",
    "s": "Q3"
   },
   "AMRX": {
    "n": "Amneal Pharmaceuticals",
    "type": "EQUITY_STANDARD",
-   "p": 21.91,
+   "p": 22.5,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:10.876Z",
+   "u": "2026-12-24T23:49:15.914Z",
    "s": "Q3"
   },
   "ARQT": {
    "n": "Arcutis Biotherapeutics",
    "type": "EQUITY_STANDARD",
-   "p": 33.09,
+   "p": 33.67,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:11.223Z",
+   "u": "2026-12-24T23:49:16.268Z",
    "s": "Q3"
   },
   "ARWR": {
    "n": "Arrowhead Pharmaceuticals",
    "type": "EQUITY_STANDARD",
-   "p": 44.77,
+   "p": 44.27,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:11.563Z",
+   "u": "2026-12-24T23:49:16.625Z",
    "s": "Q3"
   },
   "ATRC": {
    "n": "AtriCure",
    "type": "EQUITY_STANDARD",
-   "p": 63.09,
+   "p": 60.19,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:11.905Z",
+   "u": "2026-12-24T23:49:16.985Z",
    "s": "Q3"
   },
   "AXSM": {
    "n": "Axsome Therapeutics",
    "type": "EQUITY_STANDARD",
-   "p": 141.19,
+   "p": 143.33,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:12.247Z",
+   "u": "2026-12-24T23:49:17.338Z",
    "s": "Q3"
   },
   "BBAI": {
    "n": "BigBear.ai Holdings",
    "type": "EQUITY_STANDARD",
-   "p": 1.84,
+   "p": 1.65,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:12.594Z",
+   "u": "2026-12-24T23:49:17.696Z",
    "s": "Q3"
   },
   "BEAM": {
    "n": "Beam Therapeutics",
    "type": "EQUITY_STANDARD",
-   "p": 27.37,
+   "p": 26.08,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:12.938Z",
+   "u": "2026-12-24T23:49:18.091Z",
    "s": "Q3"
   },
   "BIO": {
    "n": "Bio-Rad Laboratories",
    "type": "EQUITY_STANDARD",
-   "p": 353.85,
+   "p": 353.23,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:13.282Z",
+   "u": "2026-12-24T23:49:18.447Z",
    "s": "Q3"
   },
   "BLKB": {
    "n": "Blackbaud",
    "type": "EQUITY_STANDARD",
-   "p": 47.66,
+   "p": 46.72,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:13.639Z",
+   "u": "2026-12-24T23:49:18.813Z",
    "s": "Q3"
   },
   "BTDR": {
    "n": "Bitdeer Technologies Group",
    "type": "ADR_VARIABLE",
-   "p": 3.43,
+   "p": 3.45,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:13.983Z",
+   "u": "2026-12-24T23:49:19.175Z",
    "s": "Q3"
   },
   "CERT": {
    "n": "Certara",
    "type": "EQUITY_STANDARD",
-   "p": 11,
+   "p": 10.8,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:14.327Z",
+   "u": "2026-12-24T23:49:19.549Z",
    "s": "Q3"
   },
   "CIFR": {
    "n": "Cipher Mining",
    "type": "EQUITY_STANDARD",
-   "p": 7.84,
+   "p": 6.89,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:14.668Z",
+   "u": "2026-12-24T23:49:19.927Z",
    "s": "Q3"
   },
   "CLBT": {
    "n": "Cellebrite DI",
    "type": "ADR_VARIABLE",
-   "p": 11.78,
+   "p": 11.85,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:15.014Z",
+   "u": "2026-12-24T23:49:20.282Z",
    "s": "Q3"
   },
   "CNMD": {
    "n": "CONMED Corporation",
    "type": "EQUITY_STANDARD",
-   "p": 43.21,
+   "p": 44.11,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:15.364Z",
+   "u": "2026-12-24T23:49:20.650Z",
    "s": "Q3"
   },
   "CRSP": {
    "n": "CRISPR Therapeutics",
    "type": "ADR_VARIABLE",
-   "p": 41.2,
+   "p": 40.21,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:15.702Z",
+   "u": "2026-12-24T23:49:21.004Z",
    "s": "Q3"
   },
   "EOLS": {
    "n": "Evolus",
    "type": "EQUITY_STANDARD",
-   "p": 7.31,
+   "p": 7.51,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:16.047Z",
+   "u": "2026-12-24T23:49:21.359Z",
    "s": "Q3"
   },
   "EVCM": {
    "n": "EverCommerce",
    "type": "EQUITY_STANDARD",
-   "p": 5.86,
+   "p": 5.96,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:16.391Z",
+   "u": "2026-12-24T23:49:21.718Z",
    "s": "Q3"
   },
   "GH": {
    "n": "Guardant Health",
    "type": "EQUITY_STANDARD",
-   "p": 175.98,
+   "p": 176.51,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:16.740Z",
+   "u": "2026-12-24T23:49:22.086Z",
    "s": "Q3"
   },
   "GKOS": {
    "n": "Glaukos",
    "type": "EQUITY_STANDARD",
-   "p": 267.19,
+   "p": 279.22,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:17.079Z",
+   "u": "2026-12-24T23:49:22.486Z",
    "s": "Q3"
   },
   "GWRE": {
    "n": "Guidewire Software",
    "type": "EQUITY_STANDARD",
-   "p": 133.28,
+   "p": 133.02,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:17.423Z",
+   "u": "2026-12-24T23:49:22.842Z",
    "s": "Q3"
   },
   "HRMY": {
    "n": "Harmony Biosciences",
    "type": "EQUITY_STANDARD",
-   "p": 39.84,
+   "p": 41.28,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:17.769Z",
+   "u": "2026-12-24T23:49:23.263Z",
    "s": "Q3"
   },
   "HUT": {
    "n": "Hut 8 Corp.",
    "type": "EQUITY_STANDARD",
-   "p": 63.91,
+   "p": 58.9,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:18.115Z",
+   "u": "2026-12-24T23:49:23.619Z",
    "s": "Q3"
   },
   "IBTA": {
    "n": "Ibotta",
    "type": "EQUITY_STANDARD",
-   "p": 56.68,
+   "p": 56.54,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:18.456Z",
+   "u": "2026-12-24T23:49:23.977Z",
    "s": "Q3"
   },
   "INTA": {
    "n": "Intapp",
    "type": "EQUITY_STANDARD",
-   "p": 41.47,
+   "p": 41.35,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:18.802Z",
+   "u": "2026-12-24T23:49:24.331Z",
    "s": "Q3"
   },
   "IONS": {
    "n": "Ionis Pharmaceuticals",
    "type": "EQUITY_STANDARD",
-   "p": 27.42,
+   "p": 26.97,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:19.143Z",
+   "u": "2026-12-24T23:49:24.691Z",
    "s": "Q3"
   },
   "IRTC": {
    "n": "iRhythm Technologies",
    "type": "EQUITY_STANDARD",
-   "p": 117.74,
+   "p": 123.25,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:19.482Z",
+   "u": "2026-12-24T23:49:25.047Z",
    "s": "Q3"
   },
   "KRYS": {
    "n": "Krystal Biotech",
    "type": "EQUITY_STANDARD",
-   "p": 346.5,
+   "p": 353.01,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:19.833Z",
+   "u": "2026-12-24T23:49:25.415Z",
    "s": "Q3"
   },
   "KVYO": {
    "n": "Klaviyo",
    "type": "EQUITY_STANDARD",
-   "p": 18.79,
+   "p": 19.3,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:20.174Z",
+   "u": "2026-12-24T23:49:25.769Z",
    "s": "Q3"
   },
   "LSPD": {
    "n": "Lightspeed Commerce",
    "type": "ADR_VARIABLE",
-   "p": 9.29,
+   "p": 9.42,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:20.518Z",
+   "u": "2026-12-24T23:49:26.126Z",
    "s": "Q3"
   },
   "MDGL": {
    "n": "Madrigal Pharmaceuticals",
    "type": "EQUITY_STANDARD",
-   "p": 454.33,
+   "p": 456.09,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:20.856Z",
+   "u": "2026-12-24T23:49:26.487Z",
    "s": "Q3"
   },
   "NCNO": {
    "n": "nCino",
    "type": "EQUITY_STANDARD",
-   "p": 17.72,
+   "p": 18.29,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:21.200Z",
+   "u": "2026-12-24T23:49:26.873Z",
    "s": "Q3"
   },
   "NTLA": {
    "n": "Intellia Therapeutics",
    "type": "EQUITY_STANDARD",
-   "p": 9.7,
+   "p": 9.52,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:21.539Z",
+   "u": "2026-12-24T23:49:27.226Z",
    "s": "Q3"
   },
   "OFIX": {
    "n": "Orthofix Medical",
    "type": "EQUITY_STANDARD",
-   "p": 6.36,
+   "p": 6.16,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:21.888Z",
+   "u": "2026-12-24T23:49:27.591Z",
    "s": "Q3"
   },
   "OTEX": {
    "n": "Open Text Corporation",
    "type": "ADR_VARIABLE",
-   "p": 21.27,
+   "p": 21.47,
    "d": 1.11,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:22.242Z",
+   "u": "2026-12-24T23:49:27.961Z",
    "per": 0.28,
    "last": "2026-12-04",
    "hist": [
@@ -90829,12 +90871,12 @@
   "PAHC": {
    "n": "Phibro Animal Health",
    "type": "EQUITY_STANDARD",
-   "p": 34.45,
+   "p": 35.49,
    "d": 0.48,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:22.590Z",
+   "u": "2026-12-24T23:49:28.330Z",
    "per": 0.12,
    "last": "2026-11-25",
    "hist": [
@@ -90877,61 +90919,61 @@
   "PD": {
    "n": "PagerDuty",
    "type": "EQUITY_STANDARD",
-   "p": 16.31,
+   "p": 16.74,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:22.934Z",
+   "u": "2026-12-24T23:49:28.690Z",
    "s": "Q3"
   },
   "PRGS": {
    "n": "Progress Software",
    "type": "EQUITY_STANDARD",
-   "p": 29.16,
+   "p": 30.25,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:23.286Z",
+   "u": "2026-12-24T23:49:29.062Z",
    "s": "Q3"
   },
   "QDEL": {
    "n": "QuidelOrtho",
    "type": "EQUITY_STANDARD",
-   "p": 8.17,
+   "p": 8.42,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:23.630Z",
+   "u": "2026-12-24T23:49:29.419Z",
    "s": "Q3"
   },
   "QUBT": {
    "n": "Quantum Computing Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 6.18,
+   "p": 5.54,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:23.979Z",
+   "u": "2026-12-24T23:49:29.781Z",
    "s": "Q3"
   },
   "RARE": {
    "n": "Ultragenyx Pharmaceutical",
    "type": "EQUITY_STANDARD",
-   "p": 20,
+   "p": 18.76,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:24.320Z",
+   "u": "2026-12-24T23:49:30.142Z",
    "s": "Q3"
   },
   "ROIV": {
    "n": "Roivant Sciences",
    "type": "EQUITY_STANDARD",
-   "p": 41.68,
+   "p": 43.62,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:24.663Z",
+   "u": "2026-12-24T23:49:30.505Z",
    "s": "Q3"
   },
   "RYTM": {
@@ -90941,28 +90983,28 @@
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:25.014Z",
+   "u": "2026-12-24T23:49:30.867Z",
    "s": "Q3"
   },
   "SPSC": {
    "n": "SPS Commerce",
    "type": "EQUITY_STANDARD",
-   "p": 76.72,
+   "p": 76.15,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:25.359Z",
+   "u": "2026-12-24T23:49:31.229Z",
    "s": "Q3"
   },
   "SUPN": {
    "n": "Supernus Pharmaceuticals",
    "type": "EQUITY_STANDARD",
-   "p": 31.91,
+   "p": 33.99,
    "d": 8.13,
    "q": true,
    "s": "A",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:25.698Z",
+   "u": "2026-12-24T23:49:31.586Z",
    "per": 8.13,
    "last": "2026-11-03",
    "hist": [
@@ -90975,51 +91017,51 @@
   "TXG": {
    "n": "10x Genomics",
    "type": "EQUITY_STANDARD",
-   "p": 71.33,
+   "p": 70.82,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:26.564Z",
+   "u": "2026-12-24T23:49:32.394Z",
    "s": "Q3"
   },
   "VERX": {
    "n": "Vertex Inc.",
    "type": "EQUITY_STANDARD",
-   "p": 17.1,
+   "p": 17.41,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:26.906Z",
+   "u": "2026-12-24T23:49:32.750Z",
    "s": "Q3"
   },
   "VKTX": {
    "n": "Viking Therapeutics",
    "type": "EQUITY_STANDARD",
-   "p": 38.78,
+   "p": 28.77,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:27.245Z",
+   "u": "2026-12-24T23:49:33.104Z",
    "s": "Q3"
   },
   "WK": {
    "n": "Workiva",
    "type": "EQUITY_STANDARD",
-   "p": 61.66,
+   "p": 61.84,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:27.590Z",
+   "u": "2026-12-24T23:49:33.473Z",
    "s": "Q3"
   },
   "WULF": {
    "n": "TeraWulf",
    "type": "EQUITY_STANDARD",
-   "p": 11.24,
+   "p": 10.68,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:27.938Z",
+   "u": "2026-12-24T23:49:33.849Z",
    "s": "Q3"
   },
   "AEVA": {
@@ -97907,22 +97949,22 @@
   "ARLO": {
    "n": "Arlo Technologies",
    "type": "EQUITY_STANDARD",
-   "p": 15.02,
+   "p": 14.57,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:37.407Z",
+   "u": "2026-12-24T23:49:43.928Z",
    "s": "Q3"
   },
   "EPC": {
    "n": "Edgewell Personal Care",
    "type": "EQUITY_STANDARD",
-   "p": 27.32,
+   "p": 26.38,
    "d": 0.6,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:37.764Z",
+   "u": "2026-12-24T23:49:44.304Z",
    "per": 0.15,
    "last": "2026-12-03",
    "hist": [
@@ -97965,12 +98007,12 @@
   "FAB": {
    "n": "First Trust Multi Cap Value AlphaDEX Fund",
    "type": "ETF_PASS_THROUGH",
-   "p": 99.88,
+   "p": 102.03,
    "d": 1.874,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:38.119Z",
+   "u": "2026-12-24T23:49:44.673Z",
    "per": 0.625,
    "last": "2026-12-11",
    "hist": [
@@ -98007,18 +98049,18 @@
      "a": 0.625
     }
    ],
-   "g3": 0.0878,
-   "g5": 0.1554
+   "g3": 0.0735,
+   "g5": 0.1352
   },
   "FTXO": {
    "n": "First Trust Nasdaq Bank ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 34.48,
+   "p": 35.02,
    "d": 0.83,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:38.463Z",
+   "u": "2026-12-24T23:49:45.046Z",
    "per": 0.289,
    "last": "2026-12-11",
    "hist": [
@@ -98055,28 +98097,28 @@
      "a": 0.289
     }
    ],
-   "g3": 0.0065,
-   "g5": 0.0939
+   "g3": 0.009,
+   "g5": 0.0906
   },
   "HLF": {
    "n": "Herbalife",
    "type": "EQUITY_STANDARD",
-   "p": 17.85,
+   "p": 17.92,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:38.809Z",
+   "u": "2026-12-24T23:49:45.411Z",
    "s": "Q3"
   },
   "HNI": {
    "n": "HNI Corp",
    "type": "EQUITY_STANDARD",
-   "p": 48.98,
+   "p": 50.63,
    "d": 1.39,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:39.192Z",
+   "u": "2026-12-24T23:49:45.795Z",
    "per": 0.35,
    "last": "2026-11-23",
    "hist": [
@@ -98119,32 +98161,32 @@
   "HOV": {
    "n": "Hovnanian Enterprises",
    "type": "EQUITY_STANDARD",
-   "p": 53.45,
+   "p": 52.07,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:39.533Z",
+   "u": "2026-12-24T23:49:46.154Z",
    "s": "Q3"
   },
   "MED": {
    "n": "Medifast",
    "type": "EQUITY_STANDARD",
-   "p": 10.37,
+   "p": 10.57,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:39.920Z",
+   "u": "2026-12-24T23:49:46.519Z",
    "s": "Q3"
   },
   "NUS": {
    "n": "Nu Skin Enterprises",
    "type": "EQUITY_STANDARD",
-   "p": 5.18,
+   "p": 5.2,
    "d": 0.24,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:40.294Z",
+   "u": "2026-12-24T23:49:46.944Z",
    "per": 0.06,
    "last": "2026-11-27",
    "hist": [
@@ -98187,12 +98229,12 @@
   "ODC": {
    "n": "Oil-Dri Corporation of America",
    "type": "EQUITY_STANDARD",
-   "p": 65.79,
+   "p": 66.29,
    "d": 0.86,
    "q": true,
    "s": "Q2",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:40.663Z",
+   "u": "2026-12-24T23:49:47.336Z",
    "per": 0.225,
    "last": "2026-11-06",
    "hist": [
@@ -98235,19 +98277,15 @@
   "PEZ": {
    "n": "Invesco Consumer Cyclicals Momentum ETF",
    "type": "ETF_PASS_THROUGH",
-   "p": 95.97,
-   "d": 0.383,
+   "p": 96.75,
+   "d": 0.579,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:41.030Z",
-   "per": 0.134,
-   "last": "2026-09-21",
+   "u": "2026-12-24T23:49:47.704Z",
+   "per": 0.196,
+   "last": "2026-12-21",
    "hist": [
-    {
-     "d": "2023-06-20",
-     "a": 0.143
-    },
     {
      "d": "2023-09-18",
      "a": 0.094
@@ -98275,40 +98313,44 @@
     {
      "d": "2026-09-21",
      "a": 0.134
+    },
+    {
+     "d": "2026-12-21",
+     "a": 0.196
     }
    ],
-   "g3": -0.0844,
-   "g5": 0.1299
+   "g3": 0.0508,
+   "g5": 0.2272
   },
   "TDC": {
    "n": "Teradata",
    "type": "EQUITY_STANDARD",
-   "p": 33.07,
+   "p": 32.73,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:41.368Z",
+   "u": "2026-12-24T23:49:48.057Z",
    "s": "Q3"
   },
   "USNA": {
    "n": "USANA Health Sciences",
    "type": "EQUITY_STANDARD",
-   "p": 18.12,
+   "p": 18.25,
    "d": 0,
    "q": true,
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:41.715Z",
+   "u": "2026-12-24T23:49:48.451Z",
    "s": "Q3"
   },
   "VIRC": {
    "n": "Virco Mfg",
    "type": "EQUITY_STANDARD",
-   "p": 5.08,
+   "p": 4.98,
    "d": 0.1,
    "q": true,
    "s": "Q3",
    "src": "Yahoo Finance",
-   "u": "2026-12-21T11:16:42.082Z",
+   "u": "2026-12-24T23:49:48.836Z",
    "per": 0.025,
    "last": "2026-12-18",
    "hist": [
@@ -98903,7 +98945,7 @@
    "d": 0,
    "q": true,
    "src": "Tiingo",
-   "u": "2026-12-21T11:16:26.184Z",
+   "u": "2026-12-24T23:49:32.034Z",
    "s": "Q3"
   },
   "AAT": {
