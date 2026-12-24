@@ -93,6 +93,10 @@
    "n": "ACM Research",
    "type": "EQUITY_STANDARD"
   },
+  "ACRE": {
+   "n": "Ares Commercial Real Estate Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "ACV": {
    "n": "ACV Auctions",
    "type": "EQUITY_STANDARD"
@@ -1629,6 +1633,10 @@
    "n": "Civitas Resources",
    "type": "EQUITY_STANDARD"
   },
+  "CKX": {
+   "n": "CKX Lands, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CLB": {
    "n": "Core Laboratories",
    "type": "EQUITY_STANDARD"
@@ -2285,6 +2293,10 @@
    "n": "SPDR Dow Jones Industrial Average",
    "type": "ETF_PASS_THROUGH"
   },
+  "DIM": {
+   "n": "WisdomTree International MidCap Dividend Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DIN": {
    "n": "Dine Brands Global",
    "type": "EQUITY_STANDARD"
@@ -2309,6 +2321,10 @@
    "n": "Daily Journal Corporation",
    "type": "EQUITY_STANDARD"
   },
+  "DJD": {
+   "n": "Invesco Dow Jones Industrial Average Dividend ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DK": {
    "n": "Delek US Holdings",
    "type": "EQUITY_STANDARD"
@@ -2332,6 +2348,10 @@
   "DLO": {
    "n": "DLocal",
    "type": "ADR_VARIABLE"
+  },
+  "DLS": {
+   "n": "WisdomTree International SmallCap Dividend Fund",
+   "type": "ETF_PASS_THROUGH"
   },
   "DLTH": {
    "n": "Duluth Holdings",
@@ -2364,6 +2384,10 @@
   "DOCU": {
    "n": "Docusign",
    "type": "EQUITY_STANDARD"
+  },
+  "DOL": {
+   "n": "WisdomTree International LargeCap Dividend Fund",
+   "type": "ETF_PASS_THROUGH"
   },
   "DOLE": {
    "n": "Dole plc",
@@ -2461,6 +2485,10 @@
    "n": "Invesco Dorsey Wright SmallCap Momentum ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "DWM": {
+   "n": "WisdomTree International Equity Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DWX": {
    "n": "SPDR S&P International Dividend ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2544,6 +2572,10 @@
   "EDV": {
    "n": "Vanguard Extended Duration Treasury",
    "type": "ETF_PASS_THROUGH"
+  },
+  "EE": {
+   "n": "Excelerate Energy, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "EEM": {
    "n": "iShares MSCI Emerging Markets",
@@ -2736,6 +2768,10 @@
   "EPRT": {
    "n": "Essential Properties Realty Trust",
    "type": "EQUITY_STANDARD"
+  },
+  "EPS": {
+   "n": "WisdomTree U.S. LargeCap Fund",
+   "type": "ETF_PASS_THROUGH"
   },
   "EPSN": {
    "n": "Epsilon Energy",
@@ -5809,6 +5845,10 @@
    "n": "VanEck Mortgage REIT Income",
    "type": "ETF_PASS_THROUGH"
   },
+  "MOTG": {
+   "n": "VanEck Morningstar Global Wide Moat ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "MOTI": {
    "n": "VanEck Morningstar International Moat ETF",
    "type": "ETF_PASS_THROUGH"
@@ -6004,6 +6044,10 @@
   "NEXA": {
    "n": "Nexa Resources",
    "type": "ADR_VARIABLE"
+  },
+  "NEXT": {
+   "n": "NextDecade Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "NFE": {
    "n": "New Fortress Energy",
@@ -6781,6 +6825,10 @@
    "n": "Plexus",
    "type": "EQUITY_STANDARD"
   },
+  "PMT": {
+   "n": "PennyMac Mortgage Investment Trust",
+   "type": "EQUITY_STANDARD"
+  },
   "PNFP": {
    "n": "Pinnacle Financial Partners",
    "type": "EQUITY_STANDARD"
@@ -7197,6 +7245,10 @@
    "n": "Rubrik, Inc.",
    "type": "EQUITY_STANDARD"
   },
+  "RC": {
+   "n": "Ready Capital Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "RDIV": {
    "n": "Invesco S&P Ultra Dividend Revenue ETF",
    "type": "ETF_PASS_THROUGH"
@@ -7331,6 +7383,10 @@
   },
   "RIOT": {
    "n": "Riot Platforms",
+   "type": "EQUITY_STANDARD"
+  },
+  "RITM": {
+   "n": "Rithm Capital Corp.",
    "type": "EQUITY_STANDARD"
   },
   "RIVN": {
@@ -7740,6 +7796,10 @@
   "SDOG": {
    "n": "ALPS Sector Dividend Dogs ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SDRL": {
+   "n": "Seadrill Limited",
+   "type": "ADR_VARIABLE"
   },
   "SDVY": {
    "n": "First Trust SMID Cap Rising Dividend Achievers ETF",
@@ -8997,6 +9057,10 @@
    "n": "iShares MSCI World ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "USAR": {
+   "n": "USA Rare Earth, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "USAS": {
    "n": "Americas Gold and Silver Corporation",
    "type": "ADR_VARIABLE"
@@ -9464,6 +9528,10 @@
   "VXF": {
    "n": "Vanguard Extended Market ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "VZLA": {
+   "n": "Vizsla Silver Corp.",
+   "type": "ADR_VARIABLE"
   },
   "W": {
    "n": "Wayfair",
