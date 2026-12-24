@@ -225,6 +225,10 @@
    "n": "Albany International",
    "type": "EQUITY_STANDARD"
   },
+  "AIPI": {
+   "n": "REX AI Equity Premium Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "AIQ": {
    "n": "Global X Artificial Intelligence and Technology",
    "type": "ETF_PASS_THROUGH"
@@ -368,6 +372,10 @@
   "AMSF": {
    "n": "AMERISAFE",
    "type": "EQUITY_STANDARD"
+  },
+  "AMZA": {
+   "n": "InfraCap MLP ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "AMZY": {
    "n": "YieldMax AMZN Option Income Strategy",
@@ -620,6 +628,10 @@
   "ASYS": {
    "n": "Amtech Systems",
    "type": "EQUITY_STANDARD"
+  },
+  "ATAT": {
+   "n": "Atour Lifestyle Holdings Limited",
+   "type": "ADR_VARIABLE"
   },
   "ATEN": {
    "n": "A10 Networks",
@@ -1969,6 +1981,10 @@
    "n": "Customers Bancorp",
    "type": "EQUITY_STANDARD"
   },
+  "CULP": {
+   "n": "Culp, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CURB": {
    "n": "Curbline Properties",
    "type": "EQUITY_STANDARD"
@@ -2452,6 +2468,10 @@
   "DT": {
    "n": "Dynatrace",
    "type": "EQUITY_STANDARD"
+  },
+  "DTCR": {
+   "n": "Global X Data Center & Digital Infrastructure ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "DTD": {
    "n": "WisdomTree US Total Dividend",
@@ -5411,6 +5431,10 @@
   },
   "LCUT": {
    "n": "Lifetime Brands",
+   "type": "EQUITY_STANDARD"
+  },
+  "LE": {
+   "n": "Lands' End, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "LEA": {
@@ -9027,6 +9051,10 @@
   },
   "UNM": {
    "n": "Unum Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "UPBD": {
+   "n": "Upbound Group, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "UPRO": {
