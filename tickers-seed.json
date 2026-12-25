@@ -437,6 +437,10 @@
    "n": "Alpha and Omega Semiconductor",
    "type": "EQUITY_STANDARD"
   },
+  "APAM": {
+   "n": "Artisan Partners Asset Management Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "APG": {
    "n": "APi Group",
    "type": "EQUITY_STANDARD"
@@ -1337,6 +1341,10 @@
    "n": "Blackstone Mortgage Trust",
    "type": "EQUITY_STANDARD"
   },
+  "BY": {
+   "n": "Byline Bancorp, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "BYD": {
    "n": "Boyd Gaming",
    "type": "EQUITY_STANDARD"
@@ -1443,6 +1451,10 @@
   },
   "CCJ": {
    "n": "Cameco",
+   "type": "EQUITY_STANDARD"
+  },
+  "CCNE": {
+   "n": "CNB Financial Corporation",
    "type": "EQUITY_STANDARD"
   },
   "CCOI": {
@@ -3081,6 +3093,10 @@
    "n": "Fidelity Total Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "FBP": {
+   "n": "First BanCorp.",
+   "type": "EQUITY_STANDARD"
+  },
   "FBRT": {
    "n": "Franklin BSP Realty Trust",
    "type": "EQUITY_STANDARD"
@@ -3112,6 +3128,10 @@
   "FCG": {
    "n": "First Trust Natural Gas",
    "type": "ETF_PASS_THROUGH"
+  },
+  "FCNCA": {
+   "n": "First Citizens BancShares, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "FCOM": {
    "n": "Fidelity MSCI Communication Services",
@@ -3260,6 +3280,10 @@
   "FLEE": {
    "n": "Franklin FTSE Europe",
    "type": "ETF_PASS_THROUGH"
+  },
+  "FLG": {
+   "n": "Flagstar Financial, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "FLGB": {
    "n": "Franklin FTSE United Kingdom ETF",
@@ -5149,6 +5173,10 @@
    "n": "iShares Global Utilities ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "JXN": {
+   "n": "Jackson Financial Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "KAI": {
    "n": "Kadant",
    "type": "EQUITY_STANDARD"
@@ -5483,6 +5511,10 @@
   },
   "LIVN": {
    "n": "LivaNova",
+   "type": "EQUITY_STANDARD"
+  },
+  "LKFN": {
+   "n": "Lakeland Financial Corporation",
    "type": "EQUITY_STANDARD"
   },
   "LKQ": {
@@ -5933,6 +5965,10 @@
    "n": "Matador Resources",
    "type": "EQUITY_STANDARD"
   },
+  "MTG": {
+   "n": "MGIC Investment Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "MTH": {
    "n": "Meritage Homes",
    "type": "EQUITY_STANDARD"
@@ -6013,9 +6049,17 @@
    "n": "Nordic American Tankers",
    "type": "ADR_VARIABLE"
   },
+  "NAVI": {
+   "n": "Navient Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "NB": {
    "n": "NioCorp Developments",
    "type": "ADR_VARIABLE"
+  },
+  "NBHC": {
+   "n": "National Bank Holdings Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "NBIS": {
    "n": "Nebius Group",
@@ -6027,6 +6071,10 @@
   },
   "NBR": {
    "n": "Nabors Industries",
+   "type": "EQUITY_STANDARD"
+  },
+  "NBTB": {
+   "n": "NBT Bancorp Inc.",
    "type": "EQUITY_STANDARD"
   },
   "NCNO": {
@@ -6285,6 +6333,10 @@
    "n": "NOVONIX Limited",
    "type": "ADR_VARIABLE"
   },
+  "NWBI": {
+   "n": "Northwest Bancshares, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "NWE": {
    "n": "NorthWestern Energy Group",
    "type": "EQUITY_STANDARD"
@@ -6343,6 +6395,10 @@
   },
   "OC": {
    "n": "Owens Corning",
+   "type": "EQUITY_STANDARD"
+  },
+  "OCFC": {
+   "n": "OceanFirst Financial Corp.",
    "type": "EQUITY_STANDARD"
   },
   "ODC": {
@@ -6781,6 +6837,10 @@
    "n": "Invesco Global Water ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "PIPR": {
+   "n": "Piper Sandler Companies",
+   "type": "EQUITY_STANDARD"
+  },
   "PIZ": {
    "n": "Invesco Developed Markets Momentum ETF",
    "type": "ETF_PASS_THROUGH"
@@ -6947,6 +7007,10 @@
   },
   "PRIM": {
    "n": "Primoris Services",
+   "type": "EQUITY_STANDARD"
+  },
+  "PRK": {
+   "n": "Park National Corporation",
    "type": "EQUITY_STANDARD"
   },
   "PRKS": {
@@ -7145,6 +7209,10 @@
    "n": "First Trust NASDAQ Clean Edge Green Energy",
    "type": "ETF_PASS_THROUGH"
   },
+  "QCRH": {
+   "n": "QCR Holdings, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "QDEL": {
    "n": "QuidelOrtho",
    "type": "EQUITY_STANDARD"
@@ -7259,6 +7327,10 @@
   },
   "RBC": {
    "n": "RBC Bearings",
+   "type": "EQUITY_STANDARD"
+  },
+  "RBCAA": {
+   "n": "Republic Bancorp, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "RBLX": {
@@ -7456,6 +7528,10 @@
   "RNRG": {
    "n": "Global X Renewable Energy Producers ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "RNST": {
+   "n": "Renasant Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "ROBO": {
    "n": "ROBO Global Robotics and Automation",
@@ -7699,6 +7775,10 @@
   },
   "SATS": {
    "n": "EchoStar",
+   "type": "EQUITY_STANDARD"
+  },
+  "SBCF": {
+   "n": "Seacoast Banking Corporation of Florida",
    "type": "EQUITY_STANDARD"
   },
   "SBGI": {
@@ -8397,6 +8477,10 @@
    "n": "Sportradar Group",
    "type": "ADR_VARIABLE"
   },
+  "SRCE": {
+   "n": "1st Source Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "SRET": {
    "n": "Global X SuperDividend REIT ETF",
    "type": "ETF_PASS_THROUGH"
@@ -8447,6 +8531,10 @@
   },
   "SSTK": {
    "n": "Shutterstock",
+   "type": "EQUITY_STANDARD"
+  },
+  "STBA": {
+   "n": "S&T Bancorp, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "STIP": {
@@ -8653,6 +8741,10 @@
    "n": "iShares Treasury Floating Rate Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "TFSL": {
+   "n": "TFS Financial Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "TFX": {
    "n": "Teleflex",
    "type": "EQUITY_STANDARD"
@@ -8801,6 +8893,10 @@
    "n": "Turning Point Brands",
    "type": "EQUITY_STANDARD"
   },
+  "TPG": {
+   "n": "TPG Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "TPYP": {
    "n": "Tortoise North American Pipeline Fund",
    "type": "ETF_PASS_THROUGH"
@@ -8847,6 +8943,10 @@
   },
   "TRS": {
    "n": "TriMas",
+   "type": "EQUITY_STANDARD"
+  },
+  "TRST": {
+   "n": "TrustCo Bank Corp NY",
    "type": "EQUITY_STANDARD"
   },
   "TRTX": {
@@ -9163,6 +9263,10 @@
   },
   "UVE": {
    "n": "Universal Insurance Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "UVSP": {
+   "n": "Univest Financial Corporation",
    "type": "EQUITY_STANDARD"
   },
   "UVV": {
@@ -9565,6 +9669,10 @@
    "n": "Wayfair",
    "type": "EQUITY_STANDARD"
   },
+  "WABC": {
+   "n": "Westamerica Bancorporation",
+   "type": "EQUITY_STANDARD"
+  },
   "WAFD": {
    "n": "WaFd",
    "type": "EQUITY_STANDARD"
@@ -9584,6 +9692,10 @@
   "WCLD": {
    "n": "WisdomTree Cloud Computing",
    "type": "ETF_PASS_THROUGH"
+  },
+  "WD": {
+   "n": "Walker & Dunlop, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "WDC": {
    "n": "Western Digital",
