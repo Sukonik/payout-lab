@@ -197,6 +197,10 @@
    "n": "AGNC Investment",
    "type": "EQUITY_STANDARD"
   },
+  "AGO": {
+   "n": "Assured Guaranty Ltd.",
+   "type": "ADR_VARIABLE"
+  },
   "AGX": {
    "n": "Argan",
    "type": "EQUITY_STANDARD"
@@ -208,6 +212,10 @@
   "AGZ": {
    "n": "iShares Agency Bond ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "AHCO": {
+   "n": "AdaptHealth Corp.",
+   "type": "EQUITY_STANDARD"
   },
   "AHT": {
    "n": "Ashford Hospitality Trust",
@@ -275,6 +283,10 @@
   },
   "ALGT": {
    "n": "Allegiant Travel Company",
+   "type": "EQUITY_STANDARD"
+  },
+  "ALHC": {
+   "n": "Alignment Healthcare, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "ALK": {
@@ -488,6 +500,10 @@
   "ARCO": {
    "n": "Arcos Dorados Holdings",
    "type": "ADR_VARIABLE"
+  },
+  "ARDT": {
+   "n": "Ardent Health, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "ARGT": {
    "n": "Global X MSCI Argentina",
@@ -807,6 +823,10 @@
   },
   "AYI": {
    "n": "Acuity Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "AZTA": {
+   "n": "Azenta, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "AZZ": {
@@ -1529,6 +1549,10 @@
    "n": "Cullen/Frost Bankers",
    "type": "EQUITY_STANDARD"
   },
+  "CG": {
+   "n": "The Carlyle Group Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CGBL": {
    "n": "Capital Group Core Balanced ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1688,6 +1712,10 @@
   "CLOU": {
    "n": "Global X Cloud Computing",
    "type": "ETF_PASS_THROUGH"
+  },
+  "CLOV": {
+   "n": "Clover Health Investments, Corp.",
+   "type": "EQUITY_STANDARD"
   },
   "CLPR": {
    "n": "Clipper Realty",
@@ -2905,6 +2933,10 @@
    "n": "EVgo",
    "type": "EQUITY_STANDARD"
   },
+  "EVH": {
+   "n": "Evolent Health, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "EVI": {
    "n": "EVI Industries",
    "type": "EQUITY_STANDARD"
@@ -3220,6 +3252,10 @@
   "FHLC": {
    "n": "Fidelity MSCI Health Care",
    "type": "ETF_PASS_THROUGH"
+  },
+  "FHN": {
+   "n": "First Horizon Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "FIBK": {
    "n": "First Interstate BancSystem",
@@ -4177,6 +4213,10 @@
    "n": "Honda Motor",
    "type": "EQUITY_STANDARD"
   },
+  "HMN": {
+   "n": "Horace Mann Educators Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "HMY": {
    "n": "Harmony Gold Mining",
    "type": "ADR_VARIABLE"
@@ -4227,6 +4267,10 @@
   },
   "HPQ": {
    "n": "HP",
+   "type": "EQUITY_STANDARD"
+  },
+  "HQY": {
+   "n": "HealthEquity, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "HR": {
@@ -5825,6 +5869,10 @@
    "n": "Amplify Alternative Harvest ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "MKL": {
+   "n": "Markel Group Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "MKSI": {
    "n": "MKS Inc.",
    "type": "EQUITY_STANDARD"
@@ -5889,6 +5937,10 @@
    "n": "Modine Manufacturing",
    "type": "EQUITY_STANDARD"
   },
+  "MOH": {
+   "n": "Molina Healthcare, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "MOMO": {
    "n": "Hello Group",
    "type": "ADR_VARIABLE"
@@ -5896,6 +5948,10 @@
   "MOO": {
    "n": "VanEck Agribusiness",
    "type": "ETF_PASS_THROUGH"
+  },
+  "MORN": {
+   "n": "Morningstar, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "MORT": {
    "n": "VanEck Mortgage REIT Income",
@@ -6093,6 +6149,10 @@
    "n": "iShares Short Maturity Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "NEO": {
+   "n": "NeoGenomics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "NEOG": {
    "n": "Neogen",
    "type": "EQUITY_STANDARD"
@@ -6143,6 +6203,10 @@
   },
   "NGVC": {
    "n": "Natural Grocers",
+   "type": "EQUITY_STANDARD"
+  },
+  "NHC": {
+   "n": "National HealthCare Corporation",
    "type": "EQUITY_STANDARD"
   },
   "NHI": {
@@ -6553,6 +6617,10 @@
    "n": "Old Republic International",
    "type": "EQUITY_STANDARD"
   },
+  "OSCR": {
+   "n": "Oscar Health, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "OSIS": {
    "n": "OSI Systems",
    "type": "EQUITY_STANDARD"
@@ -6595,6 +6663,10 @@
   },
   "OVV": {
    "n": "Ovintiv",
+   "type": "EQUITY_STANDARD"
+  },
+  "OWL": {
+   "n": "Blue Owl Capital Inc.",
    "type": "EQUITY_STANDARD"
   },
   "OXM": {
@@ -6796,6 +6868,10 @@
   "PGJ": {
    "n": "Invesco Golden Dragon China ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PGNY": {
+   "n": "Progyny, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "PGX": {
    "n": "Invesco Preferred",
@@ -7981,12 +8057,20 @@
    "n": "iShares 0-3 Month Treasury Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "SGRY": {
+   "n": "Surgery Partners, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SH": {
    "n": "ProShares Short S&P500",
    "type": "ETF_PASS_THROUGH"
   },
   "SHAK": {
    "n": "Shake Shack",
+   "type": "EQUITY_STANDARD"
+  },
+  "SHC": {
+   "n": "Sotera Health Company",
    "type": "EQUITY_STANDARD"
   },
   "SHLD": {
@@ -8533,8 +8617,16 @@
    "n": "Shutterstock",
    "type": "EQUITY_STANDARD"
   },
+  "STAA": {
+   "n": "STAAR Surgical Company",
+   "type": "EQUITY_STANDARD"
+  },
   "STBA": {
    "n": "S&T Bancorp, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "STC": {
+   "n": "Stewart Information Services Corporation",
    "type": "EQUITY_STANDARD"
   },
   "STIP": {
@@ -9569,6 +9661,10 @@
    "n": "Vera Bradley",
    "type": "EQUITY_STANDARD"
   },
+  "VREX": {
+   "n": "Varex Imaging Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "VRNS": {
    "n": "Varonis Systems",
    "type": "EQUITY_STANDARD"
@@ -9841,6 +9937,10 @@
    "n": "Watsco",
    "type": "EQUITY_STANDARD"
   },
+  "WT": {
+   "n": "WisdomTree, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "WTAI": {
    "n": "WisdomTree Artificial Intelligence and Innovation Fund",
    "type": "ETF_PASS_THROUGH"
@@ -9852,6 +9952,10 @@
   "WTI": {
    "n": "W&T Offshore",
    "type": "EQUITY_STANDARD"
+  },
+  "WTM": {
+   "n": "White Mountains Insurance Group, Ltd.",
+   "type": "ADR_VARIABLE"
   },
   "WTRG": {
    "n": "Essential Utilities",
