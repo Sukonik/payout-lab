@@ -833,6 +833,10 @@
    "n": "AZZ Inc.",
    "type": "EQUITY_STANDARD"
   },
+  "B": {
+   "n": "Barrick Mining Corporation",
+   "type": "ADR_VARIABLE"
+  },
   "BAB": {
    "n": "Invesco Taxable Municipal Bond ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1705,6 +1709,10 @@
    "n": "Clearfield",
    "type": "EQUITY_STANDARD"
   },
+  "CLH": {
+   "n": "Clean Harbors, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CLIP": {
    "n": "Global X 1-3 Month T-Bill ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1752,6 +1760,10 @@
   "CMP": {
    "n": "Compass Minerals",
    "type": "EQUITY_STANDARD"
+  },
+  "CMPR": {
+   "n": "Cimpress plc",
+   "type": "ADR_VARIABLE"
   },
   "CNBS": {
    "n": "Amplify Seymour Cannabis ETF",
@@ -1896,6 +1908,10 @@
   "CQQQ": {
    "n": "Invesco China Technology",
    "type": "ETF_PASS_THROUGH"
+  },
+  "CR": {
+   "n": "Crane Company",
+   "type": "EQUITY_STANDARD"
   },
   "CRAI": {
    "n": "CRA International",
@@ -2159,6 +2175,10 @@
   },
   "DC": {
    "n": "Dakota Gold Corp.",
+   "type": "EQUITY_STANDARD"
+  },
+  "DCI": {
+   "n": "Donaldson Company, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "DCO": {
@@ -2763,6 +2783,10 @@
   },
   "ENR": {
    "n": "Energizer Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "ENS": {
+   "n": "EnerSys",
    "type": "EQUITY_STANDARD"
   },
   "ENSG": {
@@ -3385,6 +3409,10 @@
    "n": "SPDR Bloomberg Investment Grade Floating Rate ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FLS": {
+   "n": "Flowserve Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "FLSP": {
    "n": "Franklin Systematic Style Premia ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3833,6 +3861,10 @@
    "n": "Gerdau S.A.",
    "type": "ADR_VARIABLE"
   },
+  "GGG": {
+   "n": "Graco Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "GH": {
    "n": "Guardant Health",
    "type": "EQUITY_STANDARD"
@@ -4044,6 +4076,10 @@
   "GSY": {
    "n": "Invesco Ultra Short Duration ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "GTES": {
+   "n": "Gates Industrial Corporation plc",
+   "type": "ADR_VARIABLE"
   },
   "GTLB": {
    "n": "GitLab",
@@ -4315,6 +4351,10 @@
   },
   "HUBS": {
    "n": "HubSpot",
+   "type": "EQUITY_STANDARD"
+  },
+  "HURN": {
+   "n": "Huron Consulting Group Inc.",
    "type": "EQUITY_STANDARD"
   },
   "HUT": {
@@ -4899,6 +4939,10 @@
   },
   "ITRN": {
    "n": "Ituran Location and Control",
+   "type": "EQUITY_STANDARD"
+  },
+  "ITT": {
+   "n": "ITT Inc.",
    "type": "EQUITY_STANDARD"
   },
   "ITUB": {
@@ -5857,6 +5901,10 @@
    "n": "M/I Homes",
    "type": "EQUITY_STANDARD"
   },
+  "MIDD": {
+   "n": "The Middleby Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "MINT": {
    "n": "PIMCO Enhanced Short Maturity Active",
    "type": "ETF_PASS_THROUGH"
@@ -5999,6 +6047,10 @@
   },
   "MSGE": {
    "n": "Madison Square Garden Entertainment",
+   "type": "EQUITY_STANDARD"
+  },
+  "MSM": {
+   "n": "MSC Industrial Direct Co., Inc.",
    "type": "EQUITY_STANDARD"
   },
   "MSTR": {
@@ -6389,6 +6441,10 @@
    "n": "Envista Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "NVT": {
+   "n": "nVent Electric plc",
+   "type": "ADR_VARIABLE"
+  },
   "NVTS": {
    "n": "Navitas Semiconductor",
    "type": "EQUITY_STANDARD"
@@ -6411,6 +6467,10 @@
   },
   "NWN": {
    "n": "Northwest Natural Holding",
+   "type": "EQUITY_STANDARD"
+  },
+  "NX": {
+   "n": "Quanex Building Products Corporation",
    "type": "EQUITY_STANDARD"
   },
   "NXDT": {
@@ -7609,6 +7669,10 @@
    "n": "Renasant Corporation",
    "type": "EQUITY_STANDARD"
   },
+  "ROAD": {
+   "n": "Construction Partners, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ROBO": {
    "n": "ROBO Global Robotics and Automation",
    "type": "ETF_PASS_THROUGH"
@@ -7671,6 +7735,10 @@
   },
   "RRR": {
    "n": "Red Rock Resorts",
+   "type": "EQUITY_STANDARD"
+  },
+  "RRX": {
+   "n": "Regal Rexnord Corporation",
    "type": "EQUITY_STANDARD"
   },
   "RS": {
@@ -7772,6 +7840,10 @@
   "RXI": {
    "n": "iShares Global Consumer Discretionary ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "RXO": {
+   "n": "RXO, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "RXRX": {
    "n": "Recursion Pharmaceuticals, Inc.",
@@ -8985,6 +9057,10 @@
    "n": "Turning Point Brands",
    "type": "EQUITY_STANDARD"
   },
+  "TPC": {
+   "n": "Tutor Perini Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "TPG": {
    "n": "TPG Inc.",
    "type": "EQUITY_STANDARD"
@@ -9784,6 +9860,10 @@
   "WCBR": {
    "n": "WisdomTree Cybersecurity Fund",
    "type": "ETF_PASS_THROUGH"
+  },
+  "WCC": {
+   "n": "WESCO International, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "WCLD": {
    "n": "WisdomTree Cloud Computing",
