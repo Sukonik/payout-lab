@@ -201,6 +201,10 @@
    "n": "Assured Guaranty Ltd.",
    "type": "ADR_VARIABLE"
   },
+  "AGRO": {
+   "n": "Adecoagro S.A.",
+   "type": "ADR_VARIABLE"
+  },
   "AGX": {
    "n": "Argan",
    "type": "EQUITY_STANDARD"
@@ -1284,6 +1288,10 @@
   "BSV": {
    "n": "Vanguard Short-Term Bond",
    "type": "ETF_PASS_THROUGH"
+  },
+  "BSY": {
+   "n": "Bentley Systems, Incorporated",
+   "type": "EQUITY_STANDARD"
   },
   "BTCO": {
    "n": "Invesco Galaxy Bitcoin",
@@ -4181,6 +4189,10 @@
    "n": "Healthcare Services Group",
    "type": "EQUITY_STANDARD"
   },
+  "HE": {
+   "n": "Hawaiian Electric Industries, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "HEDJ": {
    "n": "WisdomTree Europe Hedged Equity",
    "type": "ETF_PASS_THROUGH"
@@ -5577,6 +5589,10 @@
    "n": "Levi Strauss",
    "type": "EQUITY_STANDARD"
   },
+  "LFUS": {
+   "n": "Littelfuse, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "LGIH": {
    "n": "LGI Homes",
    "type": "EQUITY_STANDARD"
@@ -5839,6 +5855,10 @@
   },
   "MDGL": {
    "n": "Madrigal Pharmaceuticals",
+   "type": "EQUITY_STANDARD"
+  },
+  "MDU": {
+   "n": "MDU Resources Group, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "MDY": {
@@ -9280,6 +9300,10 @@
   "UIVM": {
    "n": "USAA MSCI International Value Momentum ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "UL": {
+   "n": "Unilever PLC",
+   "type": "ADR_VARIABLE"
   },
   "ULCC": {
    "n": "Frontier Group Holdings",
