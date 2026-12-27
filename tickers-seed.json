@@ -129,6 +129,10 @@
    "n": "Adaptive Biotechnologies",
    "type": "EQUITY_STANDARD"
   },
+  "ADT": {
+   "n": "ADT Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ADTN": {
    "n": "ADTRAN Holdings",
    "type": "EQUITY_STANDARD"
@@ -612,6 +616,10 @@
   "ASC": {
    "n": "Ardmore Shipping",
    "type": "ADR_VARIABLE"
+  },
+  "ASH": {
+   "n": "Ashland Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "ASHR": {
    "n": "Xtrackers Harvest CSI 300 China A-Shares",
@@ -1477,8 +1485,16 @@
    "n": "Commerce Bancshares",
    "type": "EQUITY_STANDARD"
   },
+  "CBT": {
+   "n": "Cabot Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "CBU": {
    "n": "Community Financial System",
+   "type": "EQUITY_STANDARD"
+  },
+  "CC": {
+   "n": "The Chemours Company",
    "type": "EQUITY_STANDARD"
   },
   "CCJ": {
@@ -1519,6 +1535,10 @@
   },
   "CDRE": {
    "n": "Cadre Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "CE": {
+   "n": "Celanese Corporation",
    "type": "EQUITY_STANDARD"
   },
   "CECO": {
@@ -1792,6 +1812,10 @@
   "CNO": {
    "n": "CNO Financial Group",
    "type": "EQUITY_STANDARD"
+  },
+  "CNQ": {
+   "n": "Canadian Natural Resources Limited",
+   "type": "ADR_VARIABLE"
   },
   "CNRG": {
    "n": "SPDR S&P Kensho Clean Power ETF",
@@ -2072,6 +2096,10 @@
   "CVCO": {
    "n": "Cavco Industries",
    "type": "EQUITY_STANDARD"
+  },
+  "CVE": {
+   "n": "Cenovus Energy Inc.",
+   "type": "ADR_VARIABLE"
   },
   "CVI": {
    "n": "CVR Energy",
@@ -2764,6 +2792,10 @@
   "EMLP": {
    "n": "First Trust North American Energy Infrastructure Fund",
    "type": "ETF_PASS_THROUGH"
+  },
+  "EMN": {
+   "n": "Eastman Chemical Company",
+   "type": "EQUITY_STANDARD"
   },
   "EMQQ": {
    "n": "EMQQ Emerging Markets Internet & Ecommerce ETF",
@@ -4365,6 +4397,10 @@
    "n": "HubSpot",
    "type": "EQUITY_STANDARD"
   },
+  "HUN": {
+   "n": "Huntsman Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "HURN": {
    "n": "Huron Consulting Group Inc.",
    "type": "EQUITY_STANDARD"
@@ -4768,6 +4804,10 @@
   "IMKTA": {
    "n": "Ingles Markets",
    "type": "EQUITY_STANDARD"
+  },
+  "IMO": {
+   "n": "Imperial Oil Limited",
+   "type": "ADR_VARIABLE"
   },
   "IMTM": {
    "n": "iShares MSCI Intl Momentum Factor ETF",
@@ -5884,6 +5924,10 @@
   "MELI": {
    "n": "MercadoLibre",
    "type": "EQUITY_STANDARD"
+  },
+  "MEOH": {
+   "n": "Methanex Corporation",
+   "type": "ADR_VARIABLE"
   },
   "METC": {
    "n": "Ramaco Resources",
@@ -7869,6 +7913,10 @@
    "n": "Recursion Pharmaceuticals, Inc.",
    "type": "EQUITY_STANDARD"
   },
+  "RYAM": {
+   "n": "Rayonier Advanced Materials Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "RYAN": {
    "n": "Ryan Specialty Holdings",
    "type": "EQUITY_STANDARD"
@@ -8304,6 +8352,10 @@
   "SLV": {
    "n": "iShares Silver Trust",
    "type": "ETF_PASS_THROUGH"
+  },
+  "SLVM": {
+   "n": "Sylvamo Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "SLVP": {
    "n": "iShares MSCI Global Silver and Metals Miners ETF",
@@ -8757,6 +8809,10 @@
    "n": "Starwood Property Trust",
    "type": "EQUITY_STANDARD"
   },
+  "SU": {
+   "n": "Suncor Energy Inc.",
+   "type": "ADR_VARIABLE"
+  },
   "SUB": {
    "n": "iShares Short-Term National Muni Bond",
    "type": "ETF_PASS_THROUGH"
@@ -9140,6 +9196,10 @@
   "TRTX": {
    "n": "TPG RE Finance Trust",
    "type": "EQUITY_STANDARD"
+  },
+  "TS": {
+   "n": "Tenaris S.A.",
+   "type": "ADR_VARIABLE"
   },
   "TSAT": {
    "n": "Telesat",
