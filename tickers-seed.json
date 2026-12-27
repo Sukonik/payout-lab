@@ -993,6 +993,10 @@
    "n": "Bread Financial",
    "type": "EQUITY_STANDARD"
   },
+  "BFS": {
+   "n": "Saul Centers, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "BGC": {
    "n": "BGC Group",
    "type": "EQUITY_STANDARD"
@@ -2953,6 +2957,10 @@
    "n": "Esquire Financial Holdings",
    "type": "EQUITY_STANDARD"
   },
+  "ESRT": {
+   "n": "Empire State Realty Trust, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ESTC": {
    "n": "Elastic",
    "type": "EQUITY_STANDARD"
@@ -4251,6 +4259,10 @@
   },
   "HGV": {
    "n": "Hilton Grand Vacations",
+   "type": "EQUITY_STANDARD"
+  },
+  "HHH": {
+   "n": "Howard Hughes Holdings Inc.",
    "type": "EQUITY_STANDARD"
   },
   "HIMS": {
@@ -8805,6 +8817,10 @@
    "n": "Strattec Security",
    "type": "EQUITY_STANDARD"
   },
+  "STRW": {
+   "n": "Strawberry Fields REIT, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "STWD": {
    "n": "Starwood Property Trust",
    "type": "EQUITY_STANDARD"
@@ -8916,6 +8932,10 @@
   "TCAF": {
    "n": "T. Rowe Price Capital Appreciation Equity ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "TCI": {
+   "n": "Transcontinental Realty Investors, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "TCOM": {
    "n": "Trip.com Group",
