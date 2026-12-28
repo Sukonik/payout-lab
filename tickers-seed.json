@@ -49,6 +49,10 @@
    "n": "ABM Industries",
    "type": "EQUITY_STANDARD"
   },
+  "ABVX": {
+   "n": "Abivax SA",
+   "type": "ADR_VARIABLE"
+  },
   "ACAD": {
    "n": "ACADIA Pharmaceuticals",
    "type": "EQUITY_STANDARD"
@@ -191,6 +195,10 @@
   },
   "AGI": {
    "n": "Alamos Gold",
+   "type": "EQUITY_STANDARD"
+  },
+  "AGIO": {
+   "n": "Agios Pharmaceuticals, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "AGM": {
@@ -360,6 +368,10 @@
   "AMLP": {
    "n": "Alerian MLP",
    "type": "ETF_PASS_THROUGH"
+  },
+  "AMLX": {
+   "n": "Amylyx Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "AMN": {
    "n": "AMN Healthcare Services",
@@ -597,6 +609,10 @@
    "n": "Artesian Resources",
    "type": "EQUITY_STANDARD"
   },
+  "ARVN": {
+   "n": "Arvinas, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ARW": {
    "n": "Arrow Electronics",
    "type": "EQUITY_STANDARD"
@@ -703,6 +719,10 @@
   },
   "AUGO": {
    "n": "Aura Minerals Inc.",
+   "type": "ADR_VARIABLE"
+  },
+  "AUPH": {
+   "n": "Aurinia Pharmaceuticals Inc.",
    "type": "ADR_VARIABLE"
   },
   "AUR": {
@@ -1039,6 +1059,10 @@
   },
   "BHR": {
    "n": "Braemar Hotels & Resorts",
+   "type": "EQUITY_STANDARD"
+  },
+  "BHVN": {
+   "n": "Biohaven Ltd.",
    "type": "EQUITY_STANDARD"
   },
   "BIDU": {
@@ -1757,6 +1781,10 @@
    "n": "Chatham Lodging Trust",
    "type": "EQUITY_STANDARD"
   },
+  "CLDX": {
+   "n": "Celldex Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CLF": {
    "n": "Cleveland-Cliffs",
    "type": "EQUITY_STANDARD"
@@ -1819,6 +1847,10 @@
   },
   "CMPR": {
    "n": "Cimpress plc",
+   "type": "ADR_VARIABLE"
+  },
+  "CMPS": {
+   "n": "COMPASS Pathways plc",
    "type": "ADR_VARIABLE"
   },
   "CNBS": {
@@ -2665,6 +2697,10 @@
    "n": "Dycom Industries",
    "type": "EQUITY_STANDARD"
   },
+  "DYN": {
+   "n": "Dyne Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "DYNF": {
    "n": "BlackRock US Equity Factor Rotation ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2821,6 +2857,10 @@
    "n": "Equity LifeStyle Properties",
    "type": "EQUITY_STANDARD"
   },
+  "ELVN": {
+   "n": "Enliven Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "EMB": {
    "n": "iShares JP Morgan USD Emerging Markets Bond",
    "type": "ETF_PASS_THROUGH"
@@ -2956,6 +2996,10 @@
   "EQX": {
    "n": "Equinox Gold Corp.",
    "type": "ADR_VARIABLE"
+  },
+  "ERAS": {
+   "n": "Erasca, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "ERO": {
    "n": "Ero Copper",
@@ -4889,6 +4933,10 @@
    "n": "International Money Express",
    "type": "EQUITY_STANDARD"
   },
+  "INBX": {
+   "n": "Inhibrx Biosciences, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "INDA": {
    "n": "iShares MSCI India",
    "type": "ETF_PASS_THROUGH"
@@ -5961,6 +6009,10 @@
    "n": "Malibu Boats",
    "type": "EQUITY_STANDARD"
   },
+  "MBX": {
+   "n": "MBX Biosciences, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "MC": {
    "n": "Moelis & Company",
    "type": "EQUITY_STANDARD"
@@ -6441,6 +6493,10 @@
    "n": "New Jersey Resources",
    "type": "EQUITY_STANDARD"
   },
+  "NKTR": {
+   "n": "Nektar Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
   "NL": {
    "n": "NL Industries",
    "type": "EQUITY_STANDARD"
@@ -6507,6 +6563,10 @@
   },
   "NRDS": {
    "n": "NerdWallet",
+   "type": "EQUITY_STANDARD"
+  },
+  "NRIX": {
+   "n": "Nurix Therapeutics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "NSIT": {
@@ -6843,6 +6903,10 @@
   },
   "ORI": {
    "n": "Old Republic International",
+   "type": "EQUITY_STANDARD"
+  },
+  "ORIC": {
+   "n": "ORIC Pharmaceuticals, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "OSCR": {
@@ -7281,6 +7345,10 @@
    "n": "Permian Resources",
    "type": "EQUITY_STANDARD"
   },
+  "PRAX": {
+   "n": "Praxis Precision Medicines, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "PRCH": {
    "n": "Porch Group, Inc.",
    "type": "EQUITY_STANDARD"
@@ -7332,6 +7400,10 @@
   "PRNT": {
    "n": "ARK 3D Printing",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PRTA": {
+   "n": "Prothena Corporation plc",
+   "type": "ADR_VARIABLE"
   },
   "PRVA": {
    "n": "Privia Health Group",
@@ -7428,6 +7500,10 @@
   "PTF": {
    "n": "Invesco Dorsey Wright Technology Momentum ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PTGX": {
+   "n": "Protagonist Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "PTH": {
    "n": "Invesco Healthcare Select Tilt ETF",
@@ -7749,6 +7825,10 @@
    "n": "Royal Gold",
    "type": "EQUITY_STANDARD"
   },
+  "RGNX": {
+   "n": "REGENXBIO Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "RGR": {
    "n": "Sturm Ruger",
    "type": "EQUITY_STANDARD"
@@ -7803,6 +7883,10 @@
   },
   "RKLB": {
    "n": "Rocket Lab",
+   "type": "EQUITY_STANDARD"
+  },
+  "RLAY": {
+   "n": "Relay Therapeutics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "RLI": {
@@ -7993,6 +8077,10 @@
    "n": "Revolve Group",
    "type": "EQUITY_STANDARD"
   },
+  "RVMD": {
+   "n": "Revolution Medicines, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "RWJ": {
    "n": "Invesco S&P SmallCap 600 Revenue ETF",
    "type": "ETF_PASS_THROUGH"
@@ -8087,6 +8175,10 @@
   },
   "SAM": {
    "n": "Boston Beer",
+   "type": "EQUITY_STANDARD"
+  },
+  "SANA": {
+   "n": "Sana Biotechnology, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "SANM": {
@@ -8573,6 +8665,10 @@
    "n": "Snap",
    "type": "EQUITY_STANDARD"
   },
+  "SNDX": {
+   "n": "Syndax Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SNOW": {
    "n": "Snowflake",
    "type": "EQUITY_STANDARD"
@@ -8584,6 +8680,10 @@
   "SNX": {
    "n": "TD Synnex",
    "type": "EQUITY_STANDARD"
+  },
+  "SNY": {
+   "n": "Sanofi",
+   "type": "ADR_VARIABLE"
   },
   "SOCL": {
    "n": "Global X Social Media",
@@ -8913,6 +9013,10 @@
    "n": "Scorpio Tankers",
    "type": "ADR_VARIABLE"
   },
+  "STOK": {
+   "n": "Stoke Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "STRA": {
    "n": "Strategic Education",
    "type": "EQUITY_STANDARD"
@@ -8999,6 +9103,10 @@
   },
   "SYPR": {
    "n": "Sypris Solutions",
+   "type": "EQUITY_STANDARD"
+  },
+  "SYRE": {
+   "n": "Spyre Therapeutics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "TAK": {
@@ -9229,6 +9337,10 @@
    "n": "TriNet Group",
    "type": "EQUITY_STANDARD"
   },
+  "TNGX": {
+   "n": "Tango Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "TNK": {
    "n": "Teekay Tankers",
    "type": "ADR_VARIABLE"
@@ -9411,6 +9523,10 @@
   },
   "TXRH": {
    "n": "Texas Roadhouse",
+   "type": "EQUITY_STANDARD"
+  },
+  "TYRA": {
+   "n": "Tyra Biosciences, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "U": {
@@ -10296,6 +10412,10 @@
   "XDTE": {
    "n": "Roundhill S&P 500 0DTE Covered Call Strategy",
    "type": "ETF_PASS_THROUGH"
+  },
+  "XENE": {
+   "n": "Xenon Pharmaceuticals Inc.",
+   "type": "ADR_VARIABLE"
   },
   "XES": {
    "n": "SPDR S&P Oil and Gas Equipment and Services",
