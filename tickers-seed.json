@@ -405,6 +405,10 @@
    "n": "AutoNation",
    "type": "EQUITY_STANDARD"
   },
+  "ANAB": {
+   "n": "AnaptysBio, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ANDE": {
    "n": "The Andersons",
    "type": "EQUITY_STANDARD"
@@ -837,6 +841,10 @@
    "n": "Acuity Inc.",
    "type": "EQUITY_STANDARD"
   },
+  "AZN": {
+   "n": "AstraZeneca PLC",
+   "type": "ADR_VARIABLE"
+  },
   "AZTA": {
    "n": "Azenta, Inc.",
    "type": "EQUITY_STANDARD"
@@ -925,6 +933,10 @@
    "n": "JPMorgan BetaBuilders International Equity",
    "type": "ETF_PASS_THROUGH"
   },
+  "BBIO": {
+   "n": "BridgeBio Pharma, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "BBJP": {
    "n": "JPMorgan BetaBuilders Japan",
    "type": "ETF_PASS_THROUGH"
@@ -963,6 +975,10 @@
   },
   "BCPC": {
    "n": "Balchem Corporation",
+   "type": "EQUITY_STANDARD"
+  },
+  "BCRX": {
+   "n": "BioCryst Pharmaceuticals, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "BDC": {
@@ -1172,6 +1188,10 @@
   "BNO": {
    "n": "United States Brent Oil Fund",
    "type": "ETF_PASS_THROUGH"
+  },
+  "BNTX": {
+   "n": "BioNTech SE",
+   "type": "ADR_VARIABLE"
   },
   "BOAT": {
    "n": "SonicShares Global Shipping ETF",
@@ -1605,6 +1625,10 @@
    "n": "Capital Group Dividend Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "CGEM": {
+   "n": "Cullinan Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CGGO": {
    "n": "Capital Group Global Growth Equity ETF",
    "type": "ETF_PASS_THROUGH"
@@ -1847,6 +1871,10 @@
   },
   "COCO": {
    "n": "Vita Coco Company",
+   "type": "EQUITY_STANDARD"
+  },
+  "COGT": {
+   "n": "Cogent Biosciences, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "COHR": {
@@ -2143,6 +2171,10 @@
   },
   "CXW": {
    "n": "CoreCivic",
+   "type": "EQUITY_STANDARD"
+  },
+  "CYTK": {
+   "n": "Cytokinetics, Incorporated",
    "type": "EQUITY_STANDARD"
   },
   "CZR": {
@@ -2479,6 +2511,10 @@
   },
   "DMRC": {
    "n": "Digimarc",
+   "type": "EQUITY_STANDARD"
+  },
+  "DNLI": {
+   "n": "Denali Therapeutics Inc.",
    "type": "EQUITY_STANDARD"
   },
   "DNN": {
@@ -3269,6 +3305,10 @@
    "n": "Fidelity Momentum Factor ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FDMT": {
+   "n": "4D Molecular Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "FDN": {
    "n": "First Trust Dow Jones Internet Index",
    "type": "ETF_PASS_THROUGH"
@@ -3973,6 +4013,10 @@
    "n": "Corning",
    "type": "EQUITY_STANDARD"
   },
+  "GMAB": {
+   "n": "Genmab A/S",
+   "type": "ADR_VARIABLE"
+  },
   "GMED": {
    "n": "Globus Medical",
    "type": "EQUITY_STANDARD"
@@ -4116,6 +4160,10 @@
   "GSIT": {
    "n": "GSI Technology",
    "type": "EQUITY_STANDARD"
+  },
+  "GSK": {
+   "n": "GSK plc",
+   "type": "ADR_VARIABLE"
   },
   "GSLC": {
    "n": "Goldman Sachs ActiveBeta US Large Cap Equity ETF",
@@ -4649,6 +4697,10 @@
    "n": "iShares U.S. Utilities ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "IDYA": {
+   "n": "IDEAYA Biosciences, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "IE": {
    "n": "Ivanhoe Electric",
    "type": "EQUITY_STANDARD"
@@ -4817,6 +4869,10 @@
    "n": "Ingles Markets",
    "type": "EQUITY_STANDARD"
   },
+  "IMNM": {
+   "n": "Immunome, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "IMO": {
    "n": "Imperial Oil Limited",
    "type": "ADR_VARIABLE"
@@ -4824,6 +4880,10 @@
   "IMTM": {
    "n": "iShares MSCI Intl Momentum Factor ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "IMVT": {
+   "n": "Immunovant, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "IMXI": {
    "n": "International Money Express",
@@ -4865,6 +4925,10 @@
    "n": "Inseego",
    "type": "EQUITY_STANDARD"
   },
+  "INSM": {
+   "n": "Insmed Incorporated",
+   "type": "EQUITY_STANDARD"
+  },
   "INSP": {
    "n": "Inspire Medical Systems",
    "type": "EQUITY_STANDARD"
@@ -4903,6 +4967,10 @@
   },
   "IOT": {
    "n": "Samsara",
+   "type": "EQUITY_STANDARD"
+  },
+  "IOVA": {
+   "n": "Iovance Biotherapeutics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "IPAC": {
@@ -5533,6 +5601,10 @@
    "n": "Kratos Defense & Security Solutions",
    "type": "EQUITY_STANDARD"
   },
+  "KURA": {
+   "n": "Kura Oncology, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "KVYO": {
    "n": "Klaviyo",
    "type": "EQUITY_STANDARD"
@@ -5548,6 +5620,10 @@
   "KXI": {
    "n": "iShares Global Consumer Staples ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "KYMR": {
+   "n": "Kymera Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "LABU": {
    "n": "Direxion Daily S&P Biotech Bull 3X Shares",
@@ -5748,6 +5824,10 @@
   "LQD": {
    "n": "iShares iBoxx Investment Grade Corporate Bond",
    "type": "ETF_PASS_THROUGH"
+  },
+  "LQDA": {
+   "n": "Liquidia Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "LQDH": {
    "n": "iShares Interest Rate Hedged Corporate Bond ETF",
@@ -5984,6 +6064,10 @@
   "MINT": {
    "n": "PIMCO Enhanced Short Maturity Active",
    "type": "ETF_PASS_THROUGH"
+  },
+  "MIRM": {
+   "n": "Mirum Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "MITK": {
    "n": "Mitek Systems",
@@ -6501,6 +6585,10 @@
    "n": "Nuveen ESG Small-Cap ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "NVAX": {
+   "n": "Novavax, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "NVDY": {
    "n": "YieldMax NVDA Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
@@ -6512,6 +6600,10 @@
   "NVO": {
    "n": "Novo Nordisk",
    "type": "EQUITY_STANDARD"
+  },
+  "NVS": {
+   "n": "Novartis AG",
+   "type": "ADR_VARIABLE"
   },
   "NVST": {
    "n": "Envista Holdings",
@@ -6911,6 +7003,10 @@
   },
   "PCTY": {
    "n": "Paylocity Holding",
+   "type": "EQUITY_STANDARD"
+  },
+  "PCVX": {
+   "n": "Vaxcyte, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "PCY": {
@@ -7557,6 +7653,10 @@
    "n": "Ready Capital Corporation",
    "type": "EQUITY_STANDARD"
   },
+  "RCKT": {
+   "n": "Rocket Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "RDIV": {
    "n": "Invesco S&P Ultra Dividend Revenue ETF",
    "type": "ETF_PASS_THROUGH"
@@ -7727,6 +7827,10 @@
   },
   "RMR": {
    "n": "RMR Group",
+   "type": "EQUITY_STANDARD"
+  },
+  "RNA": {
+   "n": "Avidity Biosciences, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "RNG": {
@@ -8425,6 +8529,10 @@
    "n": "iShares Russell 2500 ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "SMMT": {
+   "n": "Summit Therapeutics Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SMMV": {
    "n": "iShares MSCI USA Small-Cap Min Vol Factor ETF",
    "type": "ETF_PASS_THROUGH"
@@ -8913,6 +9021,10 @@
    "n": "Molson Coors Beverage",
    "type": "EQUITY_STANDARD"
   },
+  "TARS": {
+   "n": "Tarsus Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "TASK": {
    "n": "TaskUs",
    "type": "EQUITY_STANDARD"
@@ -9016,6 +9128,10 @@
   "TGS": {
    "n": "Transportadora de Gas del Sur",
    "type": "ADR_VARIABLE"
+  },
+  "TGTX": {
+   "n": "TG Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "THC": {
    "n": "Tenet Healthcare",
@@ -9272,6 +9388,10 @@
   "TUYA": {
    "n": "Tuya",
    "type": "ADR_VARIABLE"
+  },
+  "TVTX": {
+   "n": "Travere Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "TW": {
    "n": "Tradeweb Markets",
