@@ -529,6 +529,10 @@
    "n": "Ardent Health, Inc.",
    "type": "EQUITY_STANDARD"
   },
+  "ARDX": {
+   "n": "Ardelyx, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ARGT": {
    "n": "Global X MSCI Argentina",
    "type": "ETF_PASS_THROUGH"
@@ -2045,6 +2049,10 @@
    "n": "Comstock Resources",
    "type": "EQUITY_STANDARD"
   },
+  "CRMD": {
+   "n": "CorMedix Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CRNC": {
    "n": "Cerence",
    "type": "EQUITY_STANDARD"
@@ -3173,6 +3181,10 @@
    "n": "iShares MSCI Taiwan",
    "type": "ETF_PASS_THROUGH"
   },
+  "EWTX": {
+   "n": "Edgewise Therapeutics, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "EWU": {
    "n": "iShares MSCI United Kingdom",
    "type": "ETF_PASS_THROUGH"
@@ -4133,6 +4145,10 @@
    "n": "iShares US Treasury Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "GPCR": {
+   "n": "Structure Therapeutics Inc.",
+   "type": "ADR_VARIABLE"
+  },
   "GPI": {
    "n": "Group 1 Automotive",
    "type": "EQUITY_STANDARD"
@@ -4651,6 +4667,10 @@
   },
   "IBP": {
    "n": "Installed Building Products",
+   "type": "EQUITY_STANDARD"
+  },
+  "IBRX": {
+   "n": "ImmunityBio, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "IBTA": {
@@ -5315,6 +5335,10 @@
   },
   "JACK": {
    "n": "Jack in the Box",
+   "type": "EQUITY_STANDARD"
+  },
+  "JANX": {
+   "n": "Janux Therapeutics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "JAZZ": {
@@ -6181,6 +6205,10 @@
    "n": "monday.com",
    "type": "ADR_VARIABLE"
   },
+  "MNKD": {
+   "n": "MannKind Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "MNRO": {
    "n": "Monro",
    "type": "EQUITY_STANDARD"
@@ -6355,6 +6383,10 @@
   },
   "MYE": {
    "n": "Myers Industries",
+   "type": "EQUITY_STANDARD"
+  },
+  "MYGN": {
+   "n": "Myriad Genetics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "MYRG": {
@@ -6645,6 +6677,10 @@
    "n": "Nuveen ESG Small-Cap ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "NUVB": {
+   "n": "Nuvation Bio Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "NVAX": {
    "n": "Novavax, Inc.",
    "type": "EQUITY_STANDARD"
@@ -6753,6 +6789,10 @@
    "n": "OceanFirst Financial Corp.",
    "type": "EQUITY_STANDARD"
   },
+  "OCUL": {
+   "n": "Ocular Therapeutix, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "ODC": {
    "n": "Oil-Dri Corporation of America",
    "type": "EQUITY_STANDARD"
@@ -6815,6 +6855,10 @@
   },
   "OLLI": {
    "n": "Ollie's Bargain Outlet",
+   "type": "EQUITY_STANDARD"
+  },
+  "OLMA": {
+   "n": "Olema Pharmaceuticals, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "OLN": {
@@ -7172,6 +7216,10 @@
   "PGX": {
    "n": "Invesco Preferred",
    "type": "ETF_PASS_THROUGH"
+  },
+  "PHAT": {
+   "n": "Phathom Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "PHDG": {
    "n": "Invesco S&P 500 Downside Hedged ETF",
@@ -8829,6 +8877,10 @@
    "n": "Spotify",
    "type": "EQUITY_STANDARD"
   },
+  "SPRY": {
+   "n": "ARS Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SPSB": {
    "n": "SPDR Portfolio Short Term Corporate Bond",
    "type": "ETF_PASS_THROUGH"
@@ -8947,6 +8999,10 @@
   },
   "SRPT": {
    "n": "Sarepta Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
+  "SRRK": {
+   "n": "Scholar Rock Holding Corporation",
    "type": "EQUITY_STANDARD"
   },
   "SRVR": {
@@ -9297,6 +9353,10 @@
    "n": "iShares 20+ Year Treasury Bond BuyWrite Strategy ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "TLX": {
+   "n": "Telix Pharmaceuticals Limited",
+   "type": "ADR_VARIABLE"
+  },
   "TLYS": {
    "n": "Tilly's",
    "type": "EQUITY_STANDARD"
@@ -9457,6 +9517,10 @@
    "n": "Tower Semiconductor Ltd.",
    "type": "ADR_VARIABLE"
   },
+  "TSHA": {
+   "n": "Taysha Gene Therapies, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "TSLY": {
    "n": "YieldMax TSLA Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
@@ -9511,6 +9575,10 @@
   },
   "TWLO": {
    "n": "Twilio",
+   "type": "EQUITY_STANDARD"
+  },
+  "TWST": {
+   "n": "Twist Bioscience Corporation",
    "type": "EQUITY_STANDARD"
   },
   "TX": {
@@ -9683,6 +9751,10 @@
   },
   "URBN": {
    "n": "Urban Outfitters",
+   "type": "EQUITY_STANDARD"
+  },
+  "URGN": {
+   "n": "UroGen Pharma Ltd.",
    "type": "EQUITY_STANDARD"
   },
   "URNM": {
@@ -9949,6 +10021,10 @@
    "n": "Vanguard S&P Small-Cap 600 Value ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "VIR": {
+   "n": "Vir Biotechnology, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "VIRC": {
    "n": "Virco Mfg",
    "type": "EQUITY_STANDARD"
@@ -10075,6 +10151,10 @@
   },
   "VRA": {
    "n": "Vera Bradley",
+   "type": "EQUITY_STANDARD"
+  },
+  "VRDN": {
+   "n": "Viridian Therapeutics, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "VREX": {
@@ -10257,6 +10337,10 @@
    "n": "Winnebago Industries",
    "type": "EQUITY_STANDARD"
   },
+  "WGS": {
+   "n": "GeneDx Holdings Corp.",
+   "type": "EQUITY_STANDARD"
+  },
   "WH": {
    "n": "Wyndham Hotels & Resorts",
    "type": "EQUITY_STANDARD"
@@ -10393,6 +10477,10 @@
    "n": "TeraWulf",
    "type": "EQUITY_STANDARD"
   },
+  "WVE": {
+   "n": "Wave Life Sciences Ltd.",
+   "type": "ADR_VARIABLE"
+  },
   "WWD": {
    "n": "Woodward, Inc.",
    "type": "EQUITY_STANDARD"
@@ -10417,9 +10505,17 @@
    "n": "Xenon Pharmaceuticals Inc.",
    "type": "ADR_VARIABLE"
   },
+  "XERS": {
+   "n": "Xeris Biopharma Holdings, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "XES": {
    "n": "SPDR S&P Oil and Gas Equipment and Services",
    "type": "ETF_PASS_THROUGH"
+  },
+  "XFOR": {
+   "n": "X4 Pharmaceuticals, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "XHB": {
    "n": "SPDR S&P Homebuilders",
