@@ -201,6 +201,10 @@
    "n": "Agios Pharmaceuticals, Inc.",
    "type": "EQUITY_STANDARD"
   },
+  "AGL": {
+   "n": "agilon health, inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "AGM": {
    "n": "Federal Agricultural Mortgage",
    "type": "EQUITY_STANDARD"
@@ -403,6 +407,10 @@
   },
   "AMSF": {
    "n": "AMERISAFE",
+   "type": "EQUITY_STANDARD"
+  },
+  "AMWL": {
+   "n": "American Well Corporation",
    "type": "EQUITY_STANDARD"
   },
   "AMZA": {
@@ -1124,6 +1132,10 @@
   "BKCH": {
    "n": "Global X Blockchain",
    "type": "ETF_PASS_THROUGH"
+  },
+  "BKD": {
+   "n": "Brookdale Senior Living Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "BKE": {
    "n": "Buckle",
@@ -2113,6 +2125,10 @@
    "n": "Carriage Services",
    "type": "EQUITY_STANDARD"
   },
+  "CTKB": {
+   "n": "Cytek Biosciences, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "CTO": {
    "n": "CTO Realty Growth",
    "type": "EQUITY_STANDARD"
@@ -2573,6 +2589,10 @@
    "n": "DigitalOcean",
    "type": "EQUITY_STANDARD"
   },
+  "DOCS": {
+   "n": "Doximity, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "DOCU": {
    "n": "Docusign",
    "type": "EQUITY_STANDARD"
@@ -2873,6 +2893,10 @@
    "n": "iShares JP Morgan USD Emerging Markets Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "EMBC": {
+   "n": "Embecta Corp.",
+   "type": "EQUITY_STANDARD"
+  },
   "EMLC": {
    "n": "VanEck J.P. Morgan EM Local Currency Bond",
    "type": "ETF_PASS_THROUGH"
@@ -2904,6 +2928,10 @@
   "ENOR": {
    "n": "iShares MSCI Norway ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "ENOV": {
+   "n": "Enovis Corporation",
+   "type": "EQUITY_STANDARD"
   },
   "ENPH": {
    "n": "Enphase Energy",
@@ -3969,6 +3997,10 @@
    "n": "Pacer Global Cash Cows Dividend ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "GDRX": {
+   "n": "GoodRx Holdings, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "GDX": {
    "n": "VanEck Gold Miners",
    "type": "ETF_PASS_THROUGH"
@@ -4289,6 +4321,10 @@
    "n": "Amplify Cybersecurity",
    "type": "ETF_PASS_THROUGH"
   },
+  "HAE": {
+   "n": "Haemonetics Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "HAFC": {
    "n": "Hanmi Financial",
    "type": "EQUITY_STANDARD"
@@ -4491,6 +4527,10 @@
   },
   "HRTG": {
    "n": "Heritage Insurance Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "HSTM": {
+   "n": "HealthStream, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "HTH": {
@@ -4980,6 +5020,10 @@
   "INGR": {
    "n": "Ingredion",
    "type": "EQUITY_STANDARD"
+  },
+  "INMD": {
+   "n": "InMode Ltd.",
+   "type": "ADR_VARIABLE"
   },
   "INN": {
    "n": "Summit Hotel Properties",
@@ -5789,6 +5833,14 @@
    "n": "Levi Strauss",
    "type": "EQUITY_STANDARD"
   },
+  "LFMD": {
+   "n": "LifeMD, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "LFST": {
+   "n": "LifeStance Health Group, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "LFUS": {
    "n": "Littelfuse, Inc.",
    "type": "EQUITY_STANDARD"
@@ -6057,6 +6109,10 @@
    "n": "Mercury General",
    "type": "EQUITY_STANDARD"
   },
+  "MD": {
+   "n": "Pediatrix Medical Group, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "MDB": {
    "n": "MongoDB",
    "type": "EQUITY_STANDARD"
@@ -6067,6 +6123,10 @@
   },
   "MDU": {
    "n": "MDU Resources Group, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
+  "MDXG": {
+   "n": "MiMedx Group, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "MDY": {
@@ -6684,6 +6744,10 @@
   "NVAX": {
    "n": "Novavax, Inc.",
    "type": "EQUITY_STANDARD"
+  },
+  "NVCR": {
+   "n": "NovoCure Limited",
+   "type": "ADR_VARIABLE"
   },
   "NVDY": {
    "n": "YieldMax NVDA Option Income Strategy",
@@ -7343,6 +7407,10 @@
   },
   "PNRG": {
    "n": "PrimeEnergy Resources",
+   "type": "EQUITY_STANDARD"
+  },
+  "PNTG": {
+   "n": "The Pennant Group, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "POET": {
@@ -8505,6 +8573,10 @@
    "n": "iShares 0-5 Year High Yield Corporate Bond",
    "type": "ETF_PASS_THROUGH"
   },
+  "SIBN": {
+   "n": "SI-BONE, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SIG": {
    "n": "Signet Jewelers",
    "type": "EQUITY_STANDARD"
@@ -9248,6 +9320,10 @@
   "TECL": {
    "n": "Direxion Daily Technology Bull 3X Shares",
    "type": "ETF_PASS_THROUGH"
+  },
+  "TEM": {
+   "n": "Tempus AI, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "TENB": {
    "n": "Tenable Holdings",
@@ -10271,6 +10347,10 @@
   },
   "WAL": {
    "n": "Western Alliance Bancorporation",
+   "type": "EQUITY_STANDARD"
+  },
+  "WAY": {
+   "n": "Waystar Holding Corp.",
    "type": "EQUITY_STANDARD"
   },
   "WB": {
