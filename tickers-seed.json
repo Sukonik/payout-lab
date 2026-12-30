@@ -2221,6 +2221,10 @@
    "n": "California Water Service Group",
    "type": "EQUITY_STANDARD"
   },
+  "CX": {
+   "n": "CEMEX, S.A.B. de C.V.",
+   "type": "ADR_VARIABLE"
+  },
   "CXM": {
    "n": "Sprinklr",
    "type": "EQUITY_STANDARD"
@@ -3247,6 +3251,10 @@
   },
   "EXLS": {
    "n": "ExlService Holdings",
+   "type": "EQUITY_STANDARD"
+  },
+  "EXP": {
+   "n": "Eagle Materials Inc.",
    "type": "EQUITY_STANDARD"
   },
   "EXPO": {
@@ -10316,6 +10324,10 @@
   "VV": {
    "n": "Vanguard Large-Cap",
    "type": "ETF_PASS_THROUGH"
+  },
+  "VVV": {
+   "n": "Valvoline Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "VVX": {
    "n": "V2X",
