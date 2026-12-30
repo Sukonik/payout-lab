@@ -4113,6 +4113,10 @@
    "n": "Genmab A/S",
    "type": "ADR_VARIABLE"
   },
+  "GME": {
+   "n": "GameStop Corp.",
+   "type": "EQUITY_STANDARD"
+  },
   "GMED": {
    "n": "Globus Medical",
    "type": "EQUITY_STANDARD"
@@ -6761,6 +6765,10 @@
    "n": "YieldMax NVDA Option Income Strategy",
    "type": "ETF_PASS_THROUGH"
   },
+  "NVEC": {
+   "n": "NVE Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "NVMI": {
    "n": "Nova Ltd",
    "type": "ADR_VARIABLE"
@@ -8487,6 +8495,10 @@
   },
   "SF": {
    "n": "Stifel Financial",
+   "type": "EQUITY_STANDARD"
+  },
+  "SFD": {
+   "n": "Smithfield Foods, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "SFM": {
