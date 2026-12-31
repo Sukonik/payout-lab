@@ -2401,6 +2401,10 @@
    "n": "Dimensional Emerging Markets Value",
    "type": "ETF_PASS_THROUGH"
   },
+  "DFGP": {
+   "n": "Dimensional Global Core Plus Fixed Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "DFGR": {
    "n": "Dimensional Global Real Estate ETF",
    "type": "ETF_PASS_THROUGH"
@@ -2467,6 +2471,10 @@
   },
   "DFUV": {
    "n": "Dimensional US Marketwide Value",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "DFVE": {
+   "n": "DoubleLine Fortune 500 Equal Weight ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "DFVX": {
@@ -3369,6 +3377,10 @@
    "n": "Fidelity MSCI Communication Services",
    "type": "ETF_PASS_THROUGH"
   },
+  "FCOR": {
+   "n": "Fidelity Corporate Bond ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FCPT": {
    "n": "Four Corners Property Trust",
    "type": "EQUITY_STANDARD"
@@ -3409,6 +3421,10 @@
    "n": "Fidelity Dividend ETF for Rising Rates",
    "type": "ETF_PASS_THROUGH"
   },
+  "FDRV": {
+   "n": "Fidelity Electric Vehicles ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FELC": {
    "n": "Fidelity Enhanced Large Cap Core ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3416,6 +3432,10 @@
   "FELE": {
    "n": "Franklin Electric Co., Inc.",
    "type": "EQUITY_STANDARD"
+  },
+  "FEMS": {
+   "n": "First Trust Emerging Markets Small Cap AlphaDEX Fund",
+   "type": "ETF_PASS_THROUGH"
   },
   "FENY": {
    "n": "Fidelity MSCI Energy",
@@ -3477,9 +3497,17 @@
    "n": "SPDR S&P Kensho Future Security ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FIVA": {
+   "n": "Fidelity International Value Factor ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FIVE": {
    "n": "Five Below",
    "type": "EQUITY_STANDARD"
+  },
+  "FIVG": {
+   "n": "Defiance Next Gen Connectivity ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "FIVN": {
    "n": "Five9",
@@ -3499,6 +3527,10 @@
   },
   "FLAU": {
    "n": "Franklin FTSE Australia ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FLBL": {
+   "n": "Franklin Senior Loan ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "FLBR": {
@@ -3601,6 +3633,10 @@
    "n": "Franklin FTSE Switzerland ETF",
    "type": "ETF_PASS_THROUGH"
   },
+  "FLTR": {
+   "n": "VanEck Investment Grade Floating Rate ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FLTW": {
    "n": "Franklin FTSE Taiwan ETF",
    "type": "ETF_PASS_THROUGH"
@@ -3685,12 +3721,20 @@
    "n": "MicroSectors FANG+ 3X Leveraged ETN",
    "type": "ETF_PASS_THROUGH"
   },
+  "FNK": {
+   "n": "First Trust Mid Cap Value AlphaDEX Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
   "FNV": {
    "n": "Franco-Nevada",
    "type": "EQUITY_STANDARD"
   },
   "FNX": {
    "n": "First Trust Mid Cap Core AlphaDEX Fund",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FNY": {
+   "n": "First Trust Mid Cap Growth AlphaDEX Fund",
    "type": "ETF_PASS_THROUGH"
   },
   "FOR": {
@@ -3719,6 +3763,10 @@
   },
   "FPE": {
    "n": "First Trust Preferred Securities and Income ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "FPEI": {
+   "n": "First Trust Institutional Preferred Securities and Income ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "FPI": {
@@ -3772,6 +3820,10 @@
   "FRSH": {
    "n": "Freshworks",
    "type": "EQUITY_STANDARD"
+  },
+  "FSEC": {
+   "n": "Fidelity Investment Grade Securitized ETF",
+   "type": "ETF_PASS_THROUGH"
   },
   "FSLR": {
    "n": "First Solar",
