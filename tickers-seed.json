@@ -621,6 +621,10 @@
    "n": "Artesian Resources",
    "type": "EQUITY_STANDARD"
   },
+  "ARTY": {
+   "n": "iShares Future AI & Tech ETF",
+   "type": "ETF_PASS_THROUGH"
+  },
   "ARVN": {
    "n": "Arvinas, Inc.",
    "type": "EQUITY_STANDARD"
@@ -3103,6 +3107,10 @@
   },
   "ETHE": {
    "n": "Grayscale Ethereum Trust",
+   "type": "ETF_PASS_THROUGH"
+  },
+  "ETHO": {
+   "n": "Etho Climate Leadership U.S. ETF",
    "type": "ETF_PASS_THROUGH"
   },
   "ETSY": {
