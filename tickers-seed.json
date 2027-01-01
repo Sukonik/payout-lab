@@ -181,6 +181,10 @@
    "n": "Affirm",
    "type": "EQUITY_STANDARD"
   },
+  "AFYA": {
+   "n": "Afya Limited",
+   "type": "ADR_VARIABLE"
+  },
   "AG": {
    "n": "First Majestic Silver",
    "type": "ADR_VARIABLE"
@@ -5993,6 +5997,10 @@
    "n": "Li Auto",
    "type": "EQUITY_STANDARD"
   },
+  "LINC": {
+   "n": "Lincoln Educational Services Corporation",
+   "type": "EQUITY_STANDARD"
+  },
   "LIND": {
    "n": "Lindblad Expeditions Holdings",
    "type": "EQUITY_STANDARD"
@@ -6057,6 +6065,10 @@
    "n": "Logitech International",
    "type": "EQUITY_STANDARD"
   },
+  "LOPE": {
+   "n": "Grand Canyon Education, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "LOUP": {
    "n": "Innovator Loup Frontier Tech ETF",
    "type": "ETF_PASS_THROUGH"
@@ -6100,6 +6112,10 @@
   "LRGF": {
    "n": "iShares U.S. Equity Factor ETF",
    "type": "ETF_PASS_THROUGH"
+  },
+  "LRN": {
+   "n": "Stride, Inc.",
+   "type": "EQUITY_STANDARD"
   },
   "LRNZ": {
    "n": "TrueShares Technology, AI & Deep Learning ETF",
@@ -8465,6 +8481,10 @@
    "n": "Science Applications International",
    "type": "EQUITY_STANDARD"
   },
+  "SAIL": {
+   "n": "SailPoint, Inc.",
+   "type": "EQUITY_STANDARD"
+  },
   "SAM": {
    "n": "Boston Beer",
    "type": "EQUITY_STANDARD"
@@ -10087,6 +10107,10 @@
   },
   "UTHR": {
    "n": "United Therapeutics",
+   "type": "EQUITY_STANDARD"
+  },
+  "UTI": {
+   "n": "Universal Technical Institute, Inc.",
    "type": "EQUITY_STANDARD"
   },
   "UTL": {
